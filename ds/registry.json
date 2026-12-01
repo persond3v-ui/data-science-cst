@@ -1,0 +1,1874 @@
+{
+ "schema": 1,
+ "book": "ds",
+ "terms": {
+  "sigma-notation": {
+   "section": "1.1",
+   "file": "chapters/01-maths.md",
+   "line": 32,
+   "official": "Summation notation (Σ)",
+   "aka": [
+    "sigma notation",
+    "Σ"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "Σ",
+   "md": "> **Summation notation (Σ)** · a short way to write \"add up these terms\": $\\sum_{i=1}^{n} x_i$ means $x_1 + x_2 + \\dots + x_n$.\n>\n> **Background.** Σ is the Greek capital sigma, for \"sum\". The letter under it, $i$, is the **index**: it counts 1, 2, 3 up to the number on top, $n$. $x_i$ is \"the i-th value of x\".\n>\n> **Example.** For the class of eight, $\\sum_{i=1}^{8} x_i = 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 = 44$ hours.\n>\n> **Not to be confused with.** Π (capital pi), which *multiplies* the terms; you meet it in naive Bayes (chapter 6).\n>\n> **Used for.** Every formula in this book."
+  },
+  "weighted-mean": {
+   "section": "1.1",
+   "file": "chapters/01-maths.md",
+   "line": 94,
+   "official": "Weighted mean",
+   "aka": [
+    "weighted average"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Weighted mean** · the mean in which each value $x_i$ counts $w_i$ times: $\\bar x_w = \\frac{\\sum w_i x_i}{\\sum w_i}$.\n>\n> **Background.** When every weight is 1, it is the ordinary mean. Weights are often counts (frequencies) or importance (credits).\n>\n> **Example.** Grades 9 (4 credits), 7 (3 credits) and 8 (2 credits): $\\bar x_w = (36 + 21 + 16)/9 = 73/9 = 8.11$.\n>\n> **Not to be confused with.** The mean of the three grades, $(9 + 7 + 8)/3 = 8$, which ignores the credits.\n>\n> **Used for.** Grouped data (chapter 2), the expected value of a random variable, and ensemble votes (chapter 7)."
+  },
+  "derivative": {
+   "section": "1.2",
+   "file": "chapters/01-maths.md",
+   "line": 171,
+   "official": "Derivative",
+   "aka": [
+    "slope of a curve",
+    "gradient",
+    "d/dx"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "d/dx",
+   "md": "> **Derivative** · the rate at which a function changes as its input changes: the slope of the curve at a point, written $\\frac{d}{dx} f(x)$ or $f'(x)$.\n>\n> **Background.** At the bottom (or top) of a smooth curve the slope is zero, so **setting the derivative to 0 finds the minimum**. When a function has several inputs, the slope along one input with the others held still is a **partial derivative**, $\\frac{\\partial f}{\\partial \\beta}$; the list of all of them is the **gradient**.\n>\n> **Example.** $f(c) = (c - 3)^2$ has $f'(c) = 2(c - 3)$, which is 0 at $c = 3$: the bottom of the parabola.\n>\n> **Not to be confused with.** The value of the function: at the minimum the *slope* is 0, not the function.\n>\n> **Used for.** Least squares (§1.2, chapter 4), logistic regression and gradient descent (chapter 6), backpropagation (chapter 7)."
+  },
+  "least-squares-idea": {
+   "section": "1.2",
+   "file": "chapters/01-maths.md",
+   "line": 206,
+   "official": "Least squares",
+   "aka": [
+    "sum of squared errors",
+    "SSE"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Least squares** · choosing the unknown (a number, a line, the weights of a model) that makes the sum of squared errors as small as possible.\n>\n> **Background.** It was published by Legendre (1805) and Gauss. Squared errors are smooth, so calculus finds the minimum exactly; large errors are punished more than small ones.\n>\n> **Example.** The number closest to the eight hours in least squares is their mean, 5.5 (derived below).\n>\n> **Not to be confused with.** Least absolute deviations, $\\sum |x_i - c|$, whose minimiser is the median.\n>\n> **Used for.** Regression (chapter 4), Ridge and Lasso (chapter 5), k-means (chapter 8)."
+  },
+  "matrix": {
+   "section": "1.3",
+   "file": "chapters/01-maths.md",
+   "line": 324,
+   "official": "Matrix",
+   "aka": [
+    "matrices",
+    "vector"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Matrix** · a rectangular table of numbers with $n$ rows and $p$ columns; a **vector** is a matrix with one column.\n>\n> **Background.** The **transpose** $X^\\top$ swaps rows and columns. Two matrices multiply when the columns of the first equal the rows of the second: entry $(i, j)$ of $AB$ is row $i$ of $A$ dotted with column $j$ of $B$. The **inverse** $A^{-1}$ undoes $A$: $AA^{-1} = I$, the identity.\n>\n> **Example.** For the 2×2 matrix $A = \\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}$, $A^{-1} = \\frac{1}{ad - bc}\\begin{bmatrix} d & -b \\\\ -c & a \\end{bmatrix}$, and it exists only if the **determinant** $ad - bc \\ne 0$.\n>\n> **Not to be confused with.** Multiplying entry by entry; matrix multiplication is rows times columns.\n>\n> **Used for.** Multiple regression (chapter 4), PCA (chapter 8), neural networks (chapter 7)."
+  },
+  "probability-rules": {
+   "section": "1.3",
+   "file": "chapters/01-maths.md",
+   "line": 350,
+   "official": "Rules of probability",
+   "aka": [
+    "probability rules",
+    "addition rule",
+    "multiplication rule"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Rules of probability** · the four rules that combine probabilities: complement, addition, multiplication, and total probability.\n>\n> **Background.** Complement: $P(\\text{not } A) = 1 - P(A)$. Addition: $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$. Multiplication: $P(A \\cap B) = P(A)\\,P(B \\mid A)$, and $= P(A)P(B)$ when $A$ and $B$ are **independent**. Total probability: $P(B) = P(B \\mid A)P(A) + P(B \\mid \\text{not }A)P(\\text{not }A)$.\n>\n> **Example.** 6 of the 8 students passed: P(pass) = 0.75, P(fail) = 0.25.\n>\n> **Not to be confused with.** Mutually exclusive (cannot both happen) and independent (one tells you nothing about the other): two exclusive events with positive probability are never independent.\n>\n> **Used for.** Every probability in chapters 2, 3, 6 and 9."
+  },
+  "bayes-rule": {
+   "section": "1.3",
+   "file": "chapters/01-maths.md",
+   "line": 371,
+   "official": "Bayes' rule",
+   "aka": [
+    "Bayes theorem",
+    "Bayes' theorem",
+    "posterior"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Bayes' rule** · how to reverse a conditional probability: $P(A \\mid B) = \\frac{P(B \\mid A)\\,P(A)}{P(B)}$.\n>\n> **Background.** $P(A)$ is the **prior** (belief before the evidence), $P(B \\mid A)$ the **likelihood**, $P(A \\mid B)$ the **posterior** (belief after). The denominator comes from total probability.\n>\n> **Example.** A plagiarism checker flags 95% of copied reports and wrongly flags 5% of honest ones; 10% of reports are copied. Given a flag, the chance a report was copied is $\\frac{0.95 \\times 0.1}{0.95 \\times 0.1 + 0.05 \\times 0.9} = 0.679$: far from 95%.\n>\n> **Not to be confused with.** $P(B \\mid A)$: \"flagged given copied\" (0.95) is not \"copied given flagged\" (0.68).\n>\n> **Used for.** Naive Bayes (chapter 6), Bayesian inference (chapter 9)."
+  },
+  "mean-median-mode": {
+   "section": "2.1",
+   "file": "chapters/02-describe.md",
+   "line": 15,
+   "official": "Measures of central tendency",
+   "aka": [
+    "central tendency",
+    "median",
+    "mode"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Measures of central tendency** · the mean (the balance point, $\\bar x = \\sum x_i / n$), the median (the middle value when sorted) and the mode (the most frequent value).\n>\n> **Background.** The median ignores how far the extremes are, so it resists **outliers**: one topper's 100 moves the mean but not the median. For a symmetric distribution the three coincide; in a **right-skewed** one (a long tail of large values, like incomes) mean > median > mode.\n>\n> **Example.** Marks 45, 50, 55, 58, 66, 70, 74, 82: mean 62.5, median (58 + 66)/2 = 62, no mode (no value repeats).\n>\n> **Not to be confused with.** The mid-range (min + max)/2, which uses only two values.\n>\n> **Used for.** Every summary, and the centre of every test in chapter 3."
+  },
+  "variance": {
+   "section": "2.1",
+   "file": "chapters/02-describe.md",
+   "line": 26,
+   "official": "Variance and standard deviation",
+   "aka": [
+    "variance",
+    "standard deviation",
+    "sd",
+    "spread",
+    "s², s"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "s², s",
+   "md": "> **Variance and standard deviation** · the variance is the average squared deviation from the mean; the standard deviation is its square root, back in the data's own units.\n>\n> **Background.** The **sample** variance divides by $n - 1$: $s^2 = \\sum (x_i - \\bar x)^2 / (n - 1)$. The **population** variance divides by $n$: $\\sigma^2 = \\sum (x_i - \\mu)^2 / N$. Dividing by $n - 1$ corrects for the fact that the sample mean sits closer to its own data than the true mean does (**Bessel's correction**), so $s^2$ is unbiased.\n>\n> **Example.** For hours 2 to 9, $\\sum (x_i - 5.5)^2 = 42$, so $s^2 = 42/7 = 6$ and $s = 2.449$ hours.\n>\n> **Not to be confused with.** The range (max − min), which uses only the two extremes.\n>\n> **Used for.** z-scores (§2.2), every test statistic (chapter 3), R² (chapter 4)."
+  },
+  "quartiles": {
+   "section": "2.1",
+   "file": "chapters/02-describe.md",
+   "line": 64,
+   "official": "Quartiles and interquartile range",
+   "aka": [
+    "quartile",
+    "IQR",
+    "interquartile range",
+    "box plot",
+    "five-number summary"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Quartiles and interquartile range** · Q₁, Q₂ (the median) and Q₃ cut the sorted data into four equal parts; IQR = Q₃ − Q₁ is the spread of the middle half.\n>\n> **Background.** Indian textbooks (N G Das) take Q₁ as the $\\frac{n+1}{4}$-th value and Q₃ as the $\\frac{3(n+1)}{4}$-th, interpolating between neighbours; numpy and pandas use a slightly different position, $1 + (n-1)p$. Both are correct conventions: in an exam, use the textbook's and name it. A **box plot** draws the **five-number summary** (min, Q₁, median, Q₃, max); points beyond $1.5 \\times$ IQR from the box are drawn as **outliers**.\n>\n> **Example.** For the eight marks, the 2.25th value is Q₁ = 50 + 0.25×(55 − 50) = 51.25.\n>\n> **Not to be confused with.** Percentiles in general: Q₁ is the 25th percentile.\n>\n> **Used for.** Robust spread, outlier detection, and the box plot in lab 2."
+  },
+  "random-variable": {
+   "section": "2.2",
+   "file": "chapters/02-describe.md",
+   "line": 241,
+   "official": "Random variable",
+   "aka": [
+    "random variables",
+    "probability distribution"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Random variable** · a quantity whose value depends on chance, described by its **distribution**: the probability of each value (discrete) or a density curve (continuous).\n>\n> **Background.** Its **expected value** $E[X] = \\sum x\\,P(x)$ is the probability-weighted mean (§1.1); its variance is $E[(X - \\mu)^2]$. A discrete variable has a **probability mass function** $P(X = x)$; a continuous one has a **density**, and probabilities are areas under it.\n>\n> **Example.** X = number of heads in 3 tosses: P(0) = 1/8, P(1) = 3/8, P(2) = 3/8, P(3) = 1/8; E[X] = 1.5.\n>\n> **Not to be confused with.** A sample: a sample is data you have; a distribution is the model of where data come from.\n>\n> **Used for.** Every probability and test in chapters 2, 3 and 9."
+  },
+  "binomial": {
+   "section": "2.2",
+   "file": "chapters/02-describe.md",
+   "line": 252,
+   "official": "Binomial distribution",
+   "aka": [
+    "binomial",
+    "Bernoulli trial",
+    "B(n, p)"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "B(n, p)",
+   "md": "> **Binomial distribution** · the number of successes in $n$ independent trials, each a success with probability $p$: $P(X = k) = \\binom{n}{k} p^k (1 - p)^{n - k}$.\n>\n> **Background.** Mean $np$, variance $np(1 - p)$. Each trial is a **Bernoulli trial** (two outcomes).\n>\n> **Example.** 70% of students pass a quiz; of 10, the chance exactly 8 pass is $\\binom{10}{8} 0.7^8 0.3^2 = 0.2335$.\n>\n> **Not to be confused with.** Poisson (§2.2, below): binomial has a fixed number of trials; Poisson counts events with no upper limit.\n>\n> **Used for.** Pass/fail counts, clicks, defects; logistic regression's model of a yes/no outcome (chapter 6)."
+  },
+  "poisson": {
+   "section": "2.2",
+   "file": "chapters/02-describe.md",
+   "line": 275,
+   "official": "Poisson distribution",
+   "aka": [
+    "Poisson",
+    "λ"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "λ",
+   "md": "> **Poisson distribution** · the number of events in a fixed interval when they happen independently at an average rate $\\lambda$: $P(X = k) = \\frac{e^{-\\lambda}\\lambda^k}{k!}$.\n>\n> **Background.** Mean and variance are both $\\lambda$. It is the limit of the binomial when $n$ is large and $p$ small with $np = \\lambda$.\n>\n> **Example.** A server gets 3 errors an hour on average: P(no error in an hour) = $e^{-3} = 0.0498$.\n>\n> **Not to be confused with.** The exponential distribution, which models the *time between* Poisson events.\n>\n> **Used for.** Arrivals, defects, rare events."
+  },
+  "normal": {
+   "section": "2.2",
+   "file": "chapters/02-describe.md",
+   "line": 286,
+   "official": "Normal distribution",
+   "aka": [
+    "normal",
+    "Gaussian",
+    "bell curve",
+    "N(μ, σ²)"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "N(μ, σ²)",
+   "md": "> **Normal distribution** · the symmetric bell curve with mean $\\mu$ and standard deviation $\\sigma$: density $f(x) = \\frac{1}{\\sigma\\sqrt{2\\pi}} e^{-(x - \\mu)^2 / 2\\sigma^2}$.\n>\n> **Background.** The **central limit theorem** explains why it is everywhere: the mean of many independent effects is approximately normal, whatever their own shape. About 68%, 95% and 99.7% of values lie within 1, 2 and 3 standard deviations of the mean (the **empirical rule**).\n>\n> **Example.** If marks are N(60, 10²), about 95% of students score between 40 and 80.\n>\n> **Not to be confused with.** The t distribution (chapter 3), which has heavier tails and is used when σ is estimated.\n>\n> **Used for.** z-scores, confidence intervals and tests (chapter 3), regression errors (chapter 4). (§2.2)"
+  },
+  "z-score": {
+   "section": "2.2",
+   "file": "chapters/02-describe.md",
+   "line": 304,
+   "official": "z-score",
+   "aka": [
+    "standard score",
+    "standardising",
+    "z"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "z",
+   "md": "> **z-score** · how many standard deviations a value lies from the mean: $z = \\frac{x - \\mu}{\\sigma}$.\n>\n> **Background.** Standardising turns any normal into the **standard normal** N(0, 1), whose areas are in the z-table (or `normal_cdf`).\n>\n> **Example.** In N(60, 10²) a mark of 75 has z = 1.5; P(X < 75) = Φ(1.5) = 0.9332.\n>\n> **Not to be confused with.** The t statistic, which divides by an estimated standard error.\n>\n> **Used for.** Comparing values on different scales, normal probabilities, the z-test."
+  },
+  "hypothesis-test": {
+   "section": "3.1",
+   "file": "chapters/03-inference.md",
+   "line": 15,
+   "official": "Hypothesis test",
+   "aka": [
+    "significance test",
+    "null hypothesis",
+    "alternative hypothesis",
+    "H0",
+    "H1",
+    "H₀, H₁"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "H₀, H₁",
+   "md": "> **Hypothesis test** · a procedure that decides whether data are surprising enough to reject a default claim, the **null hypothesis** H₀, in favour of an **alternative** H₁.\n>\n> **Background.** The steps are always: state H₀ and H₁; choose the **significance level** α (usually 0.05); compute a **test statistic** that measures how far the data are from what H₀ predicts; find the **p-value** (or compare with a **critical value**); decide. A test is **two-tailed** when H₁ says \"different\" (≠) and **one-tailed** when it says \"greater\" or \"less\".\n>\n> **Example.** H₀: μ = 70; H₁: μ ≠ 70; α = 0.05. The data give t = 0.94 and p = 0.38 > 0.05: do not reject H₀.\n>\n> **Not to be confused with.** Proving H₀: failing to reject H₀ means the data are consistent with it, not that it is true.\n>\n> **Used for.** Every question of Module 2 and lab 3."
+  },
+  "p-value": {
+   "section": "3.1",
+   "file": "chapters/03-inference.md",
+   "line": 37,
+   "official": "p-value",
+   "aka": [
+    "p value",
+    "significance level",
+    "alpha",
+    "critical value",
+    "p"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "p",
+   "md": "> **p-value** · the probability, *if H₀ were true*, of getting a test statistic at least as extreme as the one observed.\n>\n> **Background.** A small p-value means the data would be rare under H₀, so we doubt H₀. **α** is the threshold fixed in advance: reject when p ≤ α. Equivalently, reject when the statistic falls beyond the **critical value** that cuts off area α in the tail(s).\n>\n> **Example.** p = 0.03 says: if the true mean were 70, a sample this far from 70 would turn up only 3 times in 100.\n>\n> **Not to be confused with.** The probability that H₀ is true. The p-value is computed *assuming* H₀, so it cannot be the probability of H₀ (that is a Bayesian question, chapter 9).\n>\n> **Used for.** Every decision in this chapter and in regression output."
+  },
+  "type-errors": {
+   "section": "3.1",
+   "file": "chapters/03-inference.md",
+   "line": 64,
+   "official": "Type I and type II errors",
+   "aka": [
+    "type I error",
+    "type II error",
+    "power",
+    "false positive",
+    "false negative"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Type I and type II errors** · a **type I error** rejects a true H₀ (a false alarm); a **type II error** keeps a false H₀ (a missed effect).\n>\n> **Background.** P(type I) = α, which we choose. P(type II) = β depends on the true effect and the sample size; **power** = 1 − β, the chance of detecting a real effect. Lowering α raises β: for a fixed sample you cannot shrink both. Only more data does.\n>\n> **Example.** A drug test declares a useless drug effective: type I. It misses a drug that works: type II.\n>\n> **Not to be confused with.** The false positives of a classifier (chapter 6), which are the same idea counted over many predictions.\n>\n> **Used for.** Choosing α and sample size; the 5-mark \"explain type I and type II errors\" question."
+  },
+  "t-test": {
+   "section": "3.2",
+   "file": "chapters/03-inference.md",
+   "line": 153,
+   "official": "t-test",
+   "aka": [
+    "t test",
+    "Student's t",
+    "one-sample t-test",
+    "two-sample t-test",
+    "paired t-test",
+    "degrees of freedom",
+    "t"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "t",
+   "md": "> **t-test** · a test about means when σ is estimated by $s$: the statistic $t = \\frac{\\text{difference}}{\\text{its standard error}}$ follows a t distribution.\n>\n> **Background.** **One-sample**: $t = \\frac{\\bar x - \\mu_0}{s/\\sqrt n}$, df = n − 1. **Two-sample** (independent groups, equal variances): the pooled variance $s_p^2 = \\frac{(n_1 - 1)s_1^2 + (n_2 - 1)s_2^2}{n_1 + n_2 - 2}$, $t = \\frac{\\bar x_1 - \\bar x_2}{s_p\\sqrt{1/n_1 + 1/n_2}}$, df = n₁ + n₂ − 2 (Welch's version drops the equal-variance assumption). **Paired** (the same subjects twice): a one-sample t on the differences.\n>\n> **Example.** Hours of the class of eight against a claimed 4: t = (5.5 − 4)/(2.449/√8) = 1.732, df = 7, p = 0.127.\n>\n> **Not to be confused with.** The z-test, which uses the known σ and the normal curve.\n>\n> **Used for.** Comparing means: Module 2 and lab 3."
+  },
+  "chi-square-test": {
+   "section": "3.2",
+   "file": "chapters/03-inference.md",
+   "line": 227,
+   "official": "Chi-square test of independence",
+   "aka": [
+    "chi-square",
+    "χ²",
+    "contingency table",
+    "expected frequency"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "χ²",
+   "md": "> **Chi-square test of independence** · a test of whether two categorical variables are related, from a table of counts: $\\chi^2 = \\sum \\frac{(O - E)^2}{E}$ with $E = \\frac{\\text{row total} \\times \\text{column total}}{N}$.\n>\n> **Background.** Under H₀ (independence) $\\chi^2$ follows a chi-square distribution with $(r - 1)(c - 1)$ degrees of freedom. Large values mean the observed counts are far from independence. The approximation needs every expected count to be at least about 5.\n>\n> **Example.** 2×2 table of attended/not × passed/failed: df = 1; critical value at 5% is 3.841.\n>\n> **Not to be confused with.** The chi-square goodness-of-fit test (one variable against a claimed distribution), which uses the same statistic with df = categories − 1.\n>\n> **Used for.** Categorical data: Module 2, lab 3."
+  },
+  "permutation-test": {
+   "section": "3.2",
+   "file": "chapters/03-inference.md",
+   "line": 286,
+   "official": "Permutation test",
+   "aka": [
+    "randomisation test",
+    "randomization test",
+    "permutation"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Permutation test** · a test that builds the statistic's distribution under H₀ by shuffling the group labels, instead of assuming a t or χ² curve.\n>\n> **Background.** If the label (section A or B) does not matter, every way of re-dividing the pooled values is equally likely. Compute the statistic for each re-division (or for thousands of random shuffles); the p-value is the fraction at least as extreme as the observed one. It needs no normality and works for any statistic.\n>\n> **Example.** For the two sections above there are $\\binom{10}{5} = 252$ splits; few give a difference as large as the observed −4.2.\n>\n> **Not to be confused with.** The bootstrap, which resamples *with replacement* to estimate uncertainty.\n>\n> **Used for.** Lab 3 (\"permutation and randomisation tests\") and any small or odd-shaped sample."
+  },
+  "simple-regression": {
+   "section": "4.1",
+   "file": "chapters/04-regression.md",
+   "line": 29,
+   "official": "Simple linear regression",
+   "aka": [
+    "least-squares line",
+    "regression line",
+    "OLS",
+    "ordinary least squares",
+    "residual",
+    "ŷ = b₀ + b₁x"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "ŷ = b₀ + b₁x",
+   "md": "> **Simple linear regression** · fitting the line $\\hat y = b_0 + b_1 x$ that minimises the sum of squared **residuals** $e_i = y_i - \\hat y_i$, the vertical gaps between the points and the line.\n>\n> **Background.** This is **ordinary least squares (OLS)** (§1.2). The model behind it is $y = \\beta_0 + \\beta_1 x + \\varepsilon$, with errors $\\varepsilon$ of mean 0 and constant variance; $b_0$, $b_1$ estimate $\\beta_0$, $\\beta_1$. The line always passes through $(\\bar x, \\bar y)$, and its residuals sum to 0.\n>\n> **Example.** For the class of eight: $\\hat y = 34.61 + 5.07x$; each extra weekly hour is worth about 5 marks.\n>\n> **Not to be confused with.** Correlation (below), which measures the strength of a straight-line relation but predicts nothing and is symmetric in x and y.\n>\n> **Used for.** The regression numericals of Module 3 and lab 4; the base of every model in chapter 5."
+  },
+  "r-squared": {
+   "section": "4.1",
+   "file": "chapters/04-regression.md",
+   "line": 140,
+   "official": "Coefficient of determination (R²)",
+   "aka": [
+    "R squared",
+    "R2",
+    "R²",
+    "coefficient of determination",
+    "SSE",
+    "SST"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "R²",
+   "md": "> **Coefficient of determination (R²)** · the fraction of the variation in $y$ that the line explains: $R^2 = 1 - \\frac{SSE}{SST}$.\n>\n> **Background.** $SST = \\sum (y_i - \\bar y)^2$ is the total variation (the error of predicting everyone by the mean); $SSE = \\sum e_i^2$ is what the line leaves unexplained. $R^2$ runs from 0 (no better than the mean) to 1 (every point on the line). In simple regression $R^2 = r^2$.\n>\n> **Example.** For the class of eight, R² = 0.964: hours explain 96.4% of the variation in marks.\n>\n> **Not to be confused with.** Proof of cause: a high R² says the line fits, not that hours *cause* marks.\n>\n> **Used for.** Judging a fit; comparing models (chapter 5 adds a penalty for complexity)."
+  },
+  "correlation": {
+   "section": "4.1",
+   "file": "chapters/04-regression.md",
+   "line": 151,
+   "official": "Correlation coefficient",
+   "aka": [
+    "Pearson correlation",
+    "Spearman rank correlation",
+    "r",
+    "correlation"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "r",
+   "md": "> **Correlation coefficient** · Pearson's $r = \\frac{\\sum (x_i - \\bar x)(y_i - \\bar y)}{\\sqrt{\\sum (x_i - \\bar x)^2 \\sum (y_i - \\bar y)^2}}$, between −1 and +1, measures the strength and direction of a straight-line relation.\n>\n> **Background.** $r$ has no units and is symmetric in x and y. **Spearman's** $\\rho = 1 - \\frac{6\\sum d_i^2}{n(n^2 - 1)}$ is Pearson's r on the ranks: it measures any monotone relation and resists outliers.\n>\n> **Example.** Hours and marks: r = 0.982.\n>\n> **Not to be confused with.** The slope: r = 0.98 with slope 5 and r = 0.98 with slope 0.05 are equally strong relations on different scales.\n>\n> **Used for.** Exploring relations; feature selection; the correlation numericals."
+  },
+  "multiple-regression": {
+   "section": "4.2",
+   "file": "chapters/04-regression.md",
+   "line": 254,
+   "official": "Multiple linear regression",
+   "aka": [
+    "multiple regression",
+    "normal equations",
+    "design matrix",
+    "β̂ = (XᵀX)⁻¹Xᵀy"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "β̂ = (XᵀX)⁻¹Xᵀy",
+   "md": "> **Multiple linear regression** · least squares with several inputs: $\\hat{\\boldsymbol\\beta} = (X^\\top X)^{-1} X^\\top \\mathbf y$, where the **design matrix** $X$ has a column of 1s (for the intercept) and one column per input.\n>\n> **Background.** $X^\\top X \\hat{\\boldsymbol\\beta} = X^\\top \\mathbf y$ are the **normal equations**, the matrix form of the two equations of §4.1. Each coefficient is the effect of its input *holding the others fixed*. If two inputs are nearly copies of each other (**multicollinearity**), $X^\\top X$ is nearly singular and the coefficients become unstable: the motivation for Ridge regression (chapter 5).\n>\n> **Example.** Marks on hours and attendance, for the class of eight, below.\n>\n> **Not to be confused with.** Running two simple regressions: the coefficients of a multiple regression change when inputs are correlated.\n>\n> **Used for.** Lab 4(A); every linear model in chapters 5 and 6."
+  },
+  "anova": {
+   "section": "4.2",
+   "file": "chapters/04-regression.md",
+   "line": 312,
+   "official": "One-way analysis of variance (ANOVA)",
+   "aka": [
+    "ANOVA",
+    "analysis of variance",
+    "F test",
+    "F statistic",
+    "SSB",
+    "SSW",
+    "F"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "F",
+   "md": "> **One-way analysis of variance (ANOVA)** · a test of whether $k$ group means are all equal, by comparing the variation *between* groups with the variation *within* them: $F = \\frac{SSB/(k - 1)}{SSW/(N - k)}$.\n>\n> **Background.** $SST = SSB + SSW$: the total variation splits into a between-groups part, $SSB = \\sum n_j (\\bar x_j - \\bar{\\bar x})^2$, and a within-groups part, $SSW = \\sum\\sum (x - \\bar x_j)^2$. Under H₀ (all means equal) F follows an F distribution with $(k - 1, N - k)$ degrees of freedom. A large F says the groups differ more than chance spread explains.\n>\n> **Example.** Three methods with means 5, 7 and 9 and small spreads give a large F and a tiny p-value.\n>\n> **Not to be confused with.** Testing variances: ANOVA uses variances to test *means*.\n>\n> **Used for.** Lab 4(B); the F test of a regression model; designed experiments (chapter 9)."
+  },
+  "model-vs-algorithm": {
+   "section": "5.1",
+   "file": "chapters/05-ml-regression.md",
+   "line": 15,
+   "official": "Model-based and algorithmic methods",
+   "aka": [
+    "model-based",
+    "algorithmic",
+    "parametric",
+    "non-parametric",
+    "training set",
+    "test set"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Model-based and algorithmic methods** · a **model-based** (parametric) method assumes a form for the relation, such as a line, and learns its few parameters; an **algorithmic** (non-parametric) method assumes no form and predicts straight from the stored examples by a rule, such as \"average the nearest neighbours\". (§5.2)\n>\n> **Background.** Both are judged the same way: fit on a **training set**, measure error on a separate **test set** the model never saw. OLS is model-based; k-nearest neighbours (§5.2) is algorithmic. Model-based methods need less data and are easy to interpret but are wrong if the form is wrong; algorithmic ones adapt to any shape but need more data and say little about *why*.\n>\n> **Example.** Predicting marks: OLS learns two numbers ($b_0$, $b_1$); kNN keeps all eight students and averages the nearest ones. (§5.2)\n>\n> **Not to be confused with.** Supervised and unsupervised: both kinds here are supervised (they learn from known answers).\n>\n> **Used for.** The Module 4 question \"differentiate algorithmic and model-based frameworks\"."
+  },
+  "regularisation": {
+   "section": "5.1",
+   "file": "chapters/05-ml-regression.md",
+   "line": 36,
+   "official": "Regularisation",
+   "aka": [
+    "regularization",
+    "penalty",
+    "shrinkage",
+    "lambda",
+    "λ"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "λ",
+   "md": "> **Regularisation** · adding a penalty $\\lambda \\times (\\text{size of the coefficients})$ to the training error, so the fit prefers small coefficients.\n>\n> **Background.** $\\lambda \\ge 0$ is a **tuning parameter**: $\\lambda = 0$ gives OLS; a large $\\lambda$ shrinks every coefficient towards 0. It is chosen by cross-validation (chapter 6). Inputs must be **standardised** first, or the penalty punishes inputs measured in small units unfairly.\n>\n> **Example.** Ridge and Lasso, below.\n>\n> **Not to be confused with.** Normalising the data, which changes the inputs, not the objective.\n>\n> **Used for.** Ridge, Lasso, logistic regression with a penalty, weight decay in neural networks."
+  },
+  "ridge": {
+   "section": "5.1",
+   "file": "chapters/05-ml-regression.md",
+   "line": 47,
+   "official": "Ridge regression",
+   "aka": [
+    "ridge",
+    "L2 penalty",
+    "Tikhonov",
+    "λΣβ²"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "λΣβ²",
+   "md": "> **Ridge regression** · least squares plus an L2 penalty: minimise $\\sum (y_i - \\hat y_i)^2 + \\lambda \\sum_j \\beta_j^2$; solution $\\hat\\beta = (X^\\top X + \\lambda I)^{-1} X^\\top y$.\n>\n> **Background.** Adding $\\lambda I$ makes $X^\\top X$ invertible even under multicollinearity. Ridge shrinks all coefficients smoothly towards 0 but never makes one exactly 0.\n>\n> **Example.** One centred input with $S_{xy} = 30$, $S_{xx} = 10$: OLS slope 3; Ridge with λ = 5 gives 30/(10 + 5) = 2.\n>\n> **Not to be confused with.** Lasso, which can set coefficients to exactly 0.\n>\n> **Used for.** Many correlated inputs; lab 5(B)."
+  },
+  "lasso": {
+   "section": "5.1",
+   "file": "chapters/05-ml-regression.md",
+   "line": 58,
+   "official": "Lasso regression",
+   "aka": [
+    "lasso",
+    "L1 penalty",
+    "λΣ|β|"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "λΣ|β|",
+   "md": "> **Lasso regression** · least squares plus an L1 penalty: minimise $\\sum (y_i - \\hat y_i)^2 + \\lambda \\sum_j |\\beta_j|$.\n>\n> **Background.** Because $|\\beta|$ has a corner at 0, the best $\\beta$ is often exactly 0: Lasso **selects features**. For one centred input the solution is the **soft threshold** $\\hat\\beta = \\text{sign}(S_{xy})\\max(|S_{xy}| - \\lambda/2, 0)/S_{xx}$. There is no closed form with many inputs; it is solved by coordinate descent.\n>\n> **Example.** With $S_{xy} = 30$, $S_{xx} = 10$: λ = 20 gives (30 − 10)/10 = 2; λ = 60 or more gives 0, the input dropped.\n>\n> **Not to be confused with.** Ridge, which shrinks but keeps every input.\n>\n> **Used for.** Choosing a few important inputs from many; lab 5(C)."
+  },
+  "knn": {
+   "section": "5.2",
+   "file": "chapters/05-ml-regression.md",
+   "line": 171,
+   "official": "k-nearest neighbours (kNN)",
+   "aka": [
+    "kNN",
+    "KNN",
+    "nearest neighbour",
+    "Euclidean distance",
+    "k"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "k",
+   "md": "> **k-nearest neighbours (kNN)** · predicts a new point from the $k$ training points closest to it: the majority class (classification) or the mean value (regression).\n>\n> **Background.** Distance is usually **Euclidean**, $d = \\sqrt{\\sum_j (q_j - x_j)^2}$, so inputs must be on comparable scales. Small $k$ follows the training data closely (low bias, high variance); large $k$ smooths (high bias, low variance). Odd $k$ avoids ties in two-class votes. Nothing is learned in advance: kNN is a **lazy learner**, and all the work happens at prediction.\n>\n> **Example.** Below.\n>\n> **Not to be confused with.** k-means (chapter 8), which groups unlabelled points; kNN predicts labels from labelled ones.\n>\n> **Used for.** Lab 5; the kNN numericals."
+  }
+ },
+ "examples": {
+  "class8": {
+   "section": "1.1",
+   "file": "chapters/01-maths.md",
+   "line": 16,
+   "title": "The class of eight (synthetic data)",
+   "md": "| Student | Hours per week (x) | Attendance % | Marks (y) |\n|---|---|---|---|\n| Ana | 2 | 60 | 45 |\n| Bikram | 3 | 72 | 50 |\n| Chitra | 4 | 75 | 58 |\n| Dev | 5 | 70 | 55 |\n| Esha | 6 | 85 | 66 |\n| Farhan | 7 | 88 | 70 |\n| Gopal | 8 | 90 | 74 |\n| Hema | 9 | 95 | 82 |"
+  }
+ },
+ "worked": {
+  "w-gpa": {
+   "section": "1.1",
+   "file": "chapters/01-maths.md",
+   "line": 115,
+   "type": "numerical",
+   "layout": "",
+   "title": "",
+   "layout_md": "**Answer layout.**\n\n```text\nFormula with symbols named (1) → a table of w, x, w·x with totals (2) → substitute and divide (1) → the answer with its meaning (1).\n```"
+  },
+  "w-deriv": {
+   "section": "1.2",
+   "file": "chapters/01-maths.md",
+   "line": 269,
+   "type": "derivation",
+   "layout": "",
+   "title": "",
+   "layout_md": "**Answer layout.**\n\n```text\nState S(c) (1) → differentiate, naming the rule (1) → set to zero (1) → solve (1) → check it is a minimum: S''(c) = 2n > 0 (1).\n```"
+  },
+  "w-bayes": {
+   "section": "1.3",
+   "file": "chapters/01-maths.md",
+   "line": 405,
+   "type": "numerical",
+   "layout": "",
+   "title": "",
+   "layout_md": "**Answer layout.**\n\n```text\nName the events and the three given numbers (1) → total probability for the denominator (2) → Bayes (1) → the meaning (1).\n```"
+  },
+  "w-describe": {
+   "section": "2.1",
+   "file": "chapters/02-describe.md",
+   "line": 86,
+   "type": "numerical",
+   "layout": "",
+   "title": "",
+   "layout_md": "**Answer layout.**\n\n```text\nDeviation table with totals (2) → mean, median, mode, range (1) → s² and s, naming n − 1 (1) → quartiles with the position rule (1).\n```"
+  },
+  "w-freq": {
+   "section": "2.1",
+   "file": "chapters/02-describe.md",
+   "line": 146,
+   "type": "numerical",
+   "layout": "",
+   "title": "",
+   "layout_md": "**Answer layout.**\n\n```text\nTable: class, f, mid-point, fx, cumulative f (2) → mean = Σfx/N (1) → median class and formula (1) → modal class and formula (1).\n```"
+  },
+  "w-normal": {
+   "section": "2.2",
+   "file": "chapters/02-describe.md",
+   "line": 338,
+   "type": "numerical",
+   "layout": "",
+   "title": "",
+   "layout_md": "**Answer layout.**\n\n```text\nStandardise both limits (2) → read Φ for each (1) → subtract (1) → state the answer as a fraction or percentage (1).\n```"
+  },
+  "w-ztest": {
+   "section": "3.1",
+   "file": "chapters/03-inference.md",
+   "line": 86,
+   "type": "numerical",
+   "layout": "",
+   "title": "",
+   "layout_md": "**Answer layout.**\n\n```text\nHypotheses with the tail (1) → statistic with the numbers substituted (1) → critical value or p-value (1) → decision (1) → meaning in words (1).\n```"
+  },
+  "w-ttwo": {
+   "section": "3.2",
+   "file": "chapters/03-inference.md",
+   "line": 188,
+   "type": "numerical",
+   "layout": "",
+   "title": "",
+   "layout_md": "**Answer layout.**\n\n```text\nTable of n, mean, variance per group (1) → H₀, H₁ (1) → pooled variance and SE (1) → t with df (1) → p or critical value, decision (1).\n```"
+  },
+  "w-chi": {
+   "section": "3.2",
+   "file": "chapters/03-inference.md",
+   "line": 238,
+   "type": "numerical",
+   "layout": "",
+   "title": "",
+   "layout_md": "**Answer layout.**\n\n```text\nObserved table with totals (1) → expected counts (1) → (O − E)²/E for each cell (1) → χ², df, critical value (1) → decision in words (1).\n```"
+  },
+  "w-ols": {
+   "section": "4.1",
+   "file": "chapters/04-regression.md",
+   "line": 85,
+   "type": "numerical",
+   "layout": "",
+   "title": "",
+   "layout_md": "**Answer layout.**\n\n```text\nTable: x, y, x², xy with column sums (2) → b₁ with the numbers in (1) → b₀ (1) → the line, R², the prediction with a caution (1).\n```"
+  },
+  "w-mols": {
+   "section": "4.2",
+   "file": "chapters/04-regression.md",
+   "line": 275,
+   "type": "numerical",
+   "layout": "",
+   "title": "",
+   "layout_md": "**Answer layout.**\n\n```text\nDesign matrix with the 1s column (1) → XᵀX and Xᵀy (2) → solve for β̂ (1) → interpret each coefficient \"holding the other fixed\" (1).\n```"
+  },
+  "w-anova": {
+   "section": "4.2",
+   "file": "chapters/04-regression.md",
+   "line": 332,
+   "type": "numerical",
+   "layout": "",
+   "title": "",
+   "layout_md": "**Answer layout.**\n\n```text\nGroup table: n, mean, Σ(x − mean)² (1) → grand mean, SSB, SSW (2) → ANOVA table with F (1) → critical F, decision (1).\n```"
+  },
+  "w-ridge": {
+   "section": "5.1",
+   "file": "chapters/05-ml-regression.md",
+   "line": 101,
+   "type": "numerical",
+   "layout": "",
+   "title": "",
+   "layout_md": "**Answer layout.**\n\n```text\nOLS = Sxy/Sxx (1) → Ridge = Sxy/(Sxx + λ) (1) → Lasso soft threshold (2) → the λ where |Sxy| − λ/2 reaches 0 (1).\n```"
+  },
+  "w-knn": {
+   "section": "5.2",
+   "file": "chapters/05-ml-regression.md",
+   "line": 182,
+   "type": "numerical",
+   "layout": "",
+   "title": "",
+   "layout_md": "**Answer layout.**\n\n```text\nDistance from the query to every point, formula shown once (2) → rank (1) → the k nearest and their vote (1) → prediction (1).\n```"
+  },
+  "w-frame15": {
+   "section": "10.1",
+   "file": "chapters/10-exam.md",
+   "line": 45,
+   "type": "fifteen-mark",
+   "layout": "",
+   "title": "",
+   "layout_md": "**Answer layout.**\n\n```text\n(a) Derive frame, 5 marks: S(b₀, b₁), two partial derivatives, normal equations, solve.\n(b) Compute frame, 7 marks: the x, y, x², xy table with sums, b₁, b₀, the line, R², \"each hour ≈ 5 marks\".\n(c) Compute frame, 3 marks: H₀: β₁ = 0, t = b₁/SE(b₁) with df n − 2, p-value, decision.\nTime: about 25 minutes. Write the headings (a), (b), (c) even if a part is short.\n```"
+  }
+ },
+ "hotspots": {},
+ "steps": {
+  "derive-mean": {
+   "section": "1.2",
+   "file": "chapters/01-maths.md",
+   "line": 234,
+   "kind": "derive",
+   "json": "chapters/fig/01-maths/derive-mean.steps.json",
+   "gif": "chapters/fig/01-maths/derive-mean.gif"
+  },
+  "derive-ols": {
+   "section": "4.1",
+   "file": "chapters/04-regression.md",
+   "line": 44,
+   "kind": "derive",
+   "json": "chapters/fig/04-regression/derive-ols.steps.json",
+   "gif": "chapters/fig/04-regression/derive-ols.gif"
+  }
+ },
+ "watch": [],
+ "code": {},
+ "keep": [],
+ "traps": [
+  {
+   "section": "1.1",
+   "idea": "sigma-notation",
+   "wrong": "the deviations from the mean add up to the spread"
+  },
+  {
+   "section": "1.2",
+   "idea": "derivative",
+   "wrong": "at the minimum the function equals zero"
+  },
+  {
+   "section": "1.3",
+   "idea": "bayes-rule",
+   "wrong": "P(A given B) equals P(B given A)"
+  },
+  {
+   "section": "1.3",
+   "idea": "probability-rules",
+   "wrong": "exclusive events are independent"
+  },
+  {
+   "section": "2.1",
+   "idea": "mean-median-mode",
+   "wrong": "an outlier moves the median as much as the mean"
+  },
+  {
+   "section": "2.2",
+   "idea": "normal",
+   "wrong": "the curve's height is the probability of that value"
+  },
+  {
+   "section": "3.1",
+   "idea": "p-value",
+   "wrong": "the p-value is the probability that H0 is true"
+  },
+  {
+   "section": "3.2",
+   "idea": "permutation-test",
+   "wrong": "a permutation test assumes the data are normal"
+  },
+  {
+   "section": "4.1",
+   "idea": "r-squared",
+   "wrong": "a high R squared proves that x causes y"
+  },
+  {
+   "section": "4.2",
+   "idea": "multiple-regression",
+   "wrong": "a multiple regression coefficient equals the simple regression slope"
+  },
+  {
+   "section": "5.1",
+   "idea": "lasso",
+   "wrong": "ridge can set coefficients to exactly zero"
+  },
+  {
+   "section": "5.2",
+   "idea": "knn",
+   "wrong": "kNN does not need scaled inputs"
+  }
+ ],
+ "purpose": {
+  "stages": [
+   [
+    "Foundations",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "Inference",
+    [
+     3
+    ]
+   ],
+   [
+    "Models",
+    [
+     4,
+     5
+    ]
+   ],
+   [
+    "Learning",
+    [
+     6,
+     7,
+     8
+    ]
+   ],
+   [
+    "Deciding",
+    [
+     9
+    ]
+   ],
+   [
+    "The exam",
+    [
+     10
+    ]
+   ]
+  ],
+  "sections": {
+   "1.1": "every formula of this book, which is written with Σ",
+   "1.2": "deriving least squares, gradient descent and logistic regression",
+   "1.3": "multiple regression, naive Bayes and every classifier",
+   "2.1": "the descriptive-statistics numericals (Module 1, lab 2)",
+   "2.2": "probabilities, z-scores and every test in chapter 3",
+   "3.1": "every inference question",
+   "3.2": "the Module 2 numericals and lab 3",
+   "4.1": "the regression numericals (Module 3, lab 4)",
+   "4.2": "the matrix form and the ANOVA table",
+   "5.1": "Module 4 theory and lab 5",
+   "5.2": "the KNN numericals",
+   "6.1": "choosing and validating a model (Module 5, lab 6)",
+   "6.2": "the classification numericals and the logistic derivation",
+   "6.3": "tree-splitting numericals and SVM theory",
+   "7.1": "the ensemble questions and lab 7",
+   "7.2": "neural network numericals and deep learning theory",
+   "8.1": "clustering numericals (lab 8)",
+   "8.2": "Apriori numericals",
+   "8.3": "the big data theory questions",
+   "9.1": "Module 8 theory and lab 9",
+   "9.2": "the Bayesian questions (CO4)",
+   "10.1": "planning the paper and writing each kind of answer"
+  },
+  "chapters": {
+   "1": [
+    "read Σ notation and compute a sum, a mean and a weighted average by hand",
+    "differentiate a sum of squares and set it to zero to find a minimum",
+    "multiply small matrices and say what a transpose and an inverse do",
+    "use the rules of probability: complement, addition, multiplication, Bayes"
+   ],
+   "2": [
+    "compute mean, median, mode, variance, standard deviation and quartiles for raw and grouped data",
+    "read a histogram and a box plot and name the shape of a distribution",
+    "use the binomial, Poisson and normal distributions, with z-scores"
+   ],
+   "3": [
+    "state H0 and H1, choose a test, compute its statistic and p-value, and decide",
+    "run one-sample, two-sample and paired t-tests, the chi-square test of independence, and a permutation test",
+    "explain type I and type II errors and what a p-value is and is not"
+   ],
+   "4": [
+    "derive the least-squares line and compute it from a table of sums",
+    "interpret slope, intercept, R² and residuals, and fit a multiple regression with matrices",
+    "compute one-way ANOVA and read its F test"
+   ],
+   "5": [
+    "say how a model-based method differs from an algorithmic one, and what training and test data are for",
+    "explain why Ridge and Lasso shrink coefficients, and when Lasso sets one to zero",
+    "classify and predict with k-nearest neighbours by hand"
+   ],
+   "6": [
+    "explain the bias-variance trade-off and choose a validation scheme",
+    "compute logistic regression predictions, a confusion matrix and its metrics",
+    "split a decision tree by information gain, and explain LDA, QDA and SVM"
+   ],
+   "7": [
+    "explain bagging, boosting and random forests, and run one round of AdaBoost",
+    "compute a neuron's output and one step of backpropagation"
+   ],
+   "8": [
+    "run k-means and hierarchical clustering by hand",
+    "find frequent itemsets and rules with Apriori",
+    "name the challenges of big data and how Spark MLlib and online learning meet them"
+   ],
+   "9": [
+    "design an experiment, and explain active and reinforcement learning",
+    "update a belief with Bayes' rule and read a graphical model"
+   ],
+   "10": [
+    "write any 1-, 5- or 15-mark answer of this course in the examiner's layout"
+   ]
+  },
+  "families": {},
+  "chapter_family": {}
+ },
+ "memory": {
+  "sigma-rules": {
+   "section": "1.1",
+   "file": "chapters/01-maths.md",
+   "line": 49,
+   "kind": "list",
+   "hook": "Constants Split Neatly",
+   "title": "**Remember: the three rules for moving Σ** · *Constants Split Neatly*",
+   "items": [
+    {
+     "cue": "C",
+     "key": "Constant",
+     "text": "Constant out: Σ c·xᵢ = c·Σ xᵢ",
+     "value": ""
+    },
+    {
+     "cue": "S",
+     "key": "Split",
+     "text": "Split: Σ (xᵢ + yᵢ) = Σ xᵢ + Σ yᵢ",
+     "value": ""
+    },
+    {
+     "cue": "N",
+     "key": "N",
+     "text": "N copies: Σ c over n terms = n·c",
+     "value": ""
+    }
+   ]
+  },
+  "deriv-rules": {
+   "section": "1.2",
+   "file": "chapters/01-maths.md",
+   "line": 191,
+   "kind": "list",
+   "hook": "Please Count Sums Carefully",
+   "title": "**Remember: the four derivative rules** · *Please Count Sums Carefully*",
+   "items": [
+    {
+     "cue": "P",
+     "key": "Power",
+     "text": "Power: d/dx xᵏ = k·xᵏ⁻¹",
+     "value": ""
+    },
+    {
+     "cue": "C",
+     "key": "Constant",
+     "text": "Constant: a constant alone gives 0; a constant factor stays",
+     "value": ""
+    },
+    {
+     "cue": "S",
+     "key": "Sum",
+     "text": "Sum: the derivative of a sum is the sum of the derivatives",
+     "value": ""
+    },
+    {
+     "cue": "C",
+     "key": "Chain",
+     "text": "Chain: outer derivative × inner derivative",
+     "value": ""
+    }
+   ]
+  },
+  "prob-rules": {
+   "section": "1.3",
+   "file": "chapters/01-maths.md",
+   "line": 361,
+   "kind": "list",
+   "hook": "Cats Always Meow Twice",
+   "title": "**Remember: the four rules of probability** · *Cats Always Meow Twice*",
+   "items": [
+    {
+     "cue": "C",
+     "key": "Complement",
+     "text": "Complement: P(not A) = 1 − P(A)",
+     "value": ""
+    },
+    {
+     "cue": "A",
+     "key": "Addition",
+     "text": "Addition: P(A or B) = P(A) + P(B) − P(A and B)",
+     "value": ""
+    },
+    {
+     "cue": "M",
+     "key": "Multiplication",
+     "text": "Multiplication: P(A and B) = P(A)·P(B | A)",
+     "value": ""
+    },
+    {
+     "cue": "T",
+     "key": "Total",
+     "text": "Total probability: P(B) = Σ P(B | Aᵢ)·P(Aᵢ)",
+     "value": ""
+    }
+   ]
+  },
+  "five-num": {
+   "section": "2.1",
+   "file": "chapters/02-describe.md",
+   "line": 75,
+   "kind": "sequence",
+   "hook": "My Quiet Mouse Quietly Munches",
+   "title": "**Remember: the five-number summary, low to high** · *My Quiet Mouse Quietly Munches*",
+   "items": [
+    {
+     "cue": "M",
+     "key": "Minimum",
+     "text": "Minimum",
+     "value": ""
+    },
+    {
+     "cue": "Q",
+     "key": "Q₁",
+     "text": "Q₁, the lower quartile",
+     "value": ""
+    },
+    {
+     "cue": "M",
+     "key": "Median",
+     "text": "Median",
+     "value": ""
+    },
+    {
+     "cue": "Q",
+     "key": "Q₃",
+     "text": "Q₃, the upper quartile",
+     "value": ""
+    },
+    {
+     "cue": "M",
+     "key": "Maximum",
+     "text": "Maximum",
+     "value": ""
+    }
+   ]
+  },
+  "empirical": {
+   "section": "2.2",
+   "file": "chapters/02-describe.md",
+   "line": 297,
+   "kind": "pairs",
+   "hook": "68, 95, 99.7",
+   "title": "**Remember: the empirical rule for a normal curve** · *68, 95, 99.7*",
+   "items": [
+    {
+     "cue": "W",
+     "key": "within 1σ",
+     "text": "within 1σ — about 68% of values",
+     "value": "about 68% of values"
+    },
+    {
+     "cue": "W",
+     "key": "within 2σ",
+     "text": "within 2σ — about 95% (exactly 1.96σ for 95%)",
+     "value": "about 95% (exactly 1.96σ for 95%)"
+    },
+    {
+     "cue": "W",
+     "key": "within 3σ",
+     "text": "within 3σ — about 99.7%",
+     "value": "about 99.7%"
+    }
+   ]
+  },
+  "test-steps": {
+   "section": "3.1",
+   "file": "chapters/03-inference.md",
+   "line": 26,
+   "kind": "sequence",
+   "hook": "Happy Students Calculate Probabilities Daily",
+   "title": "**Remember: the five steps of every hypothesis test** · *Happy Students Calculate Probabilities Daily*",
+   "items": [
+    {
+     "cue": "H",
+     "key": "Hypotheses",
+     "text": "Hypotheses: H₀ (no effect, the claim) and H₁ (the alternative), one- or two-tailed",
+     "value": ""
+    },
+    {
+     "cue": "S",
+     "key": "Significance",
+     "text": "Significance level α, chosen before looking",
+     "value": ""
+    },
+    {
+     "cue": "C",
+     "key": "Compute",
+     "text": "Compute the test statistic from the data",
+     "value": ""
+    },
+    {
+     "cue": "P",
+     "key": "P",
+     "text": "P-value (or the critical value) from the statistic's distribution",
+     "value": "value (or the critical value) from the statistic's distribution"
+    },
+    {
+     "cue": "D",
+     "key": "Decide",
+     "text": "Decide: reject H₀ if p ≤ α, and say what that means in words",
+     "value": ""
+    }
+   ]
+  },
+  "errors": {
+   "section": "3.1",
+   "file": "chapters/03-inference.md",
+   "line": 80,
+   "kind": "pairs",
+   "hook": "Alarm, Miss",
+   "title": "**Remember: the two errors** · *Alarm, Miss*",
+   "items": [
+    {
+     "cue": "T",
+     "key": "Type I",
+     "text": "Type I — false alarm: reject a true H₀; probability α",
+     "value": "false alarm: reject a true H₀; probability α"
+    },
+    {
+     "cue": "T",
+     "key": "Type II",
+     "text": "Type II — miss: keep a false H₀; probability β; power = 1 − β",
+     "value": "miss: keep a false H₀; probability β; power = 1 − β"
+    }
+   ]
+  },
+  "corr-facts": {
+   "section": "4.1",
+   "file": "chapters/04-regression.md",
+   "line": 162,
+   "kind": "list",
+   "hook": "Unicorns Never Sing Sadly",
+   "title": "**Remember: four facts about r** · *Unicorns Never Sing Sadly*",
+   "items": [
+    {
+     "cue": "U",
+     "key": "Unit",
+     "text": "Unit-free: changing marks to percentages does not change r",
+     "value": ""
+    },
+    {
+     "cue": "N",
+     "key": "Not",
+     "text": "Not causation: r measures association only",
+     "value": ""
+    },
+    {
+     "cue": "S",
+     "key": "Symmetric",
+     "text": "Symmetric: r(x, y) = r(y, x), unlike the regression slope",
+     "value": ""
+    },
+    {
+     "cue": "S",
+     "key": "Squared",
+     "text": "Squared, it is R² in simple regression",
+     "value": ""
+    }
+   ]
+  },
+  "anova-table": {
+   "section": "4.2",
+   "file": "chapters/04-regression.md",
+   "line": 323,
+   "kind": "sequence",
+   "hook": "Sources Share Degrees, Making F",
+   "title": "**Remember: the columns of an ANOVA table** · *Sources Share Degrees, Making F*",
+   "items": [
+    {
+     "cue": "S",
+     "key": "Source",
+     "text": "Source: between groups, within groups, total",
+     "value": ""
+    },
+    {
+     "cue": "S",
+     "key": "Sum",
+     "text": "Sum of squares: SSB, SSW, SST = SSB + SSW",
+     "value": ""
+    },
+    {
+     "cue": "D",
+     "key": "Degrees",
+     "text": "Degrees of freedom: k − 1, N − k, N − 1",
+     "value": ""
+    },
+    {
+     "cue": "M",
+     "key": "Mean",
+     "text": "Mean square: MS = SS / df",
+     "value": ""
+    },
+    {
+     "cue": "F",
+     "key": "F",
+     "text": "F = MSB / MSW",
+     "value": "MSB / MSW"
+    }
+   ]
+  },
+  "mb-vs-alg": {
+   "section": "5.1",
+   "file": "chapters/05-ml-regression.md",
+   "line": 26,
+   "kind": "pairs",
+   "hook": "Form or Neighbours",
+   "title": "**Remember: model-based against algorithmic** · *Form or Neighbours*",
+   "items": [
+    {
+     "cue": "M",
+     "key": "Model-based",
+     "text": "Model-based — assumes a form (a line); learns a few parameters; interpretable; wrong if the form is wrong",
+     "value": "assumes a form (a line); learns a few parameters; interpretable; wrong if the form is wrong"
+    },
+    {
+     "cue": "A",
+     "key": "Algorithmic",
+     "text": "Algorithmic — uses the neighbours or a rule; no form assumed; flexible; needs more data",
+     "value": "uses the neighbours or a rule; no form assumed; flexible; needs more data"
+    }
+   ]
+  },
+  "ridge-lasso": {
+   "section": "5.1",
+   "file": "chapters/05-ml-regression.md",
+   "line": 95,
+   "kind": "pairs",
+   "hook": "Ridge Rounds, Lasso Leaves",
+   "title": "**Remember: Ridge against Lasso** · *Ridge Rounds, Lasso Leaves*",
+   "items": [
+    {
+     "cue": "R",
+     "key": "Ridge",
+     "text": "Ridge — L2 penalty λΣβ²; rounds every coefficient down smoothly; keeps all inputs; closed form (XᵀX + λI)⁻¹Xᵀy",
+     "value": "L2 penalty λΣβ²; rounds every coefficient down smoothly; keeps all inputs; closed form (XᵀX + λI)⁻¹Xᵀy"
+    },
+    {
+     "cue": "L",
+     "key": "Lasso",
+     "text": "Lasso — L1 penalty λΣ|β|; leaves some coefficients at exactly 0; selects features; solved iteratively",
+     "value": "L1 penalty λΣ|β|; leaves some coefficients at exactly 0; selects features; solved iteratively"
+    }
+   ]
+  },
+  "weights": {
+   "section": "10.1",
+   "file": "chapters/10-exam.md",
+   "line": 25,
+   "kind": "pairs",
+   "hook": "Regression Rules Half",
+   "title": "**Remember: where the hours (and the marks) are** · *Regression Rules Half*",
+   "items": [
+    {
+     "cue": "M",
+     "key": "Module 3, regression and ANOVA",
+     "text": "Module 3, regression and ANOVA — 8 of 40 hours, the largest single share",
+     "value": "8 of 40 hours, the largest single share"
+    },
+    {
+     "cue": "M",
+     "key": "Modules 4 and 8, ML regression and prescriptive analytics",
+     "text": "Modules 4 and 8, ML regression and prescriptive analytics — 6 hours each",
+     "value": "6 hours each"
+    },
+    {
+     "cue": "M",
+     "key": "Modules 3, 4, 8 together",
+     "text": "Modules 3, 4, 8 together — 20 of 40 hours: half the paper",
+     "value": "20 of 40 hours: half the paper"
+    }
+   ]
+  },
+  "qkinds": {
+   "section": "10.1",
+   "file": "chapters/10-exam.md",
+   "line": 36,
+   "kind": "list",
+   "hook": "Define, Derive, Compute, Compare, Trace",
+   "title": "**Remember: the five kinds of question** · *Define, Derive, Compute, Compare, Trace*",
+   "items": [
+    {
+     "cue": "D",
+     "key": "Define",
+     "text": "Define or explain: \"What is…\", \"Explain…\" → definition, formula with symbols, example, when used",
+     "value": ""
+    },
+    {
+     "cue": "D",
+     "key": "Derive",
+     "text": "Derive: \"Show that…\", \"Derive…\" → start, each step with its rule, the result, the check (§1.2, §4.1)",
+     "value": ""
+    },
+    {
+     "cue": "C",
+     "key": "Compute",
+     "text": "Compute: \"Find…\", \"Test…\", \"Fit…\" → table, formula with numbers, result, interpretation in words",
+     "value": ""
+    },
+    {
+     "cue": "C",
+     "key": "Compare",
+     "text": "Compare: \"Differentiate…\", \"Compare…\" → one line each, a table of 4 to 6 rows, an example",
+     "value": ""
+    },
+    {
+     "cue": "T",
+     "key": "Trace",
+     "text": "Trace an algorithm: \"Apply k-means / Apriori / kNN…\" → the state after each step, as the stepper shows",
+     "value": ""
+    }
+   ]
+  }
+ },
+ "formulas": {
+  "mean": {
+   "section": "1.1",
+   "file": "chapters/01-maths.md",
+   "line": 80,
+   "title": "arithmetic mean",
+   "md": "> **Formula: arithmetic mean**\n>\n> $$\\bar x = \\frac{1}{n}\\sum_{i=1}^{n} x_i$$\n>\n> - $\\bar x$: the mean (\"x bar\")\n> - $n$: how many values; $x_i$: the i-th value\n>\n> **When.** The typical value of a numeric column with no extreme outliers (otherwise prefer the median, chapter 2).",
+   "explore": "balance"
+  },
+  "wmean": {
+   "section": "1.1",
+   "file": "chapters/01-maths.md",
+   "line": 105,
+   "title": "weighted mean",
+   "md": "> **Formula: weighted mean**\n>\n> $$\\bar x_w = \\frac{\\sum_{i} w_i x_i}{\\sum_{i} w_i}$$\n>\n> - $w_i$: the weight of the i-th value (a count, a credit, an importance)\n> - $x_i$: the i-th value\n>\n> **When.** Values count unequally: grouped data, credits, probabilities as weights.",
+   "explore": ""
+  },
+  "dsse": {
+   "section": "1.2",
+   "file": "chapters/01-maths.md",
+   "line": 259,
+   "title": "slope of the sum of squares",
+   "md": "> **Formula: slope of the sum of squares**\n>\n> $$\\frac{dS}{dc} = -2\\sum_{i=1}^{n}(x_i - c)$$\n>\n> - $S(c)$: the sum of squared distances from $c$ to the values\n> - $c$: the candidate centre\n>\n> **When.** Finding the least-squares centre; the same steps, with a line instead of $c$, derive regression in chapter 4.",
+   "explore": "sse-c"
+  },
+  "bayes-f": {
+   "section": "1.3",
+   "file": "chapters/01-maths.md",
+   "line": 395,
+   "title": "Bayes' rule",
+   "md": "> **Formula: Bayes' rule**\n>\n> $$P(A \\mid B) = \\frac{P(B \\mid A)\\,P(A)}{P(B \\mid A)\\,P(A) + P(B \\mid \\bar A)\\,P(\\bar A)}$$\n>\n> - $P(A)$: the prior; $P(B \\mid A)$: the likelihood\n> - $P(A \\mid B)$: the posterior, the belief after seeing $B$\n>\n> **When.** You know how evidence follows from causes and need the cause given the evidence.",
+   "explore": "bayes"
+  },
+  "svar": {
+   "section": "2.1",
+   "file": "chapters/02-describe.md",
+   "line": 37,
+   "title": "sample variance",
+   "md": "> **Formula: sample variance**\n>\n> $$s^2 = \\frac{1}{n-1}\\sum_{i=1}^{n}(x_i - \\bar x)^2$$\n>\n> - $s^2$: the sample variance; $s = \\sqrt{s^2}$ the standard deviation\n> - $n - 1$: the degrees of freedom left after estimating $\\bar x$\n>\n> **When.** Spread of a sample; divide by $n$ instead for a whole population.",
+   "explore": "spread"
+  },
+  "grouped-median": {
+   "section": "2.1",
+   "file": "chapters/02-describe.md",
+   "line": 136,
+   "title": "median of grouped data",
+   "md": "> **Formula: median of grouped data**\n>\n> $$\\text{Median} = L + \\frac{N/2 - c}{f} \\times h$$\n>\n> - $L$: the lower limit of the median class (the first class whose cumulative frequency reaches $N/2$)\n> - $c$: the cumulative frequency before it; $f$: its frequency; $h$: the class width\n>\n> **When.** Data given as classes and frequencies.",
+   "explore": ""
+  },
+  "zscore": {
+   "section": "2.2",
+   "file": "chapters/02-describe.md",
+   "line": 328,
+   "title": "z-score",
+   "md": "> **Formula: z-score**\n>\n> $$z = \\frac{x - \\mu}{\\sigma}$$\n>\n> - $x$: the value; $\\mu$, $\\sigma$: the mean and standard deviation of the distribution\n> - $z$: its distance from the mean in standard deviations\n>\n> **When.** Normal probabilities from a table, comparing values on different scales.",
+   "explore": "normal-area"
+  },
+  "t-one-f": {
+   "section": "3.2",
+   "file": "chapters/03-inference.md",
+   "line": 164,
+   "title": "one-sample t statistic",
+   "md": "> **Formula: one-sample t statistic**\n>\n> $$t = \\frac{\\bar x - \\mu_0}{s/\\sqrt{n}}, \\qquad \\text{df} = n - 1$$\n>\n> - $\\bar x$: the sample mean; $\\mu_0$: the mean H₀ claims\n> - $s/\\sqrt{n}$: the **standard error** of the mean\n>\n> **When.** Testing a claimed mean when σ is unknown.",
+   "explore": "t-one"
+  },
+  "ols-b1": {
+   "section": "4.1",
+   "file": "chapters/04-regression.md",
+   "line": 73,
+   "title": "the least-squares slope and intercept",
+   "md": "> **Formula: the least-squares slope and intercept**\n>\n> $$b_1 = \\frac{n\\sum x_i y_i - \\sum x_i \\sum y_i}{n\\sum x_i^2 - \\left(\\sum x_i\\right)^2} = \\frac{\\sum (x_i - \\bar x)(y_i - \\bar y)}{\\sum (x_i - \\bar x)^2}, \\qquad b_0 = \\bar y - b_1 \\bar x$$\n>\n> - $b_1$: the slope, the change in $\\hat y$ for one unit more of $x$\n> - $b_0$: the intercept, $\\hat y$ when $x = 0$\n>\n> **When.** Fitting a straight line to (x, y) pairs; the first form is the one for a table of sums.",
+   "explore": "fit-by-hand"
+  },
+  "normal-eq": {
+   "section": "4.2",
+   "file": "chapters/04-regression.md",
+   "line": 265,
+   "title": "the normal equations in matrix form",
+   "md": "> **Formula: the normal equations in matrix form**\n>\n> $$\\hat{\\boldsymbol\\beta} = (X^\\top X)^{-1} X^\\top \\mathbf y$$\n>\n> - $X$: the n × (p + 1) design matrix, first column all 1s\n> - $\\mathbf y$: the column of outputs; $\\hat{\\boldsymbol\\beta}$: the coefficients, intercept first\n>\n> **When.** Least squares with several inputs.",
+   "explore": ""
+  },
+  "ridge-f": {
+   "section": "5.1",
+   "file": "chapters/05-ml-regression.md",
+   "line": 85,
+   "title": "Ridge and Lasso objectives",
+   "md": "> **Formula: Ridge and Lasso objectives**\n>\n> $$\\text{Ridge: } \\min_\\beta \\sum_i (y_i - x_i^\\top\\beta)^2 + \\lambda\\sum_j \\beta_j^2 \\qquad \\text{Lasso: } \\min_\\beta \\sum_i (y_i - x_i^\\top\\beta)^2 + \\lambda\\sum_j |\\beta_j|$$\n>\n> - $\\lambda$: the penalty strength, chosen by cross-validation\n> - $\\beta_j$: the coefficients (the intercept is not penalised)\n>\n> **When.** Many inputs, correlated inputs, or a need to select features.",
+   "explore": "shrink"
+  }
+ },
+ "cards": [
+  {
+   "kind": "term",
+   "id": "sigma-notation",
+   "front": "What is **Summation notation (Σ)**?",
+   "back": "> **Summation notation (Σ)** · a short way to write \"add up these terms\": $\\sum_{i=1}^{n} x_i$ means $x_1 + x_2 + \\dots + x_n$.\n>\n> **Background.** Σ is the Greek capital sigma, for \"sum\". The letter under it, $i$, is the **index**: it counts 1, 2, 3 up to the number on top, $n$. $x_i$ is \"the i-th value of x\".\n>\n> **Example.** For the class of eight, $\\sum_{i=1}^{8} x_i = 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 = 44$ hours.\n>\n> **Not to be confused with.** Π (capital pi), which *multiplies* the terms; you meet it in naive Bayes (chapter 6).\n>\n> **Used for.** Every formula in this book.",
+   "section": "1.1"
+  },
+  {
+   "kind": "term",
+   "id": "weighted-mean",
+   "front": "What is **Weighted mean**?",
+   "back": "> **Weighted mean** · the mean in which each value $x_i$ counts $w_i$ times: $\\bar x_w = \\frac{\\sum w_i x_i}{\\sum w_i}$.\n>\n> **Background.** When every weight is 1, it is the ordinary mean. Weights are often counts (frequencies) or importance (credits).\n>\n> **Example.** Grades 9 (4 credits), 7 (3 credits) and 8 (2 credits): $\\bar x_w = (36 + 21 + 16)/9 = 73/9 = 8.11$.\n>\n> **Not to be confused with.** The mean of the three grades, $(9 + 7 + 8)/3 = 8$, which ignores the credits.\n>\n> **Used for.** Grouped data (chapter 2), the expected value of a random variable, and ensemble votes (chapter 7).",
+   "section": "1.1"
+  },
+  {
+   "kind": "term",
+   "id": "derivative",
+   "front": "What is **Derivative**?",
+   "back": "> **Derivative** · the rate at which a function changes as its input changes: the slope of the curve at a point, written $\\frac{d}{dx} f(x)$ or $f'(x)$.\n>\n> **Background.** At the bottom (or top) of a smooth curve the slope is zero, so **setting the derivative to 0 finds the minimum**. When a function has several inputs, the slope along one input with the others held still is a **partial derivative**, $\\frac{\\partial f}{\\partial \\beta}$; the list of all of them is the **gradient**.\n>\n> **Example.** $f(c) = (c - 3)^2$ has $f'(c) = 2(c - 3)$, which is 0 at $c = 3$: the bottom of the parabola.\n>\n> **Not to be confused with.** The value of the function: at the minimum the *slope* is 0, not the function.\n>\n> **Used for.** Least squares (§1.2, chapter 4), logistic regression and gradient descent (chapter 6), backpropagation (chapter 7).",
+   "section": "1.2"
+  },
+  {
+   "kind": "term",
+   "id": "least-squares-idea",
+   "front": "What is **Least squares**?",
+   "back": "> **Least squares** · choosing the unknown (a number, a line, the weights of a model) that makes the sum of squared errors as small as possible.\n>\n> **Background.** It was published by Legendre (1805) and Gauss. Squared errors are smooth, so calculus finds the minimum exactly; large errors are punished more than small ones.\n>\n> **Example.** The number closest to the eight hours in least squares is their mean, 5.5 (derived below).\n>\n> **Not to be confused with.** Least absolute deviations, $\\sum |x_i - c|$, whose minimiser is the median.\n>\n> **Used for.** Regression (chapter 4), Ridge and Lasso (chapter 5), k-means (chapter 8).",
+   "section": "1.2"
+  },
+  {
+   "kind": "term",
+   "id": "matrix",
+   "front": "What is **Matrix**?",
+   "back": "> **Matrix** · a rectangular table of numbers with $n$ rows and $p$ columns; a **vector** is a matrix with one column.\n>\n> **Background.** The **transpose** $X^\\top$ swaps rows and columns. Two matrices multiply when the columns of the first equal the rows of the second: entry $(i, j)$ of $AB$ is row $i$ of $A$ dotted with column $j$ of $B$. The **inverse** $A^{-1}$ undoes $A$: $AA^{-1} = I$, the identity.\n>\n> **Example.** For the 2×2 matrix $A = \\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}$, $A^{-1} = \\frac{1}{ad - bc}\\begin{bmatrix} d & -b \\\\ -c & a \\end{bmatrix}$, and it exists only if the **determinant** $ad - bc \\ne 0$.\n>\n> **Not to be confused with.** Multiplying entry by entry; matrix multiplication is rows times columns.\n>\n> **Used for.** Multiple regression (chapter 4), PCA (chapter 8), neural networks (chapter 7).",
+   "section": "1.3"
+  },
+  {
+   "kind": "term",
+   "id": "probability-rules",
+   "front": "What is **Rules of probability**?",
+   "back": "> **Rules of probability** · the four rules that combine probabilities: complement, addition, multiplication, and total probability.\n>\n> **Background.** Complement: $P(\\text{not } A) = 1 - P(A)$. Addition: $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$. Multiplication: $P(A \\cap B) = P(A)\\,P(B \\mid A)$, and $= P(A)P(B)$ when $A$ and $B$ are **independent**. Total probability: $P(B) = P(B \\mid A)P(A) + P(B \\mid \\text{not }A)P(\\text{not }A)$.\n>\n> **Example.** 6 of the 8 students passed: P(pass) = 0.75, P(fail) = 0.25.\n>\n> **Not to be confused with.** Mutually exclusive (cannot both happen) and independent (one tells you nothing about the other): two exclusive events with positive probability are never independent.\n>\n> **Used for.** Every probability in chapters 2, 3, 6 and 9.",
+   "section": "1.3"
+  },
+  {
+   "kind": "term",
+   "id": "bayes-rule",
+   "front": "What is **Bayes' rule**?",
+   "back": "> **Bayes' rule** · how to reverse a conditional probability: $P(A \\mid B) = \\frac{P(B \\mid A)\\,P(A)}{P(B)}$.\n>\n> **Background.** $P(A)$ is the **prior** (belief before the evidence), $P(B \\mid A)$ the **likelihood**, $P(A \\mid B)$ the **posterior** (belief after). The denominator comes from total probability.\n>\n> **Example.** A plagiarism checker flags 95% of copied reports and wrongly flags 5% of honest ones; 10% of reports are copied. Given a flag, the chance a report was copied is $\\frac{0.95 \\times 0.1}{0.95 \\times 0.1 + 0.05 \\times 0.9} = 0.679$: far from 95%.\n>\n> **Not to be confused with.** $P(B \\mid A)$: \"flagged given copied\" (0.95) is not \"copied given flagged\" (0.68).\n>\n> **Used for.** Naive Bayes (chapter 6), Bayesian inference (chapter 9).",
+   "section": "1.3"
+  },
+  {
+   "kind": "term",
+   "id": "mean-median-mode",
+   "front": "What is **Measures of central tendency**?",
+   "back": "> **Measures of central tendency** · the mean (the balance point, $\\bar x = \\sum x_i / n$), the median (the middle value when sorted) and the mode (the most frequent value).\n>\n> **Background.** The median ignores how far the extremes are, so it resists **outliers**: one topper's 100 moves the mean but not the median. For a symmetric distribution the three coincide; in a **right-skewed** one (a long tail of large values, like incomes) mean > median > mode.\n>\n> **Example.** Marks 45, 50, 55, 58, 66, 70, 74, 82: mean 62.5, median (58 + 66)/2 = 62, no mode (no value repeats).\n>\n> **Not to be confused with.** The mid-range (min + max)/2, which uses only two values.\n>\n> **Used for.** Every summary, and the centre of every test in chapter 3.",
+   "section": "2.1"
+  },
+  {
+   "kind": "term",
+   "id": "variance",
+   "front": "What is **Variance and standard deviation**?",
+   "back": "> **Variance and standard deviation** · the variance is the average squared deviation from the mean; the standard deviation is its square root, back in the data's own units.\n>\n> **Background.** The **sample** variance divides by $n - 1$: $s^2 = \\sum (x_i - \\bar x)^2 / (n - 1)$. The **population** variance divides by $n$: $\\sigma^2 = \\sum (x_i - \\mu)^2 / N$. Dividing by $n - 1$ corrects for the fact that the sample mean sits closer to its own data than the true mean does (**Bessel's correction**), so $s^2$ is unbiased.\n>\n> **Example.** For hours 2 to 9, $\\sum (x_i - 5.5)^2 = 42$, so $s^2 = 42/7 = 6$ and $s = 2.449$ hours.\n>\n> **Not to be confused with.** The range (max − min), which uses only the two extremes.\n>\n> **Used for.** z-scores (§2.2), every test statistic (chapter 3), R² (chapter 4).",
+   "section": "2.1"
+  },
+  {
+   "kind": "term",
+   "id": "quartiles",
+   "front": "What is **Quartiles and interquartile range**?",
+   "back": "> **Quartiles and interquartile range** · Q₁, Q₂ (the median) and Q₃ cut the sorted data into four equal parts; IQR = Q₃ − Q₁ is the spread of the middle half.\n>\n> **Background.** Indian textbooks (N G Das) take Q₁ as the $\\frac{n+1}{4}$-th value and Q₃ as the $\\frac{3(n+1)}{4}$-th, interpolating between neighbours; numpy and pandas use a slightly different position, $1 + (n-1)p$. Both are correct conventions: in an exam, use the textbook's and name it. A **box plot** draws the **five-number summary** (min, Q₁, median, Q₃, max); points beyond $1.5 \\times$ IQR from the box are drawn as **outliers**.\n>\n> **Example.** For the eight marks, the 2.25th value is Q₁ = 50 + 0.25×(55 − 50) = 51.25.\n>\n> **Not to be confused with.** Percentiles in general: Q₁ is the 25th percentile.\n>\n> **Used for.** Robust spread, outlier detection, and the box plot in lab 2.",
+   "section": "2.1"
+  },
+  {
+   "kind": "term",
+   "id": "random-variable",
+   "front": "What is **Random variable**?",
+   "back": "> **Random variable** · a quantity whose value depends on chance, described by its **distribution**: the probability of each value (discrete) or a density curve (continuous).\n>\n> **Background.** Its **expected value** $E[X] = \\sum x\\,P(x)$ is the probability-weighted mean (§1.1); its variance is $E[(X - \\mu)^2]$. A discrete variable has a **probability mass function** $P(X = x)$; a continuous one has a **density**, and probabilities are areas under it.\n>\n> **Example.** X = number of heads in 3 tosses: P(0) = 1/8, P(1) = 3/8, P(2) = 3/8, P(3) = 1/8; E[X] = 1.5.\n>\n> **Not to be confused with.** A sample: a sample is data you have; a distribution is the model of where data come from.\n>\n> **Used for.** Every probability and test in chapters 2, 3 and 9.",
+   "section": "2.2"
+  },
+  {
+   "kind": "term",
+   "id": "binomial",
+   "front": "What is **Binomial distribution**?",
+   "back": "> **Binomial distribution** · the number of successes in $n$ independent trials, each a success with probability $p$: $P(X = k) = \\binom{n}{k} p^k (1 - p)^{n - k}$.\n>\n> **Background.** Mean $np$, variance $np(1 - p)$. Each trial is a **Bernoulli trial** (two outcomes).\n>\n> **Example.** 70% of students pass a quiz; of 10, the chance exactly 8 pass is $\\binom{10}{8} 0.7^8 0.3^2 = 0.2335$.\n>\n> **Not to be confused with.** Poisson (§2.2, below): binomial has a fixed number of trials; Poisson counts events with no upper limit.\n>\n> **Used for.** Pass/fail counts, clicks, defects; logistic regression's model of a yes/no outcome (chapter 6).",
+   "section": "2.2"
+  },
+  {
+   "kind": "term",
+   "id": "poisson",
+   "front": "What is **Poisson distribution**?",
+   "back": "> **Poisson distribution** · the number of events in a fixed interval when they happen independently at an average rate $\\lambda$: $P(X = k) = \\frac{e^{-\\lambda}\\lambda^k}{k!}$.\n>\n> **Background.** Mean and variance are both $\\lambda$. It is the limit of the binomial when $n$ is large and $p$ small with $np = \\lambda$.\n>\n> **Example.** A server gets 3 errors an hour on average: P(no error in an hour) = $e^{-3} = 0.0498$.\n>\n> **Not to be confused with.** The exponential distribution, which models the *time between* Poisson events.\n>\n> **Used for.** Arrivals, defects, rare events.",
+   "section": "2.2"
+  },
+  {
+   "kind": "term",
+   "id": "normal",
+   "front": "What is **Normal distribution**?",
+   "back": "> **Normal distribution** · the symmetric bell curve with mean $\\mu$ and standard deviation $\\sigma$: density $f(x) = \\frac{1}{\\sigma\\sqrt{2\\pi}} e^{-(x - \\mu)^2 / 2\\sigma^2}$.\n>\n> **Background.** The **central limit theorem** explains why it is everywhere: the mean of many independent effects is approximately normal, whatever their own shape. About 68%, 95% and 99.7% of values lie within 1, 2 and 3 standard deviations of the mean (the **empirical rule**).\n>\n> **Example.** If marks are N(60, 10²), about 95% of students score between 40 and 80.\n>\n> **Not to be confused with.** The t distribution (chapter 3), which has heavier tails and is used when σ is estimated.\n>\n> **Used for.** z-scores, confidence intervals and tests (chapter 3), regression errors (chapter 4). (§2.2)",
+   "section": "2.2"
+  },
+  {
+   "kind": "term",
+   "id": "z-score",
+   "front": "What is **z-score**?",
+   "back": "> **z-score** · how many standard deviations a value lies from the mean: $z = \\frac{x - \\mu}{\\sigma}$.\n>\n> **Background.** Standardising turns any normal into the **standard normal** N(0, 1), whose areas are in the z-table (or `normal_cdf`).\n>\n> **Example.** In N(60, 10²) a mark of 75 has z = 1.5; P(X < 75) = Φ(1.5) = 0.9332.\n>\n> **Not to be confused with.** The t statistic, which divides by an estimated standard error.\n>\n> **Used for.** Comparing values on different scales, normal probabilities, the z-test.",
+   "section": "2.2"
+  },
+  {
+   "kind": "term",
+   "id": "hypothesis-test",
+   "front": "What is **Hypothesis test**?",
+   "back": "> **Hypothesis test** · a procedure that decides whether data are surprising enough to reject a default claim, the **null hypothesis** H₀, in favour of an **alternative** H₁.\n>\n> **Background.** The steps are always: state H₀ and H₁; choose the **significance level** α (usually 0.05); compute a **test statistic** that measures how far the data are from what H₀ predicts; find the **p-value** (or compare with a **critical value**); decide. A test is **two-tailed** when H₁ says \"different\" (≠) and **one-tailed** when it says \"greater\" or \"less\".\n>\n> **Example.** H₀: μ = 70; H₁: μ ≠ 70; α = 0.05. The data give t = 0.94 and p = 0.38 > 0.05: do not reject H₀.\n>\n> **Not to be confused with.** Proving H₀: failing to reject H₀ means the data are consistent with it, not that it is true.\n>\n> **Used for.** Every question of Module 2 and lab 3.",
+   "section": "3.1"
+  },
+  {
+   "kind": "term",
+   "id": "p-value",
+   "front": "What is **p-value**?",
+   "back": "> **p-value** · the probability, *if H₀ were true*, of getting a test statistic at least as extreme as the one observed.\n>\n> **Background.** A small p-value means the data would be rare under H₀, so we doubt H₀. **α** is the threshold fixed in advance: reject when p ≤ α. Equivalently, reject when the statistic falls beyond the **critical value** that cuts off area α in the tail(s).\n>\n> **Example.** p = 0.03 says: if the true mean were 70, a sample this far from 70 would turn up only 3 times in 100.\n>\n> **Not to be confused with.** The probability that H₀ is true. The p-value is computed *assuming* H₀, so it cannot be the probability of H₀ (that is a Bayesian question, chapter 9).\n>\n> **Used for.** Every decision in this chapter and in regression output.",
+   "section": "3.1"
+  },
+  {
+   "kind": "term",
+   "id": "type-errors",
+   "front": "What is **Type I and type II errors**?",
+   "back": "> **Type I and type II errors** · a **type I error** rejects a true H₀ (a false alarm); a **type II error** keeps a false H₀ (a missed effect).\n>\n> **Background.** P(type I) = α, which we choose. P(type II) = β depends on the true effect and the sample size; **power** = 1 − β, the chance of detecting a real effect. Lowering α raises β: for a fixed sample you cannot shrink both. Only more data does.\n>\n> **Example.** A drug test declares a useless drug effective: type I. It misses a drug that works: type II.\n>\n> **Not to be confused with.** The false positives of a classifier (chapter 6), which are the same idea counted over many predictions.\n>\n> **Used for.** Choosing α and sample size; the 5-mark \"explain type I and type II errors\" question.",
+   "section": "3.1"
+  },
+  {
+   "kind": "term",
+   "id": "t-test",
+   "front": "What is **t-test**?",
+   "back": "> **t-test** · a test about means when σ is estimated by $s$: the statistic $t = \\frac{\\text{difference}}{\\text{its standard error}}$ follows a t distribution.\n>\n> **Background.** **One-sample**: $t = \\frac{\\bar x - \\mu_0}{s/\\sqrt n}$, df = n − 1. **Two-sample** (independent groups, equal variances): the pooled variance $s_p^2 = \\frac{(n_1 - 1)s_1^2 + (n_2 - 1)s_2^2}{n_1 + n_2 - 2}$, $t = \\frac{\\bar x_1 - \\bar x_2}{s_p\\sqrt{1/n_1 + 1/n_2}}$, df = n₁ + n₂ − 2 (Welch's version drops the equal-variance assumption). **Paired** (the same subjects twice): a one-sample t on the differences.\n>\n> **Example.** Hours of the class of eight against a claimed 4: t = (5.5 − 4)/(2.449/√8) = 1.732, df = 7, p = 0.127.\n>\n> **Not to be confused with.** The z-test, which uses the known σ and the normal curve.\n>\n> **Used for.** Comparing means: Module 2 and lab 3.",
+   "section": "3.2"
+  },
+  {
+   "kind": "term",
+   "id": "chi-square-test",
+   "front": "What is **Chi-square test of independence**?",
+   "back": "> **Chi-square test of independence** · a test of whether two categorical variables are related, from a table of counts: $\\chi^2 = \\sum \\frac{(O - E)^2}{E}$ with $E = \\frac{\\text{row total} \\times \\text{column total}}{N}$.\n>\n> **Background.** Under H₀ (independence) $\\chi^2$ follows a chi-square distribution with $(r - 1)(c - 1)$ degrees of freedom. Large values mean the observed counts are far from independence. The approximation needs every expected count to be at least about 5.\n>\n> **Example.** 2×2 table of attended/not × passed/failed: df = 1; critical value at 5% is 3.841.\n>\n> **Not to be confused with.** The chi-square goodness-of-fit test (one variable against a claimed distribution), which uses the same statistic with df = categories − 1.\n>\n> **Used for.** Categorical data: Module 2, lab 3.",
+   "section": "3.2"
+  },
+  {
+   "kind": "term",
+   "id": "permutation-test",
+   "front": "What is **Permutation test**?",
+   "back": "> **Permutation test** · a test that builds the statistic's distribution under H₀ by shuffling the group labels, instead of assuming a t or χ² curve.\n>\n> **Background.** If the label (section A or B) does not matter, every way of re-dividing the pooled values is equally likely. Compute the statistic for each re-division (or for thousands of random shuffles); the p-value is the fraction at least as extreme as the observed one. It needs no normality and works for any statistic.\n>\n> **Example.** For the two sections above there are $\\binom{10}{5} = 252$ splits; few give a difference as large as the observed −4.2.\n>\n> **Not to be confused with.** The bootstrap, which resamples *with replacement* to estimate uncertainty.\n>\n> **Used for.** Lab 3 (\"permutation and randomisation tests\") and any small or odd-shaped sample.",
+   "section": "3.2"
+  },
+  {
+   "kind": "term",
+   "id": "simple-regression",
+   "front": "What is **Simple linear regression**?",
+   "back": "> **Simple linear regression** · fitting the line $\\hat y = b_0 + b_1 x$ that minimises the sum of squared **residuals** $e_i = y_i - \\hat y_i$, the vertical gaps between the points and the line.\n>\n> **Background.** This is **ordinary least squares (OLS)** (§1.2). The model behind it is $y = \\beta_0 + \\beta_1 x + \\varepsilon$, with errors $\\varepsilon$ of mean 0 and constant variance; $b_0$, $b_1$ estimate $\\beta_0$, $\\beta_1$. The line always passes through $(\\bar x, \\bar y)$, and its residuals sum to 0.\n>\n> **Example.** For the class of eight: $\\hat y = 34.61 + 5.07x$; each extra weekly hour is worth about 5 marks.\n>\n> **Not to be confused with.** Correlation (below), which measures the strength of a straight-line relation but predicts nothing and is symmetric in x and y.\n>\n> **Used for.** The regression numericals of Module 3 and lab 4; the base of every model in chapter 5.",
+   "section": "4.1"
+  },
+  {
+   "kind": "term",
+   "id": "r-squared",
+   "front": "What is **Coefficient of determination (R²)**?",
+   "back": "> **Coefficient of determination (R²)** · the fraction of the variation in $y$ that the line explains: $R^2 = 1 - \\frac{SSE}{SST}$.\n>\n> **Background.** $SST = \\sum (y_i - \\bar y)^2$ is the total variation (the error of predicting everyone by the mean); $SSE = \\sum e_i^2$ is what the line leaves unexplained. $R^2$ runs from 0 (no better than the mean) to 1 (every point on the line). In simple regression $R^2 = r^2$.\n>\n> **Example.** For the class of eight, R² = 0.964: hours explain 96.4% of the variation in marks.\n>\n> **Not to be confused with.** Proof of cause: a high R² says the line fits, not that hours *cause* marks.\n>\n> **Used for.** Judging a fit; comparing models (chapter 5 adds a penalty for complexity).",
+   "section": "4.1"
+  },
+  {
+   "kind": "term",
+   "id": "correlation",
+   "front": "What is **Correlation coefficient**?",
+   "back": "> **Correlation coefficient** · Pearson's $r = \\frac{\\sum (x_i - \\bar x)(y_i - \\bar y)}{\\sqrt{\\sum (x_i - \\bar x)^2 \\sum (y_i - \\bar y)^2}}$, between −1 and +1, measures the strength and direction of a straight-line relation.\n>\n> **Background.** $r$ has no units and is symmetric in x and y. **Spearman's** $\\rho = 1 - \\frac{6\\sum d_i^2}{n(n^2 - 1)}$ is Pearson's r on the ranks: it measures any monotone relation and resists outliers.\n>\n> **Example.** Hours and marks: r = 0.982.\n>\n> **Not to be confused with.** The slope: r = 0.98 with slope 5 and r = 0.98 with slope 0.05 are equally strong relations on different scales.\n>\n> **Used for.** Exploring relations; feature selection; the correlation numericals.",
+   "section": "4.1"
+  },
+  {
+   "kind": "term",
+   "id": "multiple-regression",
+   "front": "What is **Multiple linear regression**?",
+   "back": "> **Multiple linear regression** · least squares with several inputs: $\\hat{\\boldsymbol\\beta} = (X^\\top X)^{-1} X^\\top \\mathbf y$, where the **design matrix** $X$ has a column of 1s (for the intercept) and one column per input.\n>\n> **Background.** $X^\\top X \\hat{\\boldsymbol\\beta} = X^\\top \\mathbf y$ are the **normal equations**, the matrix form of the two equations of §4.1. Each coefficient is the effect of its input *holding the others fixed*. If two inputs are nearly copies of each other (**multicollinearity**), $X^\\top X$ is nearly singular and the coefficients become unstable: the motivation for Ridge regression (chapter 5).\n>\n> **Example.** Marks on hours and attendance, for the class of eight, below.\n>\n> **Not to be confused with.** Running two simple regressions: the coefficients of a multiple regression change when inputs are correlated.\n>\n> **Used for.** Lab 4(A); every linear model in chapters 5 and 6.",
+   "section": "4.2"
+  },
+  {
+   "kind": "term",
+   "id": "anova",
+   "front": "What is **One-way analysis of variance (ANOVA)**?",
+   "back": "> **One-way analysis of variance (ANOVA)** · a test of whether $k$ group means are all equal, by comparing the variation *between* groups with the variation *within* them: $F = \\frac{SSB/(k - 1)}{SSW/(N - k)}$.\n>\n> **Background.** $SST = SSB + SSW$: the total variation splits into a between-groups part, $SSB = \\sum n_j (\\bar x_j - \\bar{\\bar x})^2$, and a within-groups part, $SSW = \\sum\\sum (x - \\bar x_j)^2$. Under H₀ (all means equal) F follows an F distribution with $(k - 1, N - k)$ degrees of freedom. A large F says the groups differ more than chance spread explains.\n>\n> **Example.** Three methods with means 5, 7 and 9 and small spreads give a large F and a tiny p-value.\n>\n> **Not to be confused with.** Testing variances: ANOVA uses variances to test *means*.\n>\n> **Used for.** Lab 4(B); the F test of a regression model; designed experiments (chapter 9).",
+   "section": "4.2"
+  },
+  {
+   "kind": "term",
+   "id": "model-vs-algorithm",
+   "front": "What is **Model-based and algorithmic methods**?",
+   "back": "> **Model-based and algorithmic methods** · a **model-based** (parametric) method assumes a form for the relation, such as a line, and learns its few parameters; an **algorithmic** (non-parametric) method assumes no form and predicts straight from the stored examples by a rule, such as \"average the nearest neighbours\". (§5.2)\n>\n> **Background.** Both are judged the same way: fit on a **training set**, measure error on a separate **test set** the model never saw. OLS is model-based; k-nearest neighbours (§5.2) is algorithmic. Model-based methods need less data and are easy to interpret but are wrong if the form is wrong; algorithmic ones adapt to any shape but need more data and say little about *why*.\n>\n> **Example.** Predicting marks: OLS learns two numbers ($b_0$, $b_1$); kNN keeps all eight students and averages the nearest ones. (§5.2)\n>\n> **Not to be confused with.** Supervised and unsupervised: both kinds here are supervised (they learn from known answers).\n>\n> **Used for.** The Module 4 question \"differentiate algorithmic and model-based frameworks\".",
+   "section": "5.1"
+  },
+  {
+   "kind": "term",
+   "id": "regularisation",
+   "front": "What is **Regularisation**?",
+   "back": "> **Regularisation** · adding a penalty $\\lambda \\times (\\text{size of the coefficients})$ to the training error, so the fit prefers small coefficients.\n>\n> **Background.** $\\lambda \\ge 0$ is a **tuning parameter**: $\\lambda = 0$ gives OLS; a large $\\lambda$ shrinks every coefficient towards 0. It is chosen by cross-validation (chapter 6). Inputs must be **standardised** first, or the penalty punishes inputs measured in small units unfairly.\n>\n> **Example.** Ridge and Lasso, below.\n>\n> **Not to be confused with.** Normalising the data, which changes the inputs, not the objective.\n>\n> **Used for.** Ridge, Lasso, logistic regression with a penalty, weight decay in neural networks.",
+   "section": "5.1"
+  },
+  {
+   "kind": "term",
+   "id": "ridge",
+   "front": "What is **Ridge regression**?",
+   "back": "> **Ridge regression** · least squares plus an L2 penalty: minimise $\\sum (y_i - \\hat y_i)^2 + \\lambda \\sum_j \\beta_j^2$; solution $\\hat\\beta = (X^\\top X + \\lambda I)^{-1} X^\\top y$.\n>\n> **Background.** Adding $\\lambda I$ makes $X^\\top X$ invertible even under multicollinearity. Ridge shrinks all coefficients smoothly towards 0 but never makes one exactly 0.\n>\n> **Example.** One centred input with $S_{xy} = 30$, $S_{xx} = 10$: OLS slope 3; Ridge with λ = 5 gives 30/(10 + 5) = 2.\n>\n> **Not to be confused with.** Lasso, which can set coefficients to exactly 0.\n>\n> **Used for.** Many correlated inputs; lab 5(B).",
+   "section": "5.1"
+  },
+  {
+   "kind": "term",
+   "id": "lasso",
+   "front": "What is **Lasso regression**?",
+   "back": "> **Lasso regression** · least squares plus an L1 penalty: minimise $\\sum (y_i - \\hat y_i)^2 + \\lambda \\sum_j |\\beta_j|$.\n>\n> **Background.** Because $|\\beta|$ has a corner at 0, the best $\\beta$ is often exactly 0: Lasso **selects features**. For one centred input the solution is the **soft threshold** $\\hat\\beta = \\text{sign}(S_{xy})\\max(|S_{xy}| - \\lambda/2, 0)/S_{xx}$. There is no closed form with many inputs; it is solved by coordinate descent.\n>\n> **Example.** With $S_{xy} = 30$, $S_{xx} = 10$: λ = 20 gives (30 − 10)/10 = 2; λ = 60 or more gives 0, the input dropped.\n>\n> **Not to be confused with.** Ridge, which shrinks but keeps every input.\n>\n> **Used for.** Choosing a few important inputs from many; lab 5(C).",
+   "section": "5.1"
+  },
+  {
+   "kind": "term",
+   "id": "knn",
+   "front": "What is **k-nearest neighbours (kNN)**?",
+   "back": "> **k-nearest neighbours (kNN)** · predicts a new point from the $k$ training points closest to it: the majority class (classification) or the mean value (regression).\n>\n> **Background.** Distance is usually **Euclidean**, $d = \\sqrt{\\sum_j (q_j - x_j)^2}$, so inputs must be on comparable scales. Small $k$ follows the training data closely (low bias, high variance); large $k$ smooths (high bias, low variance). Odd $k$ avoids ties in two-class votes. Nothing is learned in advance: kNN is a **lazy learner**, and all the work happens at prediction.\n>\n> **Example.** Below.\n>\n> **Not to be confused with.** k-means (chapter 8), which groups unlabelled points; kNN predicts labels from labelled ones.\n>\n> **Used for.** Lab 5; the kNN numericals.",
+   "section": "5.2"
+  },
+  {
+   "kind": "trap",
+   "id": "trap-1",
+   "front": "True or false: the deviations from the mean add up to the spread.",
+   "back": "False: it is the usual wrong belief here. The truth is taught in §1.1.",
+   "section": "1.1"
+  },
+  {
+   "kind": "trap",
+   "id": "trap-2",
+   "front": "True or false: at the minimum the function equals zero.",
+   "back": "False: it is the usual wrong belief here. The truth is taught in §1.2.",
+   "section": "1.2"
+  },
+  {
+   "kind": "trap",
+   "id": "trap-3",
+   "front": "True or false: P(A given B) equals P(B given A).",
+   "back": "False: it is the usual wrong belief here. The truth is taught in §1.3.",
+   "section": "1.3"
+  },
+  {
+   "kind": "trap",
+   "id": "trap-4",
+   "front": "True or false: exclusive events are independent.",
+   "back": "False: it is the usual wrong belief here. The truth is taught in §1.3.",
+   "section": "1.3"
+  },
+  {
+   "kind": "trap",
+   "id": "trap-5",
+   "front": "True or false: an outlier moves the median as much as the mean.",
+   "back": "False: it is the usual wrong belief here. The truth is taught in §2.1.",
+   "section": "2.1"
+  },
+  {
+   "kind": "trap",
+   "id": "trap-6",
+   "front": "True or false: the curve's height is the probability of that value.",
+   "back": "False: it is the usual wrong belief here. The truth is taught in §2.2.",
+   "section": "2.2"
+  },
+  {
+   "kind": "trap",
+   "id": "trap-7",
+   "front": "True or false: the p-value is the probability that H0 is true.",
+   "back": "False: it is the usual wrong belief here. The truth is taught in §3.1.",
+   "section": "3.1"
+  },
+  {
+   "kind": "trap",
+   "id": "trap-8",
+   "front": "True or false: a permutation test assumes the data are normal.",
+   "back": "False: it is the usual wrong belief here. The truth is taught in §3.2.",
+   "section": "3.2"
+  },
+  {
+   "kind": "trap",
+   "id": "trap-9",
+   "front": "True or false: a high R squared proves that x causes y.",
+   "back": "False: it is the usual wrong belief here. The truth is taught in §4.1.",
+   "section": "4.1"
+  },
+  {
+   "kind": "trap",
+   "id": "trap-10",
+   "front": "True or false: a multiple regression coefficient equals the simple regression slope.",
+   "back": "False: it is the usual wrong belief here. The truth is taught in §4.2.",
+   "section": "4.2"
+  },
+  {
+   "kind": "trap",
+   "id": "trap-11",
+   "front": "True or false: ridge can set coefficients to exactly zero.",
+   "back": "False: it is the usual wrong belief here. The truth is taught in §5.1.",
+   "section": "5.1"
+  },
+  {
+   "kind": "trap",
+   "id": "trap-12",
+   "front": "True or false: kNN does not need scaled inputs.",
+   "back": "False: it is the usual wrong belief here. The truth is taught in §5.2.",
+   "section": "5.2"
+  },
+  {
+   "kind": "recall",
+   "id": "sigma-rules",
+   "front": "Recite: **the three rules for moving Σ** (3)\n\nHook: *Constants Split Neatly*",
+   "back": "1. Constant out: Σ c·xᵢ = c·Σ xᵢ\n2. Split: Σ (xᵢ + yᵢ) = Σ xᵢ + Σ yᵢ\n3. N copies: Σ c over n terms = n·c",
+   "section": "1.1"
+  },
+  {
+   "kind": "recall",
+   "id": "deriv-rules",
+   "front": "Recite: **the four derivative rules** (4)\n\nHook: *Please Count Sums Carefully*",
+   "back": "1. Power: d/dx xᵏ = k·xᵏ⁻¹\n2. Constant: a constant alone gives 0; a constant factor stays\n3. Sum: the derivative of a sum is the sum of the derivatives\n4. Chain: outer derivative × inner derivative",
+   "section": "1.2"
+  },
+  {
+   "kind": "recall",
+   "id": "prob-rules",
+   "front": "Recite: **the four rules of probability** (4)\n\nHook: *Cats Always Meow Twice*",
+   "back": "1. Complement: P(not A) = 1 − P(A)\n2. Addition: P(A or B) = P(A) + P(B) − P(A and B)\n3. Multiplication: P(A and B) = P(A)·P(B | A)\n4. Total probability: P(B) = Σ P(B | Aᵢ)·P(Aᵢ)",
+   "section": "1.3"
+  },
+  {
+   "kind": "recall",
+   "id": "five-num",
+   "front": "Recite: **the five-number summary, low to high** (5)\n\nHook: *My Quiet Mouse Quietly Munches*",
+   "back": "1. Minimum\n2. Q₁, the lower quartile\n3. Median\n4. Q₃, the upper quartile\n5. Maximum",
+   "section": "2.1"
+  },
+  {
+   "kind": "recall",
+   "id": "empirical-within 1σ",
+   "front": "the empirical rule for a normal curve: **within 1σ**?",
+   "back": "about 68% of values",
+   "section": "2.2"
+  },
+  {
+   "kind": "recall",
+   "id": "empirical-within 2σ",
+   "front": "the empirical rule for a normal curve: **within 2σ**?",
+   "back": "about 95% (exactly 1.96σ for 95%)",
+   "section": "2.2"
+  },
+  {
+   "kind": "recall",
+   "id": "empirical-within 3σ",
+   "front": "the empirical rule for a normal curve: **within 3σ**?",
+   "back": "about 99.7%",
+   "section": "2.2"
+  },
+  {
+   "kind": "recall",
+   "id": "test-steps",
+   "front": "Recite: **the five steps of every hypothesis test** (5)\n\nHook: *Happy Students Calculate Probabilities Daily*",
+   "back": "1. Hypotheses: H₀ (no effect, the claim) and H₁ (the alternative), one- or two-tailed\n2. Significance level α, chosen before looking\n3. Compute the test statistic from the data\n4. P-value (or the critical value) from the statistic's distribution\n5. Decide: reject H₀ if p ≤ α, and say what that means in words",
+   "section": "3.1"
+  },
+  {
+   "kind": "recall",
+   "id": "errors-Type I",
+   "front": "the two errors: **Type I**?",
+   "back": "false alarm: reject a true H₀; probability α",
+   "section": "3.1"
+  },
+  {
+   "kind": "recall",
+   "id": "errors-Type II",
+   "front": "the two errors: **Type II**?",
+   "back": "miss: keep a false H₀; probability β; power = 1 − β",
+   "section": "3.1"
+  },
+  {
+   "kind": "recall",
+   "id": "corr-facts",
+   "front": "Recite: **four facts about r** (4)\n\nHook: *Unicorns Never Sing Sadly*",
+   "back": "1. Unit-free: changing marks to percentages does not change r\n2. Not causation: r measures association only\n3. Symmetric: r(x, y) = r(y, x), unlike the regression slope\n4. Squared, it is R² in simple regression",
+   "section": "4.1"
+  },
+  {
+   "kind": "recall",
+   "id": "anova-table",
+   "front": "Recite: **the columns of an ANOVA table** (5)\n\nHook: *Sources Share Degrees, Making F*",
+   "back": "1. Source: between groups, within groups, total\n2. Sum of squares: SSB, SSW, SST = SSB + SSW\n3. Degrees of freedom: k − 1, N − k, N − 1\n4. Mean square: MS = SS / df\n5. F = MSB / MSW",
+   "section": "4.2"
+  },
+  {
+   "kind": "recall",
+   "id": "mb-vs-alg-Model-based",
+   "front": "model-based against algorithmic: **Model-based**?",
+   "back": "assumes a form (a line); learns a few parameters; interpretable; wrong if the form is wrong",
+   "section": "5.1"
+  },
+  {
+   "kind": "recall",
+   "id": "mb-vs-alg-Algorithmic",
+   "front": "model-based against algorithmic: **Algorithmic**?",
+   "back": "uses the neighbours or a rule; no form assumed; flexible; needs more data",
+   "section": "5.1"
+  },
+  {
+   "kind": "recall",
+   "id": "ridge-lasso-Ridge",
+   "front": "Ridge against Lasso: **Ridge**?",
+   "back": "L2 penalty λΣβ²; rounds every coefficient down smoothly; keeps all inputs; closed form (XᵀX + λI)⁻¹Xᵀy",
+   "section": "5.1"
+  },
+  {
+   "kind": "recall",
+   "id": "ridge-lasso-Lasso",
+   "front": "Ridge against Lasso: **Lasso**?",
+   "back": "L1 penalty λΣ|β|; leaves some coefficients at exactly 0; selects features; solved iteratively",
+   "section": "5.1"
+  },
+  {
+   "kind": "recall",
+   "id": "weights-Module 3, regression and ANOVA",
+   "front": "where the hours (and the marks) are: **Module 3, regression and ANOVA**?",
+   "back": "8 of 40 hours, the largest single share",
+   "section": "10.1"
+  },
+  {
+   "kind": "recall",
+   "id": "weights-Modules 4 and 8, ML regression and prescriptive analytics",
+   "front": "where the hours (and the marks) are: **Modules 4 and 8, ML regression and prescriptive analytics**?",
+   "back": "6 hours each",
+   "section": "10.1"
+  },
+  {
+   "kind": "recall",
+   "id": "weights-Modules 3, 4, 8 together",
+   "front": "where the hours (and the marks) are: **Modules 3, 4, 8 together**?",
+   "back": "20 of 40 hours: half the paper",
+   "section": "10.1"
+  },
+  {
+   "kind": "recall",
+   "id": "qkinds",
+   "front": "Recite: **the five kinds of question** (5)\n\nHook: *Define, Derive, Compute, Compare, Trace*",
+   "back": "1. Define or explain: \"What is…\", \"Explain…\" → definition, formula with symbols, example, when used\n2. Derive: \"Show that…\", \"Derive…\" → start, each step with its rule, the result, the check (§1.2, §4.1)\n3. Compute: \"Find…\", \"Test…\", \"Fit…\" → table, formula with numbers, result, interpretation in words\n4. Compare: \"Differentiate…\", \"Compare…\" → one line each, a table of 4 to 6 rows, an example\n5. Trace an algorithm: \"Apply k-means / Apriori / kNN…\" → the state after each step, as the stepper shows",
+   "section": "10.1"
+  },
+  {
+   "kind": "formula",
+   "id": "mean",
+   "front": "Write the formula: **arithmetic mean**, and say what each symbol means.",
+   "back": "**Formula: arithmetic mean**\n$$\\bar x = \\frac{1}{n}\\sum_{i=1}^{n} x_i$$\n- $\\bar x$: the mean (\"x bar\")\n- $n$: how many values; $x_i$: the i-th value\n**When.** The typical value of a numeric column with no extreme outliers (otherwise prefer the median, chapter 2).",
+   "section": "1.1"
+  },
+  {
+   "kind": "formula",
+   "id": "wmean",
+   "front": "Write the formula: **weighted mean**, and say what each symbol means.",
+   "back": "**Formula: weighted mean**\n$$\\bar x_w = \\frac{\\sum_{i} w_i x_i}{\\sum_{i} w_i}$$\n- $w_i$: the weight of the i-th value (a count, a credit, an importance)\n- $x_i$: the i-th value\n**When.** Values count unequally: grouped data, credits, probabilities as weights.",
+   "section": "1.1"
+  },
+  {
+   "kind": "formula",
+   "id": "dsse",
+   "front": "Write the formula: **slope of the sum of squares**, and say what each symbol means.",
+   "back": "**Formula: slope of the sum of squares**\n$$\\frac{dS}{dc} = -2\\sum_{i=1}^{n}(x_i - c)$$\n- $S(c)$: the sum of squared distances from $c$ to the values\n- $c$: the candidate centre\n**When.** Finding the least-squares centre; the same steps, with a line instead of $c$, derive regression in chapter 4.",
+   "section": "1.2"
+  },
+  {
+   "kind": "formula",
+   "id": "bayes-f",
+   "front": "Write the formula: **Bayes' rule**, and say what each symbol means.",
+   "back": "**Formula: Bayes' rule**\n$$P(A \\mid B) = \\frac{P(B \\mid A)\\,P(A)}{P(B \\mid A)\\,P(A) + P(B \\mid \\bar A)\\,P(\\bar A)}$$\n- $P(A)$: the prior; $P(B \\mid A)$: the likelihood\n- $P(A \\mid B)$: the posterior, the belief after seeing $B$\n**When.** You know how evidence follows from causes and need the cause given the evidence.",
+   "section": "1.3"
+  },
+  {
+   "kind": "formula",
+   "id": "svar",
+   "front": "Write the formula: **sample variance**, and say what each symbol means.",
+   "back": "**Formula: sample variance**\n$$s^2 = \\frac{1}{n-1}\\sum_{i=1}^{n}(x_i - \\bar x)^2$$\n- $s^2$: the sample variance; $s = \\sqrt{s^2}$ the standard deviation\n- $n - 1$: the degrees of freedom left after estimating $\\bar x$\n**When.** Spread of a sample; divide by $n$ instead for a whole population.",
+   "section": "2.1"
+  },
+  {
+   "kind": "formula",
+   "id": "grouped-median",
+   "front": "Write the formula: **median of grouped data**, and say what each symbol means.",
+   "back": "**Formula: median of grouped data**\n$$\\text{Median} = L + \\frac{N/2 - c}{f} \\times h$$\n- $L$: the lower limit of the median class (the first class whose cumulative frequency reaches $N/2$)\n- $c$: the cumulative frequency before it; $f$: its frequency; $h$: the class width\n**When.** Data given as classes and frequencies.",
+   "section": "2.1"
+  },
+  {
+   "kind": "formula",
+   "id": "zscore",
+   "front": "Write the formula: **z-score**, and say what each symbol means.",
+   "back": "**Formula: z-score**\n$$z = \\frac{x - \\mu}{\\sigma}$$\n- $x$: the value; $\\mu$, $\\sigma$: the mean and standard deviation of the distribution\n- $z$: its distance from the mean in standard deviations\n**When.** Normal probabilities from a table, comparing values on different scales.",
+   "section": "2.2"
+  },
+  {
+   "kind": "formula",
+   "id": "t-one-f",
+   "front": "Write the formula: **one-sample t statistic**, and say what each symbol means.",
+   "back": "**Formula: one-sample t statistic**\n$$t = \\frac{\\bar x - \\mu_0}{s/\\sqrt{n}}, \\qquad \\text{df} = n - 1$$\n- $\\bar x$: the sample mean; $\\mu_0$: the mean H₀ claims\n- $s/\\sqrt{n}$: the **standard error** of the mean\n**When.** Testing a claimed mean when σ is unknown.",
+   "section": "3.2"
+  },
+  {
+   "kind": "formula",
+   "id": "ols-b1",
+   "front": "Write the formula: **the least-squares slope and intercept**, and say what each symbol means.",
+   "back": "**Formula: the least-squares slope and intercept**\n$$b_1 = \\frac{n\\sum x_i y_i - \\sum x_i \\sum y_i}{n\\sum x_i^2 - \\left(\\sum x_i\\right)^2} = \\frac{\\sum (x_i - \\bar x)(y_i - \\bar y)}{\\sum (x_i - \\bar x)^2}, \\qquad b_0 = \\bar y - b_1 \\bar x$$\n- $b_1$: the slope, the change in $\\hat y$ for one unit more of $x$\n- $b_0$: the intercept, $\\hat y$ when $x = 0$\n**When.** Fitting a straight line to (x, y) pairs; the first form is the one for a table of sums.",
+   "section": "4.1"
+  },
+  {
+   "kind": "formula",
+   "id": "normal-eq",
+   "front": "Write the formula: **the normal equations in matrix form**, and say what each symbol means.",
+   "back": "**Formula: the normal equations in matrix form**\n$$\\hat{\\boldsymbol\\beta} = (X^\\top X)^{-1} X^\\top \\mathbf y$$\n- $X$: the n × (p + 1) design matrix, first column all 1s\n- $\\mathbf y$: the column of outputs; $\\hat{\\boldsymbol\\beta}$: the coefficients, intercept first\n**When.** Least squares with several inputs.",
+   "section": "4.2"
+  },
+  {
+   "kind": "formula",
+   "id": "ridge-f",
+   "front": "Write the formula: **Ridge and Lasso objectives**, and say what each symbol means.",
+   "back": "**Formula: Ridge and Lasso objectives**\n$$\\text{Ridge: } \\min_\\beta \\sum_i (y_i - x_i^\\top\\beta)^2 + \\lambda\\sum_j \\beta_j^2 \\qquad \\text{Lasso: } \\min_\\beta \\sum_i (y_i - x_i^\\top\\beta)^2 + \\lambda\\sum_j |\\beta_j|$$\n- $\\lambda$: the penalty strength, chosen by cross-validation\n- $\\beta_j$: the coefficients (the intercept is not penalised)\n**When.** Many inputs, correlated inputs, or a need to select features.",
+   "section": "5.1"
+  }
+ ]
+}

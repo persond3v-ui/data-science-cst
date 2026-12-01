@@ -1,0 +1,504 @@
+{
+ "schema": 3,
+ "books": [
+  {
+   "name": "ds",
+   "title": "Data Science and Data Analytics: from first principles to exam mastery",
+   "for": "a B.Tech CST student taking OECCS701G who knows school maths and a little Python, and wants to understand every formula, compute every exam numerical by hand, and run it in Python",
+   "parts": [
+    {
+     "title": "",
+     "chapters": [
+      {
+       "n": 1,
+       "title": "The maths you need",
+       "file": "ds/chapters/01-maths.md",
+       "state": "written",
+       "words": 3103,
+       "sections": [
+        {
+         "id": "1.1",
+         "title": "Sums, means and why squares",
+         "kind": "lesson",
+         "level": 1,
+         "state": "written",
+         "words": 943,
+         "teaches": [
+          "sigma-notation",
+          "weighted-mean"
+         ],
+         "anchor": "11-sums-means-and-why-squares"
+        },
+        {
+         "id": "1.2",
+         "title": "Finding the bottom of a curve: derivatives",
+         "kind": "lesson",
+         "level": 1,
+         "state": "written",
+         "words": 929,
+         "teaches": [
+          "derivative",
+          "least-squares-idea"
+         ],
+         "anchor": "12-finding-the-bottom-of-a-curve-derivatives"
+        },
+        {
+         "id": "1.3",
+         "title": "Vectors, matrices and probability rules",
+         "kind": "lesson",
+         "level": 1,
+         "state": "written",
+         "words": 920,
+         "teaches": [
+          "matrix",
+          "probability-rules",
+          "bayes-rule"
+         ],
+         "anchor": "13-vectors-matrices-and-probability-rules"
+        },
+        {
+         "id": "1.4",
+         "title": "Practice",
+         "kind": "practice",
+         "level": 1,
+         "state": "written",
+         "words": 311,
+         "teaches": [],
+         "anchor": "14-practice"
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "title": "Describing data and distributions",
+       "file": "ds/chapters/02-describe.md",
+       "state": "written",
+       "words": 2460,
+       "sections": [
+        {
+         "id": "2.1",
+         "title": "Centre and spread",
+         "kind": "lesson",
+         "level": 1,
+         "state": "written",
+         "words": 1251,
+         "teaches": [
+          "mean-median-mode",
+          "variance",
+          "quartiles"
+         ],
+         "anchor": "21-centre-and-spread"
+        },
+        {
+         "id": "2.2",
+         "title": "Distributions: binomial, Poisson, normal",
+         "kind": "lesson",
+         "level": 1,
+         "state": "written",
+         "words": 919,
+         "teaches": [
+          "random-variable",
+          "binomial",
+          "poisson",
+          "normal",
+          "z-score"
+         ],
+         "anchor": "22-distributions-binomial-poisson-normal"
+        },
+        {
+         "id": "2.3",
+         "title": "Practice",
+         "kind": "practice",
+         "level": 1,
+         "state": "written",
+         "words": 290,
+         "teaches": [],
+         "anchor": "23-practice"
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "title": "Inference: hypothesis tests",
+       "file": "ds/chapters/03-inference.md",
+       "state": "written",
+       "words": 2378,
+       "sections": [
+        {
+         "id": "3.1",
+         "title": "The logic of a test",
+         "kind": "lesson",
+         "level": 1,
+         "state": "written",
+         "words": 931,
+         "teaches": [
+          "hypothesis-test",
+          "p-value",
+          "type-errors"
+         ],
+         "anchor": "31-the-logic-of-a-test"
+        },
+        {
+         "id": "3.2",
+         "title": "t-tests, chi-square and permutation tests",
+         "kind": "lesson",
+         "level": 1,
+         "state": "written",
+         "words": 1112,
+         "teaches": [
+          "t-test",
+          "chi-square-test",
+          "permutation-test"
+         ],
+         "anchor": "32-t-tests-chi-square-and-permutation-tests"
+        },
+        {
+         "id": "3.3",
+         "title": "Practice",
+         "kind": "practice",
+         "level": 1,
+         "state": "written",
+         "words": 335,
+         "teaches": [],
+         "anchor": "33-practice"
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "title": "Regression and ANOVA",
+       "file": "ds/chapters/04-regression.md",
+       "state": "written",
+       "words": 2511,
+       "sections": [
+        {
+         "id": "4.1",
+         "title": "The least-squares line",
+         "kind": "lesson",
+         "level": 1,
+         "state": "written",
+         "words": 1261,
+         "teaches": [
+          "simple-regression",
+          "r-squared",
+          "correlation"
+         ],
+         "anchor": "41-the-least-squares-line"
+        },
+        {
+         "id": "4.2",
+         "title": "Multiple regression and ANOVA",
+         "kind": "lesson",
+         "level": 1,
+         "state": "written",
+         "words": 961,
+         "teaches": [
+          "multiple-regression",
+          "anova"
+         ],
+         "anchor": "42-multiple-regression-and-anova"
+        },
+        {
+         "id": "4.3",
+         "title": "Practice",
+         "kind": "practice",
+         "level": 1,
+         "state": "written",
+         "words": 289,
+         "teaches": [],
+         "anchor": "43-practice"
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "title": "Machine learning: regression and nearest neighbours",
+       "file": "ds/chapters/05-ml-regression.md",
+       "state": "written",
+       "words": 1709,
+       "sections": [
+        {
+         "id": "5.1",
+         "title": "Learning from data: OLS, Ridge and Lasso",
+         "kind": "lesson",
+         "level": 1,
+         "state": "written",
+         "words": 1031,
+         "teaches": [
+          "model-vs-algorithm",
+          "regularisation",
+          "ridge",
+          "lasso"
+         ],
+         "anchor": "51-learning-from-data-ols-ridge-and-lasso"
+        },
+        {
+         "id": "5.2",
+         "title": "k-nearest neighbours",
+         "kind": "short",
+         "level": 1,
+         "state": "written",
+         "words": 337,
+         "teaches": [
+          "knn"
+         ],
+         "anchor": "52-k-nearest-neighbours"
+        },
+        {
+         "id": "5.3",
+         "title": "Practice",
+         "kind": "practice",
+         "level": 1,
+         "state": "written",
+         "words": 341,
+         "teaches": [],
+         "anchor": "53-practice"
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "title": "Classification and model validation",
+       "file": null,
+       "state": "planned",
+       "words": 0,
+       "sections": [
+        {
+         "id": "6.1",
+         "title": "Bias, variance and validation",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "bias-variance",
+          "cross-validation"
+         ],
+         "anchor": "61-bias-variance-and-validation"
+        },
+        {
+         "id": "6.2",
+         "title": "Logistic regression, LDA and QDA",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "logistic-regression",
+          "lda"
+         ],
+         "anchor": "62-logistic-regression-lda-and-qda"
+        },
+        {
+         "id": "6.3",
+         "title": "Trees and support vector machines",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "decision-tree",
+          "svm"
+         ],
+         "anchor": "63-trees-and-support-vector-machines"
+        },
+        {
+         "id": "6.4",
+         "title": "Practice",
+         "kind": "practice",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [],
+         "anchor": "64-practice"
+        }
+       ]
+      },
+      {
+       "n": 7,
+       "title": "Ensembles and neural networks",
+       "file": null,
+       "state": "planned",
+       "words": 0,
+       "sections": [
+        {
+         "id": "7.1",
+         "title": "Bagging, boosting and random forests",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "bagging",
+          "boosting",
+          "random-forest"
+         ],
+         "anchor": "71-bagging-boosting-and-random-forests"
+        },
+        {
+         "id": "7.2",
+         "title": "Neural networks and deep learning",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "neural-network",
+          "backpropagation"
+         ],
+         "anchor": "72-neural-networks-and-deep-learning"
+        },
+        {
+         "id": "7.3",
+         "title": "Practice",
+         "kind": "practice",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [],
+         "anchor": "73-practice"
+        }
+       ]
+      },
+      {
+       "n": 8,
+       "title": "Unsupervised learning and big data",
+       "file": null,
+       "state": "planned",
+       "words": 0,
+       "sections": [
+        {
+         "id": "8.1",
+         "title": "Clustering",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "kmeans",
+          "hierarchical-clustering"
+         ],
+         "anchor": "81-clustering"
+        },
+        {
+         "id": "8.2",
+         "title": "Association rules",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "apriori"
+         ],
+         "anchor": "82-association-rules"
+        },
+        {
+         "id": "8.3",
+         "title": "Big data analytics",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "big-data",
+          "online-learning"
+         ],
+         "anchor": "83-big-data-analytics"
+        },
+        {
+         "id": "8.4",
+         "title": "Practice",
+         "kind": "practice",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [],
+         "anchor": "84-practice"
+        }
+       ]
+      },
+      {
+       "n": 9,
+       "title": "Prescriptive analytics and Bayesian learning",
+       "file": null,
+       "state": "planned",
+       "words": 0,
+       "sections": [
+        {
+         "id": "9.1",
+         "title": "Designed experiments, active and reinforcement learning",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "experiment-design",
+          "active-learning",
+          "reinforcement-learning"
+         ],
+         "anchor": "91-designed-experiments-active-and-reinforcement-learning"
+        },
+        {
+         "id": "9.2",
+         "title": "Bayesian learning and graphical models",
+         "kind": "lesson",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [
+          "bayesian-inference",
+          "graphical-model"
+         ],
+         "anchor": "92-bayesian-learning-and-graphical-models"
+        },
+        {
+         "id": "9.3",
+         "title": "Practice",
+         "kind": "practice",
+         "level": 1,
+         "state": "planned",
+         "words": 0,
+         "teaches": [],
+         "anchor": "93-practice"
+        }
+       ]
+      },
+      {
+       "n": 10,
+       "title": "The exam",
+       "file": "ds/chapters/10-exam.md",
+       "state": "written",
+       "words": 1777,
+       "sections": [
+        {
+         "id": "10.1",
+         "title": "The paper and its frames",
+         "kind": "lesson",
+         "level": 1,
+         "state": "written",
+         "words": 953,
+         "teaches": [
+          "exam-blueprint"
+         ],
+         "anchor": "101-the-paper-and-its-frames"
+        },
+        {
+         "id": "10.2",
+         "title": "Mock paper A",
+         "kind": "practice",
+         "level": 1,
+         "state": "written",
+         "words": 824,
+         "teaches": [],
+         "anchor": "102-mock-paper-a"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "edges": [],
+ "chapter_edges": []
+}

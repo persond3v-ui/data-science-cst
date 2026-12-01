@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>The exam · cheat sheet</title><style>
+@page { size: A4 landscape; margin: 8mm; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 8.6pt/1.32 "Inter", "Segoe UI", Roboto, Arial, sans-serif; color: #000; background: #fff; }
+.sheet { width: 281mm; min-height: 194mm; margin: 0 auto; padding: 0; }
+header { display: flex; align-items: baseline; gap: 10px; border-bottom: 2.5px solid #000; padding: 0 0 3px; margin-bottom: 5px; }
+header h1 { font-size: 13pt; margin: 0; }
+header .book { color: #3B4651; font-size: 9pt; }
+.stages { display: flex; gap: 3px; margin-left: auto; }
+.stages span { border: 1.2px solid #3B4651; padding: 0 5px; font-size: 7.5pt; color: #3B4651; }
+.stages span.here { background: #FFE600; color: #000; border-color: #000; font-weight: 700; }
+.grid { columns: 4 64mm; column-gap: 4mm; }
+.panel { break-inside: avoid; border: 1.6px solid #000; margin: 0 0 4mm; background: #fff; box-shadow: 2px 2px 0 #000; }
+.panel h2 { margin: 0; font-size: 8.8pt; padding: 2px 6px; border-bottom: 1.6px solid #000; letter-spacing: .02em; }
+.panel.t-terms, .panel.t-trap { break-inside: auto; } .t-terms h2 { background: #FFE600; } .t-layout h2 { background: #1F4BFF; color: #fff; } .t-kit h2 { background: #D92B2B; color: #fff; }
+.t-keep h2 { background: #E6ECF0; } .t-form h2 { background: #FFE600; } math[display=block] { margin: 3pt 0 6pt; } .t-mem h2 { background: #FFE600; } .cue { color: #1F4BFF; }
+.panel.t-mem { break-inside: auto; } .t-trap h2 { background: #000; color: #fff; } .t-map h2 { background: #F6F8FA; }
+.panel .body { padding: 4px 6px; }
+.term { margin: 0 0 4px; } .term b { font-size: 8.8pt; }
+.term .x { font-family: "DejaVu Sans Mono", Menlo, Consolas, monospace; font-size: 7.6pt; color: #1F4BFF; }
+.term .an { color: #3B4651; font-style: italic; }
+pre, code { font-family: "DejaVu Sans Mono", Menlo, Consolas, monospace; font-size: 7.4pt; }
+pre { margin: 3px 0; padding: 3px 5px; background: #F6F8FA; border: 1px solid #CDD5DC; white-space: pre-wrap; }
+ul { margin: 2px 0; padding-left: 13px; } li { margin: 0 0 2px; }
+.fig { width: 100%; } .fig svg { width: 100%; height: auto; display: block; }
+.src { color: #3B4651; font-size: 7pt; }
+footer { font-size: 7pt; color: #3B4651; border-top: 1px solid #CDD5DC; margin-top: 2mm; padding-top: 1mm; }
+</style></head><body><div class="sheet"><header><h1>10 · The exam</h1><span class="book">Data Science and Data Analytics: from first principles to exam mastery</span><span class="stages"><span class="">Foundations</span><span class="">Inference</span><span class="">Models</span><span class="">Learning</span><span class="">Deciding</span><span class="here">The exam</span></span></header><div class="grid"><section class="panel t-map"><h2>Where this sits</h2><div class="body"><p><b>After this chapter you can</b></p><ul><li>write any 1-, 5- or 15-mark answer of this course in the examiner&#x27;s layout</li></ul></div></section><section class="panel t-terms"><h2>Terms</h2><div class="body"><p class="term"><b>blueprint</b> <span class="src">§10.1</span><br>No past paper of OECCS701G is public yet, so this blueprint is inferred, not copied: from the syllabus&#x27;s eight modules and their lecture hours, and ...</p></div></section><section class="panel t-layout"><h2>Answer layout: fifteen-mark</h2><div class="body"><p><b>Answer layout.</b></p><pre>(a) Derive frame, 5 marks: S(b₀, b₁), two partial derivatives, normal equations, solve.
+(b) Compute frame, 7 marks: the x, y, x², xy table with sums, b₁, b₀, the line, R², &quot;each hour ≈ 5 marks&quot;.
+(c) Compute frame, 3 marks: H₀: β₁ = 0, t = b₁/SE(b₁) with df n − 2, p-value, decision.
+Time: about 25 minutes. Write the headings (a), (b), (c) even if a part is short.</pre></div></section><section class="panel t-mem"><h2>Memory hooks</h2><div class="body"><p><b>where the hours (and the marks) are</b> · <i>Regression Rules Half</i></p><ul><li><b>Module 3, regression and ANOVA</b> — 8 of 40 hours, the largest single share</li><li><b>Modules 4 and 8, ML regression and prescriptive analytics</b> — 6 hours each</li><li><b>Modules 3, 4, 8 together</b> — 20 of 40 hours: half the paper</li></ul><p><b>the five kinds of question</b> · <i>Define, Derive, Compute, Compare, Trace</i></p><ul><li><b class="cue">D</b> Define or explain: &quot;What is…&quot;, &quot;Explain…&quot; → definition, formula with s</li><li><b class="cue">D</b> Derive: &quot;Show that…&quot;, &quot;Derive…&quot; → start, each step with its rule, the </li><li><b class="cue">C</b> Compute: &quot;Find…&quot;, &quot;Test…&quot;, &quot;Fit…&quot; → table, formula with numbers, resul</li><li><b class="cue">C</b> Compare: &quot;Differentiate…&quot;, &quot;Compare…&quot; → one line each, a table of 4 to</li><li><b class="cue">T</b> Trace an algorithm: &quot;Apply k-means / Apriori / kNN…&quot; → the state after</li></ul></div></section></div><footer>Made by scripts/us_sheet.py from the chapter's own definitions, worked examples, kits and questions. Each § is where the full teaching is.</footer></div></body></html>

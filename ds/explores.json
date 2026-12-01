@@ -1,0 +1,74 @@
+[
+{
+"id": "balance",
+"title": "The mean is the balance point",
+"chapter": "01-maths.md",
+"file": "chapters/fig/01-maths/balance.explore.json"
+},
+{
+"id": "bayes",
+"title": "Bayes' rule: how likely is the cause, given the evidence?",
+"chapter": "01-maths.md",
+"file": "chapters/fig/01-maths/bayes.explore.json"
+},
+{
+"id": "inv2",
+"title": "A 2×2 inverse: plug in a, b, c, d",
+"chapter": "01-maths.md",
+"file": "chapters/fig/01-maths/inv2.explore.json"
+},
+{
+"id": "sse-c",
+"title": "Which c is closest to all the values? S(c) = Σ(xᵢ − c)²",
+"chapter": "01-maths.md",
+"file": "chapters/fig/01-maths/sse-c.explore.json"
+},
+{
+"id": "binom",
+"title": "Binomial: k successes in n trials",
+"chapter": "02-describe.md",
+"file": "chapters/fig/02-describe/binom.explore.json"
+},
+{
+"id": "normal-area",
+"title": "Normal probabilities: P(a < X < b)",
+"chapter": "02-describe.md",
+"file": "chapters/fig/02-describe/normal-area.explore.json"
+},
+{
+"id": "spread",
+"title": "What one outlier does to centre and spread",
+"chapter": "02-describe.md",
+"file": "chapters/fig/02-describe/spread.explore.json"
+},
+{
+"id": "pval",
+"title": "The p-value is a tail area under H₀",
+"chapter": "03-inference.md",
+"file": "chapters/fig/03-inference/pval.explore.json"
+},
+{
+"id": "t-one",
+"title": "One-sample t-test: plug in a sample",
+"chapter": "03-inference.md",
+"file": "chapters/fig/03-inference/t-one.explore.json"
+},
+{
+"id": "f-dist",
+"title": "The F distribution and the ANOVA decision",
+"chapter": "04-regression.md",
+"file": "chapters/fig/04-regression/f-dist.explore.json"
+},
+{
+"id": "fit-by-hand",
+"title": "Fit the line yourself: make the sum of squared errors small",
+"chapter": "04-regression.md",
+"file": "chapters/fig/04-regression/fit-by-hand.explore.json"
+},
+{
+"id": "shrink",
+"title": "Ridge shrinks, Lasso selects: the slope as λ grows",
+"chapter": "05-ml-regression.md",
+"file": "chapters/fig/05-ml-regression/shrink.explore.json"
+}
+]
