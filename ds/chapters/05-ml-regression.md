@@ -175,7 +175,7 @@ OLS (model-based): few parameters, interpretable. kNN (algorithmic): no assumed 
 >
 > **Example.** Below.
 >
-> **Not to be confused with.** k-means (chapter 8), which groups unlabelled points; kNN predicts labels from labelled ones.
+> **Not to be confused with.** k-means (§8.1), which groups unlabelled points; kNN predicts labels from labelled ones.
 >
 > **Used for.** Lab 5; the kNN numericals.
 
@@ -272,7 +272,7 @@ Distances: A √8 = 2.83, B √2 = 1.41, C √2 = 1.41, D √5 = 2.24, E 1. k = 
 <details>
 <summary>Answer</summary>
 
-(a) Overfitting (high variance). (b) Lasso, which sets the useless coefficients to 0; choose λ by k-fold cross-validation on the training set. (c) That the inputs are standardised, and keep a test set untouched for the final estimate.
+(a) Overfitting (high variance). (b) Lasso, which sets the useless coefficients to 0; choose λ by k-fold cross-validation on the training set (§6.1). (c) That the inputs are standardised, and keep a test set untouched for the final estimate.
 
 </details>
 

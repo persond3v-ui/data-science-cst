@@ -80,6 +80,19 @@ say: Divide the first normal equation by n: the line passes through the point of
 >
 > **When.** Fitting a straight line to (x, y) pairs; the first form is the one for a table of sums.
 
+The exam question also asks how well the line fits. One number answers that:
+
+<!-- define: id=r-squared official="Coefficient of determination (R²)" aka="R squared, R2, R², coefficient of determination, SST" symbol="R²" -->
+> **Coefficient of determination (R²)** · the fraction of the variation in $y$ that the line explains: $R^2 = 1 - \frac{SSE}{SST}$.
+>
+> **Background.** $SST = \sum (y_i - \bar y)^2$ is the total variation (the error of predicting everyone by the mean); $SSE = \sum e_i^2$ is what the line leaves unexplained. $R^2$ runs from 0 (no better than the mean) to 1 (every point on the line). In simple regression $R^2 = r^2$.
+>
+> **Example.** For the class of eight, R² = 0.964: hours explain 96.4% of the variation in marks.
+>
+> **Not to be confused with.** Proof of cause: a high R² says the line fits, not that hours *cause* marks.
+>
+> **Used for.** Judging a fit; comparing models (chapter 5 adds a penalty for complexity).
+
 ### The exam's table
 
 <!-- worked: id=w-ols type=numerical -->
@@ -136,17 +149,6 @@ SE(b₁) = √(SSE/(n − 2) / Σ(x − x̄)²) = 0.3973; t = b₁ / SE(b₁) = 
 A caution belongs in the answer: 10 hours lies outside the data (2 to 9 hours), so the prediction is an **extrapolation** and less trustworthy.
 
 ### How good is the line? R² and correlation
-
-<!-- define: id=r-squared official="Coefficient of determination (R²)" aka="R squared, R2, R², coefficient of determination, SSE, SST" symbol="R²" -->
-> **Coefficient of determination (R²)** · the fraction of the variation in $y$ that the line explains: $R^2 = 1 - \frac{SSE}{SST}$.
->
-> **Background.** $SST = \sum (y_i - \bar y)^2$ is the total variation (the error of predicting everyone by the mean); $SSE = \sum e_i^2$ is what the line leaves unexplained. $R^2$ runs from 0 (no better than the mean) to 1 (every point on the line). In simple regression $R^2 = r^2$.
->
-> **Example.** For the class of eight, R² = 0.964: hours explain 96.4% of the variation in marks.
->
-> **Not to be confused with.** Proof of cause: a high R² says the line fits, not that hours *cause* marks.
->
-> **Used for.** Judging a fit; comparing models (chapter 5 adds a penalty for complexity).
 
 <!-- define: id=correlation official="Correlation coefficient" aka="Pearson correlation, Spearman rank correlation, r, correlation" symbol="r" -->
 > **Correlation coefficient** · Pearson's $r = \frac{\sum (x_i - \bar x)(y_i - \bar y)}{\sqrt{\sum (x_i - \bar x)^2 \sum (y_i - \bar y)^2}}$, between −1 and +1, measures the strength and direction of a straight-line relation.
@@ -254,7 +256,7 @@ Marks depend on hours *and* attendance. With $p$ inputs the model is $\hat y = b
 <!-- define: id=multiple-regression official="Multiple linear regression" aka="multiple regression, normal equations, design matrix" symbol="β̂ = (XᵀX)⁻¹Xᵀy" -->
 > **Multiple linear regression** · least squares with several inputs: $\hat{\boldsymbol\beta} = (X^\top X)^{-1} X^\top \mathbf y$, where the **design matrix** $X$ has a column of 1s (for the intercept) and one column per input.
 >
-> **Background.** $X^\top X \hat{\boldsymbol\beta} = X^\top \mathbf y$ are the **normal equations**, the matrix form of the two equations of §4.1. Each coefficient is the effect of its input *holding the others fixed*. If two inputs are nearly copies of each other (**multicollinearity**), $X^\top X$ is nearly singular and the coefficients become unstable: the motivation for Ridge regression (chapter 5).
+> **Background.** $X^\top X \hat{\boldsymbol\beta} = X^\top \mathbf y$ are the **normal equations**, the matrix form of the two equations of §4.1. Each coefficient is the effect of its input *holding the others fixed*. If two inputs are nearly copies of each other (**multicollinearity**), $X^\top X$ is nearly singular and the coefficients become unstable: the motivation for Ridge regression (§5.1).
 >
 > **Example.** Marks on hours and attendance, for the class of eight, below.
 >

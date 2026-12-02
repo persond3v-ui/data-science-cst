@@ -36,7 +36,7 @@ Data science is, at bottom, three questions asked of tables like this one: *what
 >
 > **Example.** For the class of eight, $\sum_{i=1}^{8} x_i = 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 = 44$ hours.
 >
-> **Not to be confused with.** Π (capital pi), which *multiplies* the terms; you meet it in naive Bayes (chapter 6).
+> **Not to be confused with.** Π (capital pi), which *multiplies* the terms; you meet it in naive Bayes (§9.2).
 >
 > **Used for.** Every formula in this book.
 
@@ -75,7 +75,7 @@ check: m tol=0.01
 
 *Figure: The mean is the balance point. With a ninth student's hours = 5.5: mean of nine = 5.500; sum of deviations = 0.000.*
 
-This is why squares appear everywhere. Deviations from the mean always cancel to zero, so their plain sum tells you nothing about spread. Squaring makes every deviation positive, and the sum of squared deviations, $\sum (x_i - \bar x)^2$, measures how far the values sit from their centre. It is the engine of variance (chapter 2), of least squares (chapter 4) and of k-means (chapter 8). Squares also have a smooth bottom you can find with calculus (section 1.2), which absolute values do not.
+This is why squares appear everywhere. Deviations from the mean always cancel to zero, so their plain sum tells you nothing about spread. Squaring makes every deviation positive, and the sum of squared deviations, $\sum (x_i - \bar x)^2$, measures how far the values sit from their centre. It is the engine of variance (chapter 2), of least squares (chapter 4) and of k-means (§8.1). Squares also have a smooth bottom you can find with calculus (section 1.2), which absolute values do not.
 
 <!-- formula: id=mean explore=balance -->
 > **Formula: arithmetic mean**
@@ -177,7 +177,7 @@ Every learning method in this book finds the *best* something: the best line thr
 >
 > **Not to be confused with.** The value of the function: at the minimum the *slope* is 0, not the function.
 >
-> **Used for.** Least squares (§1.2, chapter 4), logistic regression and gradient descent (chapter 6), backpropagation (chapter 7).
+> **Used for.** Least squares (§1.2, chapter 4), logistic regression and gradient descent (§6.2), backpropagation (chapter 7).
 
 Four rules are all you need:
 
@@ -212,7 +212,7 @@ $$S(c) = \sum_{i=1}^{n} (x_i - c)^2$$
 >
 > **Not to be confused with.** Least absolute deviations, $\sum |x_i - c|$, whose minimiser is the median.
 >
-> **Used for.** Regression (chapter 4), Ridge and Lasso (chapter 5), k-means (chapter 8).
+> **Used for.** Regression (chapter 4), Ridge and Lasso (chapter 5), k-means (§8.1).
 
 Move $c$ and watch the curve: $S(c)$ is a parabola, and its bottom sits exactly at the mean.
 
@@ -281,7 +281,7 @@ The stepper above is the derivation. The last line an examiner looks for is the 
 
 Three mistakes cost marks in derivation questions. **Forgetting the inner derivative**: $\frac{d}{dc}(x_i - c)^2$ is $2(x_i - c)\cdot(-1)$, not $2(x_i - c)$; the sign flip matters, because without it you set the wrong expression to zero. **Differentiating with respect to the wrong letter**: the $x_i$ are data, fixed numbers; only the unknown ($c$ here, $\beta_0$ and $\beta_1$ in chapter 4) varies. Write "with respect to c" in your answer, and the examiner sees you know which is which. **Stopping at the slope**: a zero slope can be a maximum or a saddle as well as a minimum. One more line, the second derivative, settles it, and it is worth a mark.
 
-Why do numerical methods (gradient descent, chapter 6) exist if setting the derivative to zero solves the problem? Because for most models the equation "slope = 0" has no closed-form solution: logistic regression and neural networks are solved by walking downhill, step by step, using the same derivative to choose the direction.
+Why do numerical methods (gradient descent, §6.2) exist if setting the derivative to zero solves the problem? Because for most models the equation "slope = 0" has no closed-form solution: logistic regression and neural networks are solved by walking downhill, step by step, using the same derivative to choose the direction.
 
 **Check yourself**
 
@@ -330,7 +330,7 @@ A data table with $n$ rows and $p$ columns is a **matrix**. With more than one i
 >
 > **Not to be confused with.** Multiplying entry by entry; matrix multiplication is rows times columns.
 >
-> **Used for.** Multiple regression (chapter 4), PCA (chapter 8), neural networks (chapter 7).
+> **Used for.** Multiple regression (§4.2), PCA (chapter 8), neural networks (chapter 7).
 
 <!-- explore: id=inv2 title="A 2×2 inverse: plug in a, b, c, d"
 in: a = 4 [-10..10 step 1] "a"; b = 7 [-10..10 step 1] "b"; c = 2 [-10..10 step 1] "c"; d = 6 [-10..10 step 1] "d"
@@ -345,7 +345,7 @@ check: D tol=0.001; i11 tol=0.001
 
 ### Probability rules
 
-Classification (chapter 6) and Bayesian learning (chapter 9) are probability applied to data.
+Classification (chapter 6) and Bayesian learning (§9.2) are probability applied to data.
 
 <!-- define: id=probability-rules official="Rules of probability" aka="probability rules, addition rule, multiplication rule" -->
 > **Rules of probability** · the four rules that combine probabilities: complement, addition, multiplication, and total probability.
@@ -377,7 +377,7 @@ Classification (chapter 6) and Bayesian learning (chapter 9) are probability app
 >
 > **Not to be confused with.** $P(B \mid A)$: "flagged given copied" (0.95) is not "copied given flagged" (0.68).
 >
-> **Used for.** Naive Bayes (chapter 6), Bayesian inference (chapter 9).
+> **Used for.** Naive Bayes and Bayesian inference (§9.2).
 
 <!-- explore: id=bayes title="Bayes' rule: how likely is the cause, given the evidence?"
 in: prior = 0.1 [0.01..0.9 step 0.01] "P(copied), the prior"; sens = 0.95 [0.5..1 step 0.01] "P(flag | copied)"; fpr = 0.05 [0..0.5 step 0.01] "P(flag | honest)"
@@ -479,12 +479,12 @@ Weighted by counts: (10×40 + 25×60 + 15×80) / 50 = (400 + 1500 + 1200) / 50 =
 </details>
 
 <!-- q: idea=bayes-rule type=apply unseen="spam" mirrors=w-bayes -->
-**Task 3 (unseen).** 30% of a mailbox is spam. The word "free" appears in 60% of spam and in 5% of other mail. An email contains "free": find the probability it is spam, and say in one sentence why naive Bayes classifiers use exactly this calculation.
+**Task 3 (unseen).** 30% of a mailbox is spam. The word "free" appears in 60% of spam and in 5% of other mail. An email contains "free": find the probability it is spam, and say in one sentence why naive Bayes classifiers use exactly this calculation (§9.2).
 
 <details>
 <summary>Answer</summary>
 
-P(free) = 0.6 × 0.3 + 0.05 × 0.7 = 0.18 + 0.035 = 0.215. P(spam | free) = 0.18 / 0.215 = **0.837**. A naive Bayes filter does this for every word, multiplying the likelihoods as if the words were independent (chapter 6).
+P(free) = 0.6 × 0.3 + 0.05 × 0.7 = 0.18 + 0.035 = 0.215. P(spam | free) = 0.18 / 0.215 = **0.837**. A naive Bayes filter does this for every word, multiplying the likelihoods as if the words were independent (§9.2).
 
 </details>
 

@@ -70,5 +70,101 @@
 "title": "Ridge shrinks, Lasso selects: the slope as λ grows",
 "chapter": "05-ml-regression.md",
 "file": "chapters/fig/05-ml-regression/shrink.explore.json"
+},
+{
+"id": "bv",
+"title": "Bias², variance and test error as the model grows more flexible",
+"chapter": "06-classification.md",
+"file": "chapters/fig/06-classification/bv.explore.json"
+},
+{
+"id": "cv",
+"title": "Cross-validation: average the fold errors",
+"chapter": "06-classification.md",
+"file": "chapters/fig/06-classification/cv.explore.json"
+},
+{
+"id": "impurity",
+"title": "Impurity of a two-class node",
+"chapter": "06-classification.md",
+"file": "chapters/fig/06-classification/impurity.explore.json"
+},
+{
+"id": "lda1",
+"title": "LDA in one dimension: where the two classes meet",
+"chapter": "06-classification.md",
+"file": "chapters/fig/06-classification/lda1.explore.json"
+},
+{
+"id": "logit",
+"title": "Logistic regression: the probability of passing",
+"chapter": "06-classification.md",
+"file": "chapters/fig/06-classification/logit.explore.json"
+},
+{
+"id": "svm",
+"title": "An SVM boundary and its margin",
+"chapter": "06-classification.md",
+"file": "chapters/fig/06-classification/svm.explore.json"
+},
+{
+"id": "ada",
+"title": "AdaBoost: a weak learner's say",
+"chapter": "07-ensembles-nn.md",
+"file": "chapters/fig/07-ensembles-nn/ada.explore.json"
+},
+{
+"id": "neuron",
+"title": "One neuron, one step of backpropagation",
+"chapter": "07-ensembles-nn.md",
+"file": "chapters/fig/07-ensembles-nn/neuron.explore.json"
+},
+{
+"id": "oob",
+"title": "How much of the data does a bootstrap sample leave out?",
+"chapter": "07-ensembles-nn.md",
+"file": "chapters/fig/07-ensembles-nn/oob.explore.json"
+},
+{
+"id": "assoc",
+"title": "Scoring one rule A ⇒ B",
+"chapter": "08-unsupervised.md",
+"file": "chapters/fig/08-unsupervised/assoc.explore.json"
+},
+{
+"id": "elbow",
+"title": "The elbow: WCSS as k grows",
+"chapter": "08-unsupervised.md",
+"file": "chapters/fig/08-unsupervised/elbow.explore.json"
+},
+{
+"id": "sgd",
+"title": "Online learning: a running mean that never stores the data",
+"chapter": "08-unsupervised.md",
+"file": "chapters/fig/08-unsupervised/sgd.explore.json"
+},
+{
+"id": "ab",
+"title": "How many units does an A/B test need?",
+"chapter": "09-prescriptive.md",
+"file": "chapters/fig/09-prescriptive/ab.explore.json"
+},
+{
+"id": "beta",
+"title": "Bayesian update of a pass rate",
+"chapter": "09-prescriptive.md",
+"file": "chapters/fig/09-prescriptive/beta.explore.json"
+},
+{
+"id": "bn",
+"title": "Rain, sprinkler, wet grass",
+"chapter": "09-prescriptive.md",
+"file": "chapters/fig/09-prescriptive/bn.explore.json"
+},
+{
+"id": "qlearn",
+"title": "One Q-learning update",
+"chapter": "09-prescriptive.md",
+"file": "chapters/fig/09-prescriptive/qlearn.explore.json"
 }
 ]

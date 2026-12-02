@@ -32,7 +32,7 @@ Before modelling anything, a data scientist asks two questions of each column: *
 >
 > **Not to be confused with.** The range (max − min), which uses only the two extremes.
 >
-> **Used for.** z-scores (§2.2), every test statistic (chapter 3), R² (chapter 4).
+> **Used for.** z-scores (§2.2), every test statistic (chapter 3), R² (§4.1).
 
 <!-- formula: id=svar explore=spread -->
 > **Formula: sample variance**
@@ -40,7 +40,7 @@ Before modelling anything, a data scientist asks two questions of each column: *
 > $$s^2 = \frac{1}{n-1}\sum_{i=1}^{n}(x_i - \bar x)^2$$
 >
 > - $s^2$: the sample variance; $s = \sqrt{s^2}$ the standard deviation
-> - $n - 1$: the degrees of freedom left after estimating $\bar x$
+> - $n - 1$: the degrees of freedom left after estimating $\bar x$ (§3.2)
 >
 > **When.** Spread of a sample; divide by $n$ instead for a whole population.
 
@@ -208,7 +208,7 @@ Notice the quartiles differ from the textbook's: pandas uses the $1 + (n-1)p$ po
 <details>
 <summary>Answer</summary>
 
-The deviations are measured from the sample mean, which is pulled towards the data, so they are slightly too small; dividing by $n - 1$ (the degrees of freedom left after estimating the mean) makes $s^2$ an unbiased estimate of $\sigma^2$.
+The deviations are measured from the sample mean, which is pulled towards the data, so they are slightly too small; dividing by $n - 1$ (the degrees of freedom left after estimating the mean, §3.2) makes $s^2$ an unbiased estimate of $\sigma^2$.
 
 </details>
 

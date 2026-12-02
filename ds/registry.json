@@ -14,7 +14,7 @@
    "expands": [],
    "analogy": [],
    "symbol": "Σ",
-   "md": "> **Summation notation (Σ)** · a short way to write \"add up these terms\": $\\sum_{i=1}^{n} x_i$ means $x_1 + x_2 + \\dots + x_n$.\n>\n> **Background.** Σ is the Greek capital sigma, for \"sum\". The letter under it, $i$, is the **index**: it counts 1, 2, 3 up to the number on top, $n$. $x_i$ is \"the i-th value of x\".\n>\n> **Example.** For the class of eight, $\\sum_{i=1}^{8} x_i = 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 = 44$ hours.\n>\n> **Not to be confused with.** Π (capital pi), which *multiplies* the terms; you meet it in naive Bayes (chapter 6).\n>\n> **Used for.** Every formula in this book."
+   "md": "> **Summation notation (Σ)** · a short way to write \"add up these terms\": $\\sum_{i=1}^{n} x_i$ means $x_1 + x_2 + \\dots + x_n$.\n>\n> **Background.** Σ is the Greek capital sigma, for \"sum\". The letter under it, $i$, is the **index**: it counts 1, 2, 3 up to the number on top, $n$. $x_i$ is \"the i-th value of x\".\n>\n> **Example.** For the class of eight, $\\sum_{i=1}^{8} x_i = 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 = 44$ hours.\n>\n> **Not to be confused with.** Π (capital pi), which *multiplies* the terms; you meet it in naive Bayes (§9.2).\n>\n> **Used for.** Every formula in this book."
   },
   "weighted-mean": {
    "section": "1.1",
@@ -42,7 +42,7 @@
    "expands": [],
    "analogy": [],
    "symbol": "d/dx",
-   "md": "> **Derivative** · the rate at which a function changes as its input changes: the slope of the curve at a point, written $\\frac{d}{dx} f(x)$ or $f'(x)$.\n>\n> **Background.** At the bottom (or top) of a smooth curve the slope is zero, so **setting the derivative to 0 finds the minimum**. When a function has several inputs, the slope along one input with the others held still is a **partial derivative**, $\\frac{\\partial f}{\\partial \\beta}$; the list of all of them is the **gradient**.\n>\n> **Example.** $f(c) = (c - 3)^2$ has $f'(c) = 2(c - 3)$, which is 0 at $c = 3$: the bottom of the parabola.\n>\n> **Not to be confused with.** The value of the function: at the minimum the *slope* is 0, not the function.\n>\n> **Used for.** Least squares (§1.2, chapter 4), logistic regression and gradient descent (chapter 6), backpropagation (chapter 7)."
+   "md": "> **Derivative** · the rate at which a function changes as its input changes: the slope of the curve at a point, written $\\frac{d}{dx} f(x)$ or $f'(x)$.\n>\n> **Background.** At the bottom (or top) of a smooth curve the slope is zero, so **setting the derivative to 0 finds the minimum**. When a function has several inputs, the slope along one input with the others held still is a **partial derivative**, $\\frac{\\partial f}{\\partial \\beta}$; the list of all of them is the **gradient**.\n>\n> **Example.** $f(c) = (c - 3)^2$ has $f'(c) = 2(c - 3)$, which is 0 at $c = 3$: the bottom of the parabola.\n>\n> **Not to be confused with.** The value of the function: at the minimum the *slope* is 0, not the function.\n>\n> **Used for.** Least squares (§1.2, chapter 4), logistic regression and gradient descent (§6.2), backpropagation (chapter 7)."
   },
   "least-squares-idea": {
    "section": "1.2",
@@ -56,7 +56,7 @@
    "expands": [],
    "analogy": [],
    "symbol": "",
-   "md": "> **Least squares** · choosing the unknown (a number, a line, the weights of a model) that makes the sum of squared errors as small as possible.\n>\n> **Background.** It was published by Legendre (1805) and Gauss. Squared errors are smooth, so calculus finds the minimum exactly; large errors are punished more than small ones.\n>\n> **Example.** The number closest to the eight hours in least squares is their mean, 5.5 (derived below).\n>\n> **Not to be confused with.** Least absolute deviations, $\\sum |x_i - c|$, whose minimiser is the median.\n>\n> **Used for.** Regression (chapter 4), Ridge and Lasso (chapter 5), k-means (chapter 8)."
+   "md": "> **Least squares** · choosing the unknown (a number, a line, the weights of a model) that makes the sum of squared errors as small as possible.\n>\n> **Background.** It was published by Legendre (1805) and Gauss. Squared errors are smooth, so calculus finds the minimum exactly; large errors are punished more than small ones.\n>\n> **Example.** The number closest to the eight hours in least squares is their mean, 5.5 (derived below).\n>\n> **Not to be confused with.** Least absolute deviations, $\\sum |x_i - c|$, whose minimiser is the median.\n>\n> **Used for.** Regression (chapter 4), Ridge and Lasso (chapter 5), k-means (§8.1)."
   },
   "matrix": {
    "section": "1.3",
@@ -70,7 +70,7 @@
    "expands": [],
    "analogy": [],
    "symbol": "",
-   "md": "> **Matrix** · a rectangular table of numbers with $n$ rows and $p$ columns; a **vector** is a matrix with one column.\n>\n> **Background.** The **transpose** $X^\\top$ swaps rows and columns. Two matrices multiply when the columns of the first equal the rows of the second: entry $(i, j)$ of $AB$ is row $i$ of $A$ dotted with column $j$ of $B$. The **inverse** $A^{-1}$ undoes $A$: $AA^{-1} = I$, the identity.\n>\n> **Example.** For the 2×2 matrix $A = \\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}$, $A^{-1} = \\frac{1}{ad - bc}\\begin{bmatrix} d & -b \\\\ -c & a \\end{bmatrix}$, and it exists only if the **determinant** $ad - bc \\ne 0$.\n>\n> **Not to be confused with.** Multiplying entry by entry; matrix multiplication is rows times columns.\n>\n> **Used for.** Multiple regression (chapter 4), PCA (chapter 8), neural networks (chapter 7)."
+   "md": "> **Matrix** · a rectangular table of numbers with $n$ rows and $p$ columns; a **vector** is a matrix with one column.\n>\n> **Background.** The **transpose** $X^\\top$ swaps rows and columns. Two matrices multiply when the columns of the first equal the rows of the second: entry $(i, j)$ of $AB$ is row $i$ of $A$ dotted with column $j$ of $B$. The **inverse** $A^{-1}$ undoes $A$: $AA^{-1} = I$, the identity.\n>\n> **Example.** For the 2×2 matrix $A = \\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}$, $A^{-1} = \\frac{1}{ad - bc}\\begin{bmatrix} d & -b \\\\ -c & a \\end{bmatrix}$, and it exists only if the **determinant** $ad - bc \\ne 0$.\n>\n> **Not to be confused with.** Multiplying entry by entry; matrix multiplication is rows times columns.\n>\n> **Used for.** Multiple regression (§4.2), PCA (chapter 8), neural networks (chapter 7)."
   },
   "probability-rules": {
    "section": "1.3",
@@ -100,7 +100,7 @@
    "expands": [],
    "analogy": [],
    "symbol": "",
-   "md": "> **Bayes' rule** · how to reverse a conditional probability: $P(A \\mid B) = \\frac{P(B \\mid A)\\,P(A)}{P(B)}$.\n>\n> **Background.** $P(A)$ is the **prior** (belief before the evidence), $P(B \\mid A)$ the **likelihood**, $P(A \\mid B)$ the **posterior** (belief after). The denominator comes from total probability.\n>\n> **Example.** A plagiarism checker flags 95% of copied reports and wrongly flags 5% of honest ones; 10% of reports are copied. Given a flag, the chance a report was copied is $\\frac{0.95 \\times 0.1}{0.95 \\times 0.1 + 0.05 \\times 0.9} = 0.679$: far from 95%.\n>\n> **Not to be confused with.** $P(B \\mid A)$: \"flagged given copied\" (0.95) is not \"copied given flagged\" (0.68).\n>\n> **Used for.** Naive Bayes (chapter 6), Bayesian inference (chapter 9)."
+   "md": "> **Bayes' rule** · how to reverse a conditional probability: $P(A \\mid B) = \\frac{P(B \\mid A)\\,P(A)}{P(B)}$.\n>\n> **Background.** $P(A)$ is the **prior** (belief before the evidence), $P(B \\mid A)$ the **likelihood**, $P(A \\mid B)$ the **posterior** (belief after). The denominator comes from total probability.\n>\n> **Example.** A plagiarism checker flags 95% of copied reports and wrongly flags 5% of honest ones; 10% of reports are copied. Given a flag, the chance a report was copied is $\\frac{0.95 \\times 0.1}{0.95 \\times 0.1 + 0.05 \\times 0.9} = 0.679$: far from 95%.\n>\n> **Not to be confused with.** $P(B \\mid A)$: \"flagged given copied\" (0.95) is not \"copied given flagged\" (0.68).\n>\n> **Used for.** Naive Bayes and Bayesian inference (§9.2)."
   },
   "mean-median-mode": {
    "section": "2.1",
@@ -132,7 +132,7 @@
    "expands": [],
    "analogy": [],
    "symbol": "s², s",
-   "md": "> **Variance and standard deviation** · the variance is the average squared deviation from the mean; the standard deviation is its square root, back in the data's own units.\n>\n> **Background.** The **sample** variance divides by $n - 1$: $s^2 = \\sum (x_i - \\bar x)^2 / (n - 1)$. The **population** variance divides by $n$: $\\sigma^2 = \\sum (x_i - \\mu)^2 / N$. Dividing by $n - 1$ corrects for the fact that the sample mean sits closer to its own data than the true mean does (**Bessel's correction**), so $s^2$ is unbiased.\n>\n> **Example.** For hours 2 to 9, $\\sum (x_i - 5.5)^2 = 42$, so $s^2 = 42/7 = 6$ and $s = 2.449$ hours.\n>\n> **Not to be confused with.** The range (max − min), which uses only the two extremes.\n>\n> **Used for.** z-scores (§2.2), every test statistic (chapter 3), R² (chapter 4)."
+   "md": "> **Variance and standard deviation** · the variance is the average squared deviation from the mean; the standard deviation is its square root, back in the data's own units.\n>\n> **Background.** The **sample** variance divides by $n - 1$: $s^2 = \\sum (x_i - \\bar x)^2 / (n - 1)$. The **population** variance divides by $n$: $\\sigma^2 = \\sum (x_i - \\mu)^2 / N$. Dividing by $n - 1$ corrects for the fact that the sample mean sits closer to its own data than the true mean does (**Bessel's correction**), so $s^2$ is unbiased.\n>\n> **Example.** For hours 2 to 9, $\\sum (x_i - 5.5)^2 = 42$, so $s^2 = 42/7 = 6$ and $s = 2.449$ hours.\n>\n> **Not to be confused with.** The range (max − min), which uses only the two extremes.\n>\n> **Used for.** z-scores (§2.2), every test statistic (chapter 3), R² (§4.1)."
   },
   "quartiles": {
    "section": "2.1",
@@ -348,14 +348,13 @@
   "r-squared": {
    "section": "4.1",
    "file": "chapters/04-regression.md",
-   "line": 140,
+   "line": 85,
    "official": "Coefficient of determination (R²)",
    "aka": [
     "R squared",
     "R2",
     "R²",
     "coefficient of determination",
-    "SSE",
     "SST"
    ],
    "expands": [],
@@ -366,7 +365,7 @@
   "correlation": {
    "section": "4.1",
    "file": "chapters/04-regression.md",
-   "line": 151,
+   "line": 153,
    "official": "Correlation coefficient",
    "aka": [
     "Pearson correlation",
@@ -382,7 +381,7 @@
   "multiple-regression": {
    "section": "4.2",
    "file": "chapters/04-regression.md",
-   "line": 254,
+   "line": 256,
    "official": "Multiple linear regression",
    "aka": [
     "multiple regression",
@@ -393,12 +392,12 @@
    "expands": [],
    "analogy": [],
    "symbol": "β̂ = (XᵀX)⁻¹Xᵀy",
-   "md": "> **Multiple linear regression** · least squares with several inputs: $\\hat{\\boldsymbol\\beta} = (X^\\top X)^{-1} X^\\top \\mathbf y$, where the **design matrix** $X$ has a column of 1s (for the intercept) and one column per input.\n>\n> **Background.** $X^\\top X \\hat{\\boldsymbol\\beta} = X^\\top \\mathbf y$ are the **normal equations**, the matrix form of the two equations of §4.1. Each coefficient is the effect of its input *holding the others fixed*. If two inputs are nearly copies of each other (**multicollinearity**), $X^\\top X$ is nearly singular and the coefficients become unstable: the motivation for Ridge regression (chapter 5).\n>\n> **Example.** Marks on hours and attendance, for the class of eight, below.\n>\n> **Not to be confused with.** Running two simple regressions: the coefficients of a multiple regression change when inputs are correlated.\n>\n> **Used for.** Lab 4(A); every linear model in chapters 5 and 6."
+   "md": "> **Multiple linear regression** · least squares with several inputs: $\\hat{\\boldsymbol\\beta} = (X^\\top X)^{-1} X^\\top \\mathbf y$, where the **design matrix** $X$ has a column of 1s (for the intercept) and one column per input.\n>\n> **Background.** $X^\\top X \\hat{\\boldsymbol\\beta} = X^\\top \\mathbf y$ are the **normal equations**, the matrix form of the two equations of §4.1. Each coefficient is the effect of its input *holding the others fixed*. If two inputs are nearly copies of each other (**multicollinearity**), $X^\\top X$ is nearly singular and the coefficients become unstable: the motivation for Ridge regression (§5.1).\n>\n> **Example.** Marks on hours and attendance, for the class of eight, below.\n>\n> **Not to be confused with.** Running two simple regressions: the coefficients of a multiple regression change when inputs are correlated.\n>\n> **Used for.** Lab 4(A); every linear model in chapters 5 and 6."
   },
   "anova": {
    "section": "4.2",
    "file": "chapters/04-regression.md",
-   "line": 312,
+   "line": 314,
    "official": "One-way analysis of variance (ANOVA)",
    "aka": [
     "ANOVA",
@@ -495,7 +494,419 @@
    "expands": [],
    "analogy": [],
    "symbol": "k",
-   "md": "> **k-nearest neighbours (kNN)** · predicts a new point from the $k$ training points closest to it: the majority class (classification) or the mean value (regression).\n>\n> **Background.** Distance is usually **Euclidean**, $d = \\sqrt{\\sum_j (q_j - x_j)^2}$, so inputs must be on comparable scales. Small $k$ follows the training data closely (low bias, high variance); large $k$ smooths (high bias, low variance). Odd $k$ avoids ties in two-class votes. Nothing is learned in advance: kNN is a **lazy learner**, and all the work happens at prediction.\n>\n> **Example.** Below.\n>\n> **Not to be confused with.** k-means (chapter 8), which groups unlabelled points; kNN predicts labels from labelled ones.\n>\n> **Used for.** Lab 5; the kNN numericals."
+   "md": "> **k-nearest neighbours (kNN)** · predicts a new point from the $k$ training points closest to it: the majority class (classification) or the mean value (regression).\n>\n> **Background.** Distance is usually **Euclidean**, $d = \\sqrt{\\sum_j (q_j - x_j)^2}$, so inputs must be on comparable scales. Small $k$ follows the training data closely (low bias, high variance); large $k$ smooths (high bias, low variance). Odd $k$ avoids ties in two-class votes. Nothing is learned in advance: kNN is a **lazy learner**, and all the work happens at prediction.\n>\n> **Example.** Below.\n>\n> **Not to be confused with.** k-means (§8.1), which groups unlabelled points; kNN predicts labels from labelled ones.\n>\n> **Used for.** Lab 5; the kNN numericals."
+  },
+  "bias-variance": {
+   "section": "6.1",
+   "file": "chapters/06-classification.md",
+   "line": 16,
+   "official": "Bias-variance trade-off",
+   "aka": [
+    "bias",
+    "overfitting",
+    "underfitting",
+    "bias-variance decomposition"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Bias-variance trade-off** · the expected prediction error on new data splits into **bias²** (error from a model too simple to capture the pattern), **variance** (error from a model so flexible it changes with every training sample) and **irreducible noise** σ²; making a model more flexible lowers bias and raises variance.\n>\n> **Background.** For squared error, $E[(y - \\hat f(x))^2] = \\text{Bias}[\\hat f(x)]^2 + \\text{Var}[\\hat f(x)] + \\sigma^2$. A model with high bias **underfits** (high training and test error); one with high variance **overfits** (low training error, high test error). The best flexibility minimises the sum, not either part.\n>\n> **Example.** A straight line through curved data has high bias; a degree-7 polynomial through eight points has high variance; kNN with k = 1 is very flexible, with k = n it predicts the mean everywhere.\n>\n> **Not to be confused with.** Variance of the data (§2.1): here *variance* is how much the fitted model would change if trained on another sample.\n>\n> **Used for.** Choosing k, λ, tree depth or network size; the Module 5 question \"explain the bias-variance trade-off\"."
+  },
+  "cross-validation": {
+   "section": "6.1",
+   "file": "chapters/06-classification.md",
+   "line": 59,
+   "official": "Cross-validation",
+   "aka": [
+    "k-fold cross-validation",
+    "holdout",
+    "validation set",
+    "LOOCV",
+    "leave-one-out"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Cross-validation** · estimating a model's error on new data by fitting it on part of the data and testing it on the rest, repeated so every point is tested once.\n>\n> **Background.** **Holdout**: one train/test split (simple, but the estimate depends on the split). **k-fold**: split into k folds; train on k − 1, test on the remaining one, k times; average the k errors. **Leave-one-out (LOOCV)**: k = n. k = 5 or 10 is the usual compromise. Choose λ, k or depth by the cross-validated error, then report the error on a separate **test set** never used for choosing.\n>\n> **Example.** 5-fold errors 4.1, 3.8, 4.5, 3.9, 4.2 give a CV estimate of 4.1.\n>\n> **Not to be confused with.** The test set: cross-validation chooses the model; the test set grades the final choice once.\n>\n> **Used for.** Lab 6; choosing every tuning parameter in this book."
+  },
+  "logistic-regression": {
+   "section": "6.2",
+   "file": "chapters/06-classification.md",
+   "line": 135,
+   "official": "Logistic regression",
+   "aka": [
+    "logistic",
+    "sigmoid",
+    "log-odds",
+    "logit",
+    "log-loss",
+    "gradient descent",
+    "σ(z)"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "σ(z)",
+   "md": "> **Logistic regression** · a model of a yes/no outcome: $P(y = 1 \\mid x) = \\sigma(\\beta_0 + \\beta_1 x)$, where $\\sigma(z) = \\frac{1}{1 + e^{-z}}$.\n>\n> **Background.** Equivalently the **log-odds** are linear: $\\ln\\frac{p}{1 - p} = \\beta_0 + \\beta_1 x$, so $e^{\\beta_1}$ is the **odds ratio** for one unit more of $x$. The coefficients maximise the likelihood, which is the same as minimising the **log-loss** $J = -\\frac1n\\sum [y\\ln p + (1 - y)\\ln(1 - p)]$. There is no closed form: **gradient descent** repeats $\\beta \\leftarrow \\beta - \\eta\\,\\nabla J$, with $\\frac{\\partial J}{\\partial \\beta_j} = \\frac1n\\sum (p_i - y_i)x_{ij}$. Predict \"yes\" when $p \\ge 0.5$ (or another threshold).\n>\n> **Example.** With $\\beta_0 = -4$, $\\beta_1 = 1$, a student studying 5 hours has $p = \\sigma(1) = 0.731$.\n>\n> **Not to be confused with.** Linear regression on 0/1 labels, which predicts values outside [0, 1].\n>\n> **Used for.** Lab 6; every binary classifier question."
+  },
+  "confusion-matrix": {
+   "section": "6.2",
+   "file": "chapters/06-classification.md",
+   "line": 217,
+   "official": "Confusion matrix",
+   "aka": [
+    "precision",
+    "recall",
+    "F1",
+    "accuracy",
+    "specificity",
+    "ROC",
+    "AUC",
+    "TP",
+    "FP",
+    "FN",
+    "TN"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Confusion matrix** · the 2×2 table of true positives (TP), false positives (FP), false negatives (FN) and true negatives (TN), from which every classification metric is computed.\n>\n> **Background.** Accuracy = (TP + TN)/N; **precision** = TP/(TP + FP), how many predicted positives are right; **recall** (sensitivity) = TP/(TP + FN), how many real positives are found; specificity = TN/(TN + FP); **F1** = 2PR/(P + R). Moving the threshold trades precision for recall; the **ROC curve** plots recall against 1 − specificity for every threshold, and the area under it (**AUC**) summarises it.\n>\n> **Example.** Below.\n>\n> **Not to be confused with.** Accuracy alone, which misleads on imbalanced data: predicting \"no fraud\" for every transaction is 99% accurate when 1% are fraud.\n>\n> **Used for.** Every classifier's evaluation in lab 6."
+  },
+  "lda": {
+   "section": "6.2",
+   "file": "chapters/06-classification.md",
+   "line": 254,
+   "official": "Linear discriminant analysis (LDA)",
+   "aka": [
+    "LDA",
+    "QDA",
+    "quadratic discriminant analysis",
+    "discriminant"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Linear discriminant analysis (LDA)** · a classifier that models each class as a normal distribution with its own mean and a **shared** variance, then assigns a point to the class with the highest posterior probability by Bayes' rule (§1.3).\n>\n> **Background.** With one input, two classes with means $\\mu_0, \\mu_1$, common variance $\\sigma^2$ and priors $\\pi_0, \\pi_1$, the boundary is the point $x^* = \\frac{\\mu_0 + \\mu_1}{2} + \\frac{\\sigma^2}{\\mu_1 - \\mu_0}\\ln\\frac{\\pi_0}{\\pi_1}$: with equal priors, the midpoint of the means. Shared variances make the boundary linear. **QDA** lets each class keep its own variance, which bends the boundary into a quadratic: more flexible, more variance (§6.1).\n>\n> **Example.** Fail marks ~ N(40, 10²), pass ~ N(65, 10²), equal priors: boundary 52.5.\n>\n> **Not to be confused with.** Logistic regression, which models P(y | x) directly; LDA models P(x | y) and uses Bayes.\n>\n> **Used for.** Module 5; small data with roughly normal classes."
+  },
+  "decision-tree": {
+   "section": "6.3",
+   "file": "chapters/06-classification.md",
+   "line": 328,
+   "official": "Decision tree",
+   "aka": [
+    "decision trees",
+    "entropy",
+    "Gini index",
+    "information gain",
+    "ID3",
+    "CART",
+    "pruning"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Decision tree** · a classifier (or regressor) that splits the data by one attribute at a time, choosing at each node the split with the largest **information gain**, the drop in **impurity** from parent to children.\n>\n> **Background.** **Entropy** $H(S) = -\\sum p_c \\log_2 p_c$ (0 for a pure node, 1 for a 50:50 two-class node); **Gini** $= 1 - \\sum p_c^2$. Gain $= H(S) - \\sum_v \\frac{|S_v|}{|S|} H(S_v)$. ID3 uses entropy, CART uses Gini. A tree grown until every leaf is pure overfits; **pruning** cuts back branches that do not improve validation error.\n>\n> **Example.** Below: outlook gives the largest gain at the root.\n>\n> **Not to be confused with.** A random forest (chapter 7), which averages many trees.\n>\n> **Used for.** The tree-splitting numericals; lab 6."
+  },
+  "svm": {
+   "section": "6.3",
+   "file": "chapters/06-classification.md",
+   "line": 396,
+   "official": "Support vector machine (SVM)",
+   "aka": [
+    "SVM",
+    "margin",
+    "support vectors",
+    "hinge loss",
+    "kernel trick",
+    "kernel",
+    "RBF kernel",
+    "soft margin"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Support vector machine (SVM)** · a classifier that separates two classes with the hyperplane $w \\cdot x + b = 0$ that leaves the widest **margin**, $\\frac{2}{\\lVert w \\rVert}$, between them.\n>\n> **Background.** The points on the margin are the **support vectors**; only they decide the boundary. Maximising the margin is minimising $\\frac12\\lVert w\\rVert^2$ subject to $y_i(w \\cdot x_i + b) \\ge 1$. A **soft margin** allows violations at a cost $C$ (large C: few violations, narrow margin; small C: wide margin, more errors), which is minimising the **hinge loss** $\\max(0, 1 - y_i(w\\cdot x_i + b))$ plus $\\frac{1}{2}\\lVert w\\rVert^2$. The **kernel trick** replaces dot products by a kernel $K(x, x')$, such as polynomial $(x\\cdot x' + 1)^d$ or **RBF** $e^{-\\gamma\\lVert x - x'\\rVert^2}$, to draw curved boundaries without computing the high-dimensional features.\n>\n> **Example.** With $w = (1, 1)$, $b = -6$: the boundary is $x_1 + x_2 = 6$ and the margin is $2/\\sqrt 2 = 1.414$.\n>\n> **Not to be confused with.** Logistic regression: both draw a linear boundary, but the SVM depends only on the support vectors and gives no probability.\n>\n> **Used for.** Module 5 theory; high-dimensional data such as text."
+  },
+  "bagging": {
+   "section": "7.1",
+   "file": "chapters/07-ensembles-nn.md",
+   "line": 15,
+   "official": "Bagging",
+   "aka": [
+    "bootstrap aggregating",
+    "bootstrap",
+    "bootstrap sample",
+    "out-of-bag"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Bagging** · **b**ootstrap **agg**regat**ing**: train each model on a **bootstrap sample** (n points drawn *with replacement* from the n training points) and combine them by voting (classification) or averaging (regression).\n>\n> **Background.** A bootstrap sample leaves out each point with probability $(1 - 1/n)^n \\to e^{-1} \\approx 0.368$, so about a third of the data is **out-of-bag** for each model and can test it, a free validation set. Averaging $B$ models with variance $\\sigma^2$ and correlation $\\rho$ gives variance $\\rho\\sigma^2 + \\frac{1 - \\rho}{B}\\sigma^2$: bagging cuts variance, most when the models disagree (small ρ).\n>\n> **Example.** 100 bagged trees vote 63 \"pass\" to 37 \"fail\": predict pass.\n>\n> **Not to be confused with.** Boosting, which trains models in sequence on reweighted data (§7.1).\n>\n> **Used for.** High-variance learners (deep trees); Module 6 and lab 7."
+  },
+  "random-forest": {
+   "section": "7.1",
+   "file": "chapters/07-ensembles-nn.md",
+   "line": 39,
+   "official": "Random forest",
+   "aka": [
+    "random forests",
+    "feature bagging"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Random forest** · bagging of decision trees with one more source of randomness: at each split a tree may consider only a random subset of the inputs, usually $\\sqrt p$ of the $p$ inputs for classification.\n>\n> **Background.** If one input is very strong, every bagged tree splits on it first and the trees are alike (high ρ); hiding it from some splits forces different trees, lowering ρ and so the variance of the average. Forests also rank **feature importance** by how much each input reduces impurity across all trees.\n>\n> **Example.** With 16 inputs, each split looks at 4 of them, chosen afresh at every split.\n>\n> **Not to be confused with.** A single deep tree, which is one high-variance opinion.\n>\n> **Used for.** Strong default classifiers on tabular data; lab 7."
+  },
+  "boosting": {
+   "section": "7.1",
+   "file": "chapters/07-ensembles-nn.md",
+   "line": 50,
+   "official": "Boosting",
+   "aka": [
+    "AdaBoost",
+    "gradient boosting",
+    "weak learner"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Boosting** · training **weak learners** (barely better than guessing, such as one-split trees) in sequence, each focusing on the points the previous ones got wrong, and combining them in a weighted vote.\n>\n> **Background.** **AdaBoost**: give all points weight $1/n$; train a weak learner; compute its weighted error $\\varepsilon$ and its **say** $\\alpha = \\frac12\\ln\\frac{1 - \\varepsilon}{\\varepsilon}$; multiply the weights of wrong points by $e^{\\alpha}$ and right ones by $e^{-\\alpha}$, then normalise; repeat. The final classifier is $\\text{sign}\\left(\\sum_t \\alpha_t h_t(x)\\right)$. **Gradient boosting** generalises it: each new tree fits the residual errors of the ensemble so far. Boosting cuts *bias*; too many rounds can overfit.\n>\n> **Example.** A learner with ε = 0.2 gets α = ½ ln 4 = 0.693.\n>\n> **Not to be confused with.** Bagging, whose members are independent and equally weighted.\n>\n> **Used for.** The AdaBoost numerical; XGBoost and LightGBM in practice."
+  },
+  "neural-network": {
+   "section": "7.2",
+   "file": "chapters/07-ensembles-nn.md",
+   "line": 188,
+   "official": "Neural network",
+   "aka": [
+    "artificial neural network",
+    "neuron",
+    "perceptron",
+    "activation function",
+    "ReLU",
+    "layer",
+    "hidden layer",
+    "deep learning"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Neural network** · a model made of layers of **neurons**; each neuron computes $a = g(w \\cdot x + b)$, a weighted sum of its inputs passed through a non-linear **activation** $g$.\n>\n> **Background.** Activations: sigmoid $\\frac{1}{1 + e^{-z}}$, tanh, and **ReLU** $\\max(0, z)$, the default in deep networks. Without a non-linear $g$, any number of layers collapses into one linear model. A network with at least one **hidden layer** can approximate any continuous function (the universal approximation theorem). **Deep learning** uses many layers: **CNNs** share weights across an image to detect local patterns; **RNNs** and **transformers** handle sequences. The **perceptron** (Rosenblatt, 1958) is a single neuron with a step activation.\n>\n> **Example.** Inputs (hours 0.5, attendance 0.8), weights (2, 1), bias −1: z = 1 + 0.8 − 1 = 0.8; with a sigmoid, a = 0.69.\n>\n> **Not to be confused with.** The brain: the name is a loose analogy; the maths is chained logistic regressions.\n>\n> **Used for.** Module 6; images, speech, text."
+  },
+  "backpropagation": {
+   "section": "7.2",
+   "file": "chapters/07-ensembles-nn.md",
+   "line": 199,
+   "official": "Backpropagation",
+   "aka": [
+    "backprop",
+    "vanishing gradient"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Backpropagation** · computing the gradient of the loss with respect to every weight in a network by the chain rule (§1.2), working backwards from the output; gradient descent then updates each weight by $w \\leftarrow w - \\eta \\frac{\\partial L}{\\partial w}$.\n>\n> **Background.** For one sigmoid neuron with squared loss $L = \\frac12(a - y)^2$: $\\frac{\\partial L}{\\partial w_j} = (a - y)\\,a(1 - a)\\,x_j$, the product of three local derivatives (loss to output, output to sum, sum to weight). In a deep net the same products chain through every layer; when many factors are small (sigmoid slopes are at most 0.25), the gradient **vanishes** in early layers, which is one reason ReLU replaced the sigmoid.\n>\n> **Example.** Below: one step for one neuron.\n>\n> **Not to be confused with.** Gradient descent itself: backpropagation *computes* the gradient; gradient descent *uses* it.\n>\n> **Used for.** Training every network; the backpropagation numerical."
+  },
+  "kmeans": {
+   "section": "8.1",
+   "file": "chapters/08-unsupervised.md",
+   "line": 16,
+   "official": "k-means clustering",
+   "aka": [
+    "k-means",
+    "centroid",
+    "within-cluster sum of squares",
+    "WCSS",
+    "elbow method",
+    "inertia"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **k-means clustering** · a method that splits n points into k groups by repeating two steps until nothing changes: **assign** each point to the nearest **centroid**, then **update** each centroid to the mean of its points.\n>\n> **Background.** It minimises the **within-cluster sum of squares** $\\text{WCSS} = \\sum_{j=1}^{k}\\sum_{x \\in C_j}\\lVert x - \\mu_j\\rVert^2$. Each step can only lower WCSS, so it always converges, but to a *local* minimum that depends on the starting centroids: run it several times (or use k-means++ starting points) and keep the best. Choose k by the **elbow method**: plot WCSS against k and pick the bend where adding a cluster stops helping much. Scale the inputs first: it uses distances.\n>\n> **Example.** Below: the class of eight ([[ex:class8]]) by hours and marks, k = 2.\n>\n> **Not to be confused with.** kNN (§5.2): kNN is supervised classification by neighbours; k-means finds groups with no labels.\n>\n> **Used for.** Lab 8; the k-means numerical."
+  },
+  "hierarchical-clustering": {
+   "section": "8.1",
+   "file": "chapters/08-unsupervised.md",
+   "line": 139,
+   "official": "Hierarchical clustering",
+   "aka": [
+    "agglomerative clustering",
+    "dendrogram",
+    "linkage",
+    "single linkage",
+    "complete linkage",
+    "average linkage"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Hierarchical clustering** · clustering that builds a tree of merges (**agglomerative**: start with every point alone, repeatedly merge the two closest clusters) and draws it as a **dendrogram**; cutting the tree at a height gives the clusters.\n>\n> **Background.** The distance between clusters is the **linkage**: **single** (closest pair of points; makes long chains), **complete** (farthest pair; compact clusters), **average** (mean of all pairs), Ward (smallest rise in WCSS). No k is needed in advance: choose it by where you cut. Cost grows as $n^2$ in memory, so it suits small data.\n>\n> **Example.** Below: five points, single linkage.\n>\n> **Not to be confused with.** k-means, which needs k first and gives one flat partition.\n>\n> **Used for.** The dendrogram numerical; lab 8."
+  },
+  "apriori": {
+   "section": "8.2",
+   "file": "chapters/08-unsupervised.md",
+   "line": 231,
+   "official": "Apriori algorithm",
+   "aka": [
+    "association rules",
+    "market basket analysis",
+    "support",
+    "confidence",
+    "lift",
+    "frequent itemset",
+    "itemset"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Apriori algorithm** · an algorithm that finds all **frequent itemsets** (support at least minsup) level by level, using the **Apriori property**: every subset of a frequent itemset is frequent, so a candidate with an infrequent subset is pruned without counting.\n>\n> **Background.** For a rule $A \\Rightarrow B$: **support** $= P(A \\cup B)$, the fraction of transactions with both; **confidence** $= \\frac{\\text{support}(A \\cup B)}{\\text{support}(A)} = P(B \\mid A)$; **lift** $= \\frac{\\text{confidence}}{\\text{support}(B)}$: above 1, buying A makes B more likely. Steps: count 1-itemsets, keep the frequent ($L_1$); join $L_{k}$ with itself to make candidates $C_{k+1}$, prune any with an infrequent subset, count, keep $L_{k+1}$; stop when nothing is left; then form rules with confidence at least minconf.\n>\n> **Example.** Below.\n>\n> **Not to be confused with.** Causation: a high-lift rule says the items go together, not that one causes the other.\n>\n> **Used for.** The Apriori numericals; recommendations and shelf layout."
+  },
+  "big-data": {
+   "section": "8.3",
+   "file": "chapters/08-unsupervised.md",
+   "line": 375,
+   "official": "Big data",
+   "aka": [
+    "5 Vs",
+    "volume",
+    "velocity",
+    "variety",
+    "veracity",
+    "Hadoop",
+    "HDFS",
+    "MapReduce",
+    "Spark"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Big data** · data whose **volume**, **velocity** or **variety** is too great for a single machine and conventional tools, handled by spreading storage and computation across a cluster.\n>\n> **Background.** The five Vs add **veracity** (how trustworthy) and **value** (what it is worth). **HDFS** splits files into blocks (128 MB by default) stored on many machines, each block **replicated** (3 copies by default) so a failed disk loses nothing. **MapReduce** processes it in three phases: **map** (each machine turns its records into key-value pairs), **shuffle** (pairs with the same key go to the same machine), **reduce** (combine each key's values). **Spark** keeps intermediate data in memory and is much faster for iterative ML.\n>\n> **Example.** Word count: map emits (word, 1) for each word; shuffle groups by word; reduce sums.\n>\n> **Not to be confused with.** A large spreadsheet: a million rows fits in memory; big data means the computation itself must be distributed.\n>\n> **Used for.** The big data theory questions in Module 7."
+  },
+  "online-learning": {
+   "section": "8.3",
+   "file": "chapters/08-unsupervised.md",
+   "line": 404,
+   "official": "Online learning",
+   "aka": [
+    "stochastic gradient descent",
+    "SGD",
+    "mini-batch",
+    "streaming",
+    "incremental learning"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Online learning** · updating a model one example (or one small **mini-batch**) at a time as data arrive, instead of fitting on the whole data set at once.\n>\n> **Background.** **Stochastic gradient descent (SGD)** uses the gradient of one example: $w \\leftarrow w - \\eta\\,\\nabla L(w; x_i, y_i)$. Each step is cheap and noisy, so it suits data too large to hold and streams that never end; a learning rate that shrinks over time ($\\eta_t = \\eta_0/t$, say) settles it. The running mean is the simplest online algorithm: $\\bar x_n = \\bar x_{n-1} + \\frac{x_n - \\bar x_{n-1}}{n}$.\n>\n> **Example.** A spam filter that updates its weights after every email a user marks.\n>\n> **Not to be confused with.** Batch gradient descent (§6.2), which averages the gradient over all the data before each step.\n>\n> **Used for.** Streaming data; training on data too large for memory."
+  },
+  "experiment-design": {
+   "section": "9.1",
+   "file": "chapters/09-prescriptive.md",
+   "line": 15,
+   "official": "Design of experiments",
+   "aka": [
+    "designed experiment",
+    "A/B test",
+    "randomisation",
+    "control group",
+    "blocking",
+    "replication",
+    "factorial design"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Design of experiments** · planning how to assign treatments to units so that the effect of the treatment can be measured without bias and with enough precision.\n>\n> **Background.** Four principles: **control** (compare with a group that gets no treatment or the old one), **randomisation** (assign by chance, so the groups differ only by the treatment and luck), **replication** (enough units to see the effect through the noise), **blocking** (group similar units, such as the same section, and randomise within each block). An **A/B test** is the two-group case, analysed with a two-sample test (§3.2). A **2^k factorial design** tests k factors at two levels each in all combinations, and also measures their **interactions**. The sample size for each group to detect a difference δ with power 1 − β at level α is $n = \\frac{2(z_{1-\\alpha/2} + z_{1-\\beta})^2\\sigma^2}{\\delta^2}$.\n>\n> **Example.** Below: how many students per group to detect a 5-mark gain from a new revision method.\n>\n> **Not to be confused with.** An observational study: comparing students who *chose* the new method with those who did not mixes the method's effect with whatever made them choose it.\n>\n> **Used for.** Module 8; lab 9; every causal claim."
+  },
+  "active-learning": {
+   "section": "9.1",
+   "file": "chapters/09-prescriptive.md",
+   "line": 60,
+   "official": "Active learning",
+   "aka": [
+    "uncertainty sampling",
+    "query strategy",
+    "oracle",
+    "query by committee"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Active learning** · a learner that chooses which unlabelled examples to ask a human (the **oracle**) to label, picking the ones it expects to learn most from, so that fewer labels reach the same accuracy.\n>\n> **Background.** **Uncertainty sampling** asks about the point the model is least sure of: for a probabilistic classifier, the one with $p$ nearest 0.5, or with the highest entropy $-\\sum p_c\\log_2 p_c$. **Query by committee** trains several models and asks about the point they disagree on most. The loop: train on the few labels, score the pool, query the best point, add its label, repeat.\n>\n> **Example.** A model gives three unlabelled emails spam probabilities 0.95, 0.52 and 0.10: ask about the second.\n>\n> **Not to be confused with.** Online learning (§8.3), where the data arrive and the learner takes them as they come; here the learner chooses.\n>\n> **Used for.** Data where labels are expensive: medical images, legal documents."
+  },
+  "reinforcement-learning": {
+   "section": "9.1",
+   "file": "chapters/09-prescriptive.md",
+   "line": 71,
+   "official": "Reinforcement learning",
+   "aka": [
+    "RL",
+    "agent",
+    "environment",
+    "reward",
+    "policy",
+    "Markov decision process",
+    "MDP",
+    "Q-learning",
+    "discount factor",
+    "exploration",
+    "exploitation",
+    "epsilon-greedy"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Reinforcement learning** · learning a **policy** (which action to take in each state) from **rewards**, by an **agent** that acts in an **environment** and observes what follows.\n>\n> **Background.** The setting is a **Markov decision process**: states $s$, actions $a$, rewards $r$, and a **discount factor** $\\gamma \\in [0, 1)$ that makes future rewards count less; the agent maximises the **return** $G = r_1 + \\gamma r_2 + \\gamma^2 r_3 + \\dots$. **Q-learning** learns the value of each state-action pair: $Q(s, a) \\leftarrow Q(s, a) + \\alpha\\,[r + \\gamma \\max_{a'} Q(s', a') - Q(s, a)]$, the bracket being the **temporal-difference error**. The agent must balance **exploration** (trying actions to learn) against **exploitation** (taking the best known action); **ε-greedy** explores with probability ε.\n>\n> **Example.** Below: one Q-learning update.\n>\n> **Not to be confused with.** Supervised learning: no one gives the right action, only a reward, often long after the action.\n>\n> **Used for.** Module 8; games, robotics, recommendation, ad bidding."
+  },
+  "bayesian-inference": {
+   "section": "9.2",
+   "file": "chapters/09-prescriptive.md",
+   "line": 156,
+   "official": "Bayesian inference",
+   "aka": [
+    "conjugate prior",
+    "Beta distribution",
+    "MAP",
+    "credible interval",
+    "Bayesian learning"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Bayesian inference** · updating a **prior** distribution $P(\\theta)$ for an unknown $\\theta$ with the **likelihood** $P(D \\mid \\theta)$ of the data to get the **posterior** $P(\\theta \\mid D) = \\frac{P(D \\mid \\theta)P(\\theta)}{P(D)} \\propto$ likelihood × prior.\n>\n> **Background.** With a **conjugate prior** the posterior has the same form as the prior. For a success rate $\\theta$ with a $\\text{Beta}(a, b)$ prior and $k$ successes in $n$ trials, the posterior is $\\text{Beta}(a + k,\\ b + n - k)$, with mean $\\frac{a + k}{a + b + n}$: the prior acts like $a$ earlier successes and $b$ earlier failures. The **MAP** estimate is the posterior's peak, $\\frac{a + k - 1}{a + b + n - 2}$; with a flat prior $\\text{Beta}(1, 1)$ it equals the sample proportion. A 95% **credible interval** holds θ with probability 0.95, given the data.\n>\n> **Example.** Prior Beta(2, 2), 7 passes out of 10: posterior Beta(9, 5), mean 9/14 = 0.643.\n>\n> **Not to be confused with.** A confidence interval (§3.1), whose 95% is about the method across repeated samples, not about θ.\n>\n> **Used for.** The Bayesian questions (CO4); spam filters, A/B tests with small samples."
+  },
+  "naive-bayes": {
+   "section": "9.2",
+   "file": "chapters/09-prescriptive.md",
+   "line": 215,
+   "official": "Naive Bayes classifier",
+   "aka": [
+    "naive Bayes",
+    "Laplace smoothing",
+    "conditional independence assumption"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Naive Bayes classifier** · a classifier that picks the class $c$ with the largest $P(c)\\prod_j P(x_j \\mid c)$, assuming the inputs are **independent given the class**.\n>\n> **Background.** The assumption is \"naive\" because it is rarely true, but the classifier often ranks classes correctly anyway, needs only counts, and trains in one pass. A count of zero makes the whole product zero; **Laplace smoothing** adds 1 to every count: $P(x_j = v \\mid c) = \\frac{\\text{count} + 1}{n_c + k}$, with $k$ the number of values of $x_j$.\n>\n> **Example.** Below.\n>\n> **Not to be confused with.** A Bayesian network (§9.2, below), which allows dependencies between inputs.\n>\n> **Used for.** The naive Bayes numerical; spam filtering and text classification."
+  },
+  "graphical-model": {
+   "section": "9.2",
+   "file": "chapters/09-prescriptive.md",
+   "line": 262,
+   "official": "Probabilistic graphical model",
+   "aka": [
+    "graphical model",
+    "Bayesian network",
+    "belief network",
+    "DAG",
+    "Markov random field",
+    "hidden Markov model",
+    "conditional independence"
+   ],
+   "expands": [],
+   "analogy": [],
+   "symbol": "",
+   "md": "> **Probabilistic graphical model** · a graph whose nodes are random variables and whose edges show direct dependence; a **Bayesian network** is a directed acyclic graph (DAG) in which each node has a table $P(X \\mid \\text{parents}(X))$.\n>\n> **Background.** The joint distribution factorises: $P(x_1, \\dots, x_n) = \\prod_i P(x_i \\mid \\text{parents}(x_i))$. This saves parameters: 5 binary variables need $2^5 - 1 = 31$ numbers in a full joint table, but far fewer if each has at most two parents. A node is conditionally independent of its non-descendants given its parents. **Markov random fields** use undirected edges; a **hidden Markov model** is a chain of hidden states each emitting an observation. Naive Bayes is the simplest Bayesian network: the class points to every input.\n>\n> **Example.** Rain → WetGrass ← Sprinkler, below.\n>\n> **Not to be confused with.** A causal diagram: the arrows of a Bayesian network encode dependence; reading them as causes needs extra assumptions.\n>\n> **Used for.** The Bayesian network questions; medical diagnosis, speech recognition."
   }
  },
  "examples": {
@@ -592,7 +1003,7 @@
   "w-ols": {
    "section": "4.1",
    "file": "chapters/04-regression.md",
-   "line": 85,
+   "line": 98,
    "type": "numerical",
    "layout": "",
    "title": "",
@@ -601,7 +1012,7 @@
   "w-mols": {
    "section": "4.2",
    "file": "chapters/04-regression.md",
-   "line": 275,
+   "line": 277,
    "type": "numerical",
    "layout": "",
    "title": "",
@@ -610,7 +1021,7 @@
   "w-anova": {
    "section": "4.2",
    "file": "chapters/04-regression.md",
-   "line": 332,
+   "line": 334,
    "type": "numerical",
    "layout": "",
    "title": "",
@@ -634,10 +1045,136 @@
    "title": "",
    "layout_md": "**Answer layout.**\n\n```text\nDistance from the query to every point, formula shown once (2) → rank (1) → the k nearest and their vote (1) → prediction (1).\n```"
   },
+  "w-bv": {
+   "section": "6.1",
+   "file": "chapters/06-classification.md",
+   "line": 91,
+   "type": "explain",
+   "layout": "",
+   "title": "",
+   "layout_md": "**Answer layout.**\n\n```text\nDecomposition formula with each term named (1) → bias and variance in words, with under/overfitting (1)\n→ a sketch: bias² falling, variance rising, their sum a U (1) → k-fold CV in three steps (1) → choose the minimum CV error (1).\n```"
+  },
+  "w-logit": {
+   "section": "6.2",
+   "file": "chapters/06-classification.md",
+   "line": 181,
+   "type": "numerical",
+   "layout": "",
+   "title": "",
+   "layout_md": "**Answer layout.**\n\n```text\nTable of x, y, z, p, p − y (2) → log-loss (1) → gradient (1/n)Σ(p − y)x for each weight (1) → update β ← β − η∇J (1).\n```"
+  },
+  "w-conf": {
+   "section": "6.2",
+   "file": "chapters/06-classification.md",
+   "line": 228,
+   "type": "numerical",
+   "layout": "",
+   "title": "",
+   "layout_md": "**Answer layout.**\n\n```text\nThe 2×2 table labelled (1) → each metric: formula, numbers, value (3) → one line on which matters here (1).\n```"
+  },
+  "w-tree": {
+   "section": "6.3",
+   "file": "chapters/06-classification.md",
+   "line": 362,
+   "type": "numerical",
+   "layout": "",
+   "title": "",
+   "layout_md": "**Answer layout.**\n\n```text\nRoot entropy (1) → for each attribute: counts per value, entropy per value, weighted entropy (2) → gains (1) → the choice (1).\n```"
+  },
+  "w-ada": {
+   "section": "7.1",
+   "file": "chapters/07-ensembles-nn.md",
+   "line": 90,
+   "type": "numerical",
+   "layout": "",
+   "title": "",
+   "layout_md": "**Answer layout.**\n\n```text\nTable: y, h, right?, w (1) → ε as the sum of wrong weights (1) → α (1) → multiply and normalise (1) → what changed and why (1).\n```"
+  },
+  "w-bp": {
+   "section": "7.2",
+   "file": "chapters/07-ensembles-nn.md",
+   "line": 254,
+   "type": "numerical",
+   "layout": "",
+   "title": "",
+   "layout_md": "**Answer layout.**\n\n```text\nForward: z, a, L (2) → backward: the three local derivatives and their product (2) → update each weight (1).\n```"
+  },
+  "w-km": {
+   "section": "8.1",
+   "file": "chapters/08-unsupervised.md",
+   "line": 36,
+   "type": "numerical",
+   "layout": "",
+   "title": "",
+   "layout_md": "**Answer layout.**\n\n```text\nStarting centroids (1) → iteration table: distance to each centroid, cluster (2) → new centroids as means (1) → repeat until no point moves; final WCSS (1).\n```"
+  },
+  "w-hc": {
+   "section": "8.1",
+   "file": "chapters/08-unsupervised.md",
+   "line": 150,
+   "type": "numerical",
+   "layout": "",
+   "title": "",
+   "layout_md": "**Answer layout.**\n\n```text\nDistance matrix (1) → each merge: the two closest clusters and the height (2) → update the matrix with the min rule (1) → the dendrogram, and the cut for 2 or 3 clusters (1).\n```"
+  },
+  "w-ap": {
+   "section": "8.2",
+   "file": "chapters/08-unsupervised.md",
+   "line": 263,
+   "type": "numerical",
+   "layout": "",
+   "title": "",
+   "layout_md": "**Answer layout.**\n\n```text\nC1 counts → L1 (1) → C2 by joining, counts → L2 (1) → C3 with pruning → L3 (1) → rules with confidence, kept or dropped (2).\n```"
+  },
+  "w-sgd": {
+   "section": "8.3",
+   "file": "chapters/08-unsupervised.md",
+   "line": 428,
+   "type": "numerical",
+   "layout": "",
+   "title": "",
+   "layout_md": "**Answer layout.**\n\n```text\nThe gradient of one example, ∂L/∂w = (wx − y)x (1) → step 1: prediction, error, gradient, new w (2) → step 2 the same (1) → where w is heading and why (1).\n```"
+  },
+  "w-ab": {
+   "section": "9.1",
+   "file": "chapters/09-prescriptive.md",
+   "line": 49,
+   "type": "numerical",
+   "layout": "",
+   "title": "",
+   "layout_md": "**Answer layout.**\n\n```text\nFormula with z values (1) → substitute and round up (1) → design: control, randomise, replicate, block (2) → the test you will run afterwards (1).\n```"
+  },
+  "w-q": {
+   "section": "9.1",
+   "file": "chapters/09-prescriptive.md",
+   "line": 95,
+   "type": "numerical",
+   "layout": "",
+   "title": "",
+   "layout_md": "**Answer layout.**\n\n```text\nTarget r + γ max Q(s′, ·) (1) → TD error (1) → the update (1) → the return as a discounted sum, term by term (2).\n```"
+  },
+  "w-nb": {
+   "section": "9.2",
+   "file": "chapters/09-prescriptive.md",
+   "line": 226,
+   "type": "numerical",
+   "layout": "",
+   "title": "",
+   "layout_md": "**Answer layout.**\n\n```text\nPriors (1) → each conditional probability as a count fraction (2) → the two products (1) → normalise and predict (1).\n```"
+  },
+  "w-bn": {
+   "section": "9.2",
+   "file": "chapters/09-prescriptive.md",
+   "line": 273,
+   "type": "numerical",
+   "layout": "",
+   "title": "",
+   "layout_md": "**Answer layout.**\n\n```text\nDraw the DAG and write the factorisation (1) → the one joint term (1) → P(Wet) by summing the four joint terms (2) → Bayes for P(Rain | Wet) (1).\n```"
+  },
   "w-frame15": {
    "section": "10.1",
    "file": "chapters/10-exam.md",
-   "line": 45,
+   "line": 46,
    "type": "fifteen-mark",
    "layout": "",
    "title": "",
@@ -661,6 +1198,30 @@
    "kind": "derive",
    "json": "chapters/fig/04-regression/derive-ols.steps.json",
    "gif": "chapters/fig/04-regression/derive-ols.gif"
+  },
+  "derive-logit": {
+   "section": "6.2",
+   "file": "chapters/06-classification.md",
+   "line": 160,
+   "kind": "derive",
+   "json": "chapters/fig/06-classification/derive-logit.steps.json",
+   "gif": "chapters/fig/06-classification/derive-logit.gif"
+  },
+  "derive-backprop": {
+   "section": "7.2",
+   "file": "chapters/07-ensembles-nn.md",
+   "line": 210,
+   "kind": "derive",
+   "json": "chapters/fig/07-ensembles-nn/derive-backprop.steps.json",
+   "gif": "chapters/fig/07-ensembles-nn/derive-backprop.gif"
+  },
+  "derive-beta": {
+   "section": "9.2",
+   "file": "chapters/09-prescriptive.md",
+   "line": 192,
+   "kind": "derive",
+   "json": "chapters/fig/09-prescriptive/derive-beta.steps.json",
+   "gif": "chapters/fig/09-prescriptive/derive-beta.gif"
   }
  },
  "watch": [],
@@ -726,6 +1287,61 @@
    "section": "5.2",
    "idea": "knn",
    "wrong": "kNN does not need scaled inputs"
+  },
+  {
+   "section": "6.1",
+   "idea": "bias-variance",
+   "wrong": "low training error means a good model"
+  },
+  {
+   "section": "6.2",
+   "idea": "lda",
+   "wrong": "LDA and QDA give the same boundary"
+  },
+  {
+   "section": "6.3",
+   "idea": "svm",
+   "wrong": "the kernel trick computes the high-dimensional features"
+  },
+  {
+   "section": "7.1",
+   "idea": "random-forest",
+   "wrong": "a random forest is bagging with nothing added"
+  },
+  {
+   "section": "7.2",
+   "idea": "backpropagation",
+   "wrong": "backpropagation updates the weights"
+  },
+  {
+   "section": "7.2",
+   "idea": "neural-network",
+   "wrong": "more layers without activations make a model more powerful"
+  },
+  {
+   "section": "8.1",
+   "idea": "hierarchical-clustering",
+   "wrong": "single and complete linkage always agree"
+  },
+  {
+   "section": "8.2",
+   "idea": "apriori",
+   "wrong": "Apriori counts every possible itemset"
+  },
+  {
+   "section": "8.3",
+   "idea": "online-learning",
+   "wrong": "online learning must store all past data"
+  },
+  {
+   "section": "9.1",
+   "idea": "active-learning",
+   "wrong": "ask about the point the model is most confident on"
+  },
+  {
+   "section": "9.2",
+   "idea": "naive-bayes",
+   "wrong": "naive Bayes assumes the inputs are independent of the class"
   }
  ],
  "purpose": {
@@ -1077,7 +1693,7 @@
   "corr-facts": {
    "section": "4.1",
    "file": "chapters/04-regression.md",
-   "line": 162,
+   "line": 164,
    "kind": "list",
    "hook": "Unicorns Never Sing Sadly",
    "title": "**Remember: four facts about r** · *Unicorns Never Sing Sadly*",
@@ -1111,7 +1727,7 @@
   "anova-table": {
    "section": "4.2",
    "file": "chapters/04-regression.md",
-   "line": 323,
+   "line": 325,
    "kind": "sequence",
    "hook": "Sources Share Degrees, Making F",
    "title": "**Remember: the columns of an ANOVA table** · *Sources Share Degrees, Making F*",
@@ -1192,10 +1808,314 @@
     }
    ]
   },
+  "bv-signs": {
+   "section": "6.1",
+   "file": "chapters/06-classification.md",
+   "line": 45,
+   "kind": "pairs",
+   "hook": "Both High, Train Low",
+   "title": "**Remember: how to tell which problem you have** · *Both High, Train Low*",
+   "items": [
+    {
+     "cue": "U",
+     "key": "Underfitting (high bias)",
+     "text": "Underfitting (high bias) — training and test error both high: make the model more flexible",
+     "value": "training and test error both high: make the model more flexible"
+    },
+    {
+     "cue": "O",
+     "key": "Overfitting (high variance)",
+     "text": "Overfitting (high variance) — training error low, test error high: simplify, regularise or get more data",
+     "value": "training error low, test error high: simplify, regularise or get more data"
+    }
+   ]
+  },
+  "classifiers": {
+   "section": "6.2",
+   "file": "chapters/06-classification.md",
+   "line": 279,
+   "kind": "pairs",
+   "hook": "Directly, Distributions, Distributions Bent",
+   "title": "**Remember: three probabilistic classifiers** · *Directly, Distributions, Distributions Bent*",
+   "items": [
+    {
+     "cue": "L",
+     "key": "Logistic regression",
+     "text": "Logistic regression — models P(y | x) directly with a sigmoid of a line",
+     "value": "models P(y | x) directly with a sigmoid of a line"
+    },
+    {
+     "cue": "L",
+     "key": "LDA",
+     "text": "LDA — models each class's distribution, shared variance: a straight boundary",
+     "value": "models each class's distribution, shared variance: a straight boundary"
+    },
+    {
+     "cue": "Q",
+     "key": "QDA",
+     "text": "QDA — each class its own variance: the boundary bends into a curve",
+     "value": "each class its own variance: the boundary bends into a curve"
+    }
+   ]
+  },
+  "svm-parts": {
+   "section": "6.3",
+   "file": "chapters/06-classification.md",
+   "line": 424,
+   "kind": "list",
+   "hook": "Wide Streets Have Kind Corners",
+   "title": "**Remember: the five ideas of an SVM** · *Wide Streets Have Kind Corners*",
+   "items": [
+    {
+     "cue": "W",
+     "key": "Widest",
+     "text": "Widest margin 2/‖w‖ between the classes",
+     "value": ""
+    },
+    {
+     "cue": "S",
+     "key": "Support",
+     "text": "Support vectors: the only points that fix the boundary",
+     "value": ""
+    },
+    {
+     "cue": "H",
+     "key": "Hinge",
+     "text": "Hinge loss with a soft margin when classes overlap",
+     "value": ""
+    },
+    {
+     "cue": "K",
+     "key": "Kernel",
+     "text": "Kernel trick for curved boundaries (polynomial, RBF)",
+     "value": ""
+    },
+    {
+     "cue": "C",
+     "key": "C",
+     "text": "C: the cost of a violation, trading margin width for errors",
+     "value": "the cost of a violation, trading margin width for errors"
+    }
+   ]
+  },
+  "ens": {
+   "section": "7.1",
+   "file": "chapters/07-ensembles-nn.md",
+   "line": 61,
+   "kind": "pairs",
+   "hook": "Parallel Variance, Serial Bias",
+   "title": "**Remember: bagging against boosting** · *Parallel Variance, Serial Bias*",
+   "items": [
+    {
+     "cue": "B",
+     "key": "Bagging and forests",
+     "text": "Bagging and forests — models trained in parallel on bootstrap samples, averaged; cut variance",
+     "value": "models trained in parallel on bootstrap samples, averaged; cut variance"
+    },
+    {
+     "cue": "B",
+     "key": "Boosting",
+     "text": "Boosting — models trained in series on reweighted data, weighted vote; cut bias",
+     "value": "models trained in series on reweighted data, weighted vote; cut bias"
+    }
+   ]
+  },
+  "nn-train": {
+   "section": "7.2",
+   "file": "chapters/07-ensembles-nn.md",
+   "line": 265,
+   "kind": "sequence",
+   "hook": "Feed, Lose, Backtrack, Update",
+   "title": "**Remember: one training step of a network** · *Feed, Lose, Backtrack, Update*",
+   "items": [
+    {
+     "cue": "F",
+     "key": "Feed",
+     "text": "Feed forward: compute every layer's output",
+     "value": ""
+    },
+    {
+     "cue": "L",
+     "key": "Loss",
+     "text": "Loss: compare the output with the target",
+     "value": ""
+    },
+    {
+     "cue": "B",
+     "key": "Backpropagate",
+     "text": "Backpropagate: chain rule from the loss to every weight",
+     "value": ""
+    },
+    {
+     "cue": "U",
+     "key": "Update",
+     "text": "Update: w ← w − η·∂L/∂w, then repeat on the next batch",
+     "value": ""
+    }
+   ]
+  },
+  "link": {
+   "section": "8.1",
+   "file": "chapters/08-unsupervised.md",
+   "line": 193,
+   "kind": "pairs",
+   "hook": "Closest Chains, Farthest Compact",
+   "title": "**Remember: single against complete linkage** · *Closest Chains, Farthest Compact*",
+   "items": [
+    {
+     "cue": "S",
+     "key": "Single linkage",
+     "text": "Single linkage — distance of the closest pair; tends to form long chains",
+     "value": "distance of the closest pair; tends to form long chains"
+    },
+    {
+     "cue": "C",
+     "key": "Complete linkage",
+     "text": "Complete linkage — distance of the farthest pair; gives compact, round clusters",
+     "value": "distance of the farthest pair; gives compact, round clusters"
+    }
+   ]
+  },
+  "apr": {
+   "section": "8.2",
+   "file": "chapters/08-unsupervised.md",
+   "line": 335,
+   "kind": "sequence",
+   "hook": "Count, Keep, Join, Prune",
+   "title": "**Remember: one level of Apriori** · *Count, Keep, Join, Prune*",
+   "items": [
+    {
+     "cue": "C",
+     "key": "Count",
+     "text": "Count the support of each candidate",
+     "value": ""
+    },
+    {
+     "cue": "K",
+     "key": "Keep",
+     "text": "Keep those at or above minsup: the frequent set Lₖ",
+     "value": ""
+    },
+    {
+     "cue": "J",
+     "key": "Join",
+     "text": "Join Lₖ with itself to make candidates of size k + 1",
+     "value": ""
+    },
+    {
+     "cue": "P",
+     "key": "Prune",
+     "text": "Prune any candidate that has an infrequent subset, then count again",
+     "value": ""
+    }
+   ]
+  },
+  "fivev": {
+   "section": "8.3",
+   "file": "chapters/08-unsupervised.md",
+   "line": 454,
+   "kind": "list",
+   "hook": "Vast Velocity Varies Very Valuably",
+   "title": "**Remember: the five Vs** · *Vast Velocity Varies Very Valuably*",
+   "items": [
+    {
+     "cue": "V",
+     "key": "Volume",
+     "text": "Volume: too large to store on one machine",
+     "value": ""
+    },
+    {
+     "cue": "V",
+     "key": "Velocity",
+     "text": "Velocity: arrives too fast to process later",
+     "value": ""
+    },
+    {
+     "cue": "V",
+     "key": "Variety",
+     "text": "Variety: tables, text, images, logs together",
+     "value": ""
+    },
+    {
+     "cue": "V",
+     "key": "Veracity",
+     "text": "Veracity: of uncertain quality",
+     "value": ""
+    },
+    {
+     "cue": "V",
+     "key": "Value",
+     "text": "Value: worth something only if analysed",
+     "value": ""
+    }
+   ]
+  },
+  "doe": {
+   "section": "9.1",
+   "file": "chapters/09-prescriptive.md",
+   "line": 106,
+   "kind": "list",
+   "hook": "Careful Researchers Repeat Blocks",
+   "title": "**Remember: the four principles of a designed experiment** · *Careful Researchers Repeat Blocks*",
+   "items": [
+    {
+     "cue": "C",
+     "key": "Control",
+     "text": "Control: a comparison group",
+     "value": ""
+    },
+    {
+     "cue": "R",
+     "key": "Randomise",
+     "text": "Randomise: assign treatments by chance",
+     "value": ""
+    },
+    {
+     "cue": "R",
+     "key": "Replicate",
+     "text": "Replicate: enough units to see the effect",
+     "value": ""
+    },
+    {
+     "cue": "B",
+     "key": "Block",
+     "text": "Block: randomise within groups of similar units",
+     "value": ""
+    }
+   ]
+  },
+  "bayes-parts": {
+   "section": "9.2",
+   "file": "chapters/09-prescriptive.md",
+   "line": 297,
+   "kind": "sequence",
+   "hook": "Prior, Likelihood, Posterior",
+   "title": "**Remember: the Bayesian update** · *Prior, Likelihood, Posterior*",
+   "items": [
+    {
+     "cue": "P",
+     "key": "Prior",
+     "text": "Prior: what you believe before the data",
+     "value": ""
+    },
+    {
+     "cue": "L",
+     "key": "Likelihood",
+     "text": "Likelihood: how probable the data are under each value",
+     "value": ""
+    },
+    {
+     "cue": "P",
+     "key": "Posterior",
+     "text": "Posterior: prior × likelihood, normalised; tomorrow's prior",
+     "value": ""
+    }
+   ]
+  },
   "weights": {
    "section": "10.1",
    "file": "chapters/10-exam.md",
-   "line": 25,
+   "line": 26,
    "kind": "pairs",
    "hook": "Regression Rules Half",
    "title": "**Remember: where the hours (and the marks) are** · *Regression Rules Half*",
@@ -1223,7 +2143,7 @@
   "qkinds": {
    "section": "10.1",
    "file": "chapters/10-exam.md",
-   "line": 36,
+   "line": 37,
    "kind": "list",
    "hook": "Define, Derive, Compute, Compare, Trace",
    "title": "**Remember: the five kinds of question** · *Define, Derive, Compute, Compare, Trace*",
@@ -1299,7 +2219,7 @@
    "file": "chapters/02-describe.md",
    "line": 37,
    "title": "sample variance",
-   "md": "> **Formula: sample variance**\n>\n> $$s^2 = \\frac{1}{n-1}\\sum_{i=1}^{n}(x_i - \\bar x)^2$$\n>\n> - $s^2$: the sample variance; $s = \\sqrt{s^2}$ the standard deviation\n> - $n - 1$: the degrees of freedom left after estimating $\\bar x$\n>\n> **When.** Spread of a sample; divide by $n$ instead for a whole population.",
+   "md": "> **Formula: sample variance**\n>\n> $$s^2 = \\frac{1}{n-1}\\sum_{i=1}^{n}(x_i - \\bar x)^2$$\n>\n> - $s^2$: the sample variance; $s = \\sqrt{s^2}$ the standard deviation\n> - $n - 1$: the degrees of freedom left after estimating $\\bar x$ (§3.2)\n>\n> **When.** Spread of a sample; divide by $n$ instead for a whole population.",
    "explore": "spread"
   },
   "grouped-median": {
@@ -1337,7 +2257,7 @@
   "normal-eq": {
    "section": "4.2",
    "file": "chapters/04-regression.md",
-   "line": 265,
+   "line": 267,
    "title": "the normal equations in matrix form",
    "md": "> **Formula: the normal equations in matrix form**\n>\n> $$\\hat{\\boldsymbol\\beta} = (X^\\top X)^{-1} X^\\top \\mathbf y$$\n>\n> - $X$: the n × (p + 1) design matrix, first column all 1s\n> - $\\mathbf y$: the column of outputs; $\\hat{\\boldsymbol\\beta}$: the coefficients, intercept first\n>\n> **When.** Least squares with several inputs.",
    "explore": ""
@@ -1349,6 +2269,70 @@
    "title": "Ridge and Lasso objectives",
    "md": "> **Formula: Ridge and Lasso objectives**\n>\n> $$\\text{Ridge: } \\min_\\beta \\sum_i (y_i - x_i^\\top\\beta)^2 + \\lambda\\sum_j \\beta_j^2 \\qquad \\text{Lasso: } \\min_\\beta \\sum_i (y_i - x_i^\\top\\beta)^2 + \\lambda\\sum_j |\\beta_j|$$\n>\n> - $\\lambda$: the penalty strength, chosen by cross-validation\n> - $\\beta_j$: the coefficients (the intercept is not penalised)\n>\n> **When.** Many inputs, correlated inputs, or a need to select features.",
    "explore": "shrink"
+  },
+  "cv-f": {
+   "section": "6.1",
+   "file": "chapters/06-classification.md",
+   "line": 70,
+   "title": "k-fold cross-validation error",
+   "md": "> **Formula: k-fold cross-validation error**\n>\n> $$\\text{CV}_{(k)} = \\frac{1}{k}\\sum_{j=1}^{k} \\text{Err}_j$$\n>\n> - $k$: the number of folds; $\\text{Err}_j$: the error on fold $j$ when the model is trained on the others\n>\n> **When.** Estimating the error on new data and choosing tuning parameters.",
+   "explore": "cv"
+  },
+  "entropy-f": {
+   "section": "6.3",
+   "file": "chapters/06-classification.md",
+   "line": 339,
+   "title": "entropy and information gain",
+   "md": "> **Formula: entropy and information gain**\n>\n> $$H(S) = -\\sum_c p_c \\log_2 p_c, \\qquad \\text{Gain}(S, A) = H(S) - \\sum_{v} \\frac{|S_v|}{|S|} H(S_v)$$\n>\n> - $p_c$: the fraction of class $c$ in node $S$\n> - $S_v$: the subset with value $v$ of attribute $A$\n>\n> **When.** Choosing the split at a node of a decision tree.",
+   "explore": "impurity"
+  },
+  "ada-f": {
+   "section": "7.1",
+   "file": "chapters/07-ensembles-nn.md",
+   "line": 67,
+   "title": "AdaBoost's say and weight update",
+   "md": "> **Formula: AdaBoost's say and weight update**\n>\n> $$\\alpha_t = \\frac{1}{2}\\ln\\frac{1 - \\varepsilon_t}{\\varepsilon_t}, \\qquad w_i \\leftarrow \\frac{w_i\\, e^{-\\alpha_t y_i h_t(x_i)}}{Z_t}$$\n>\n> - $\\varepsilon_t$: the weighted error of learner $t$; $\\alpha_t$: its say in the final vote\n> - $y_i, h_t(x_i) \\in \\{-1, +1\\}$: the true and predicted labels; $Z_t$: the sum that makes the weights add to 1\n>\n> **When.** Each round of AdaBoost.",
+   "explore": "ada"
+  },
+  "bp-f": {
+   "section": "7.2",
+   "file": "chapters/07-ensembles-nn.md",
+   "line": 244,
+   "title": "the gradient of one sigmoid neuron (squared loss)",
+   "md": "> **Formula: the gradient of one sigmoid neuron (squared loss)**\n>\n> $$\\frac{\\partial L}{\\partial w_j} = (a - y)\\, a(1 - a)\\, x_j$$\n>\n> - $a$: the neuron's output; $y$: the target\n> - $a(1 - a)$: the sigmoid's slope; $x_j$: the input on that weight\n>\n> **When.** One step of backpropagation by hand.",
+   "explore": "neuron"
+  },
+  "wcss-f": {
+   "section": "8.1",
+   "file": "chapters/08-unsupervised.md",
+   "line": 27,
+   "title": "within-cluster sum of squares",
+   "md": "> **Formula: within-cluster sum of squares**\n>\n> $$\\text{WCSS} = \\sum_{j=1}^{k}\\sum_{x \\in C_j}\\lVert x - \\mu_j\\rVert^2$$\n>\n> - $C_j$: the points in cluster $j$; $\\mu_j$: its centroid (mean)\n>\n> **When.** Judging a clustering, and choosing k by the elbow.",
+   "explore": "elbow"
+  },
+  "assoc-f": {
+   "section": "8.2",
+   "file": "chapters/08-unsupervised.md",
+   "line": 242,
+   "title": "support, confidence and lift",
+   "md": "> **Formula: support, confidence and lift**\n>\n> $$\\text{conf}(A \\Rightarrow B) = \\frac{\\text{supp}(A \\cup B)}{\\text{supp}(A)}, \\qquad \\text{lift}(A \\Rightarrow B) = \\frac{\\text{conf}(A \\Rightarrow B)}{\\text{supp}(B)}$$\n>\n> - $\\text{supp}(X)$: the fraction of transactions that contain every item of $X$\n>\n> **When.** Scoring a rule after the frequent itemsets are found.",
+   "explore": "assoc"
+  },
+  "ss-f": {
+   "section": "9.1",
+   "file": "chapters/09-prescriptive.md",
+   "line": 26,
+   "title": "sample size per group for an A/B test",
+   "md": "> **Formula: sample size per group for an A/B test**\n>\n> $$n = \\frac{2\\,(z_{1-\\alpha/2} + z_{1-\\beta})^2\\,\\sigma^2}{\\delta^2}$$\n>\n> - $\\delta$: the smallest difference worth detecting; $\\sigma$: the outcome's standard deviation\n> - $\\alpha$: the significance level; $1 - \\beta$: the power, the chance of detecting a real δ\n>\n> **When.** Planning an experiment before collecting any data.",
+   "explore": "ab"
+  },
+  "beta-f": {
+   "section": "9.2",
+   "file": "chapters/09-prescriptive.md",
+   "line": 167,
+   "title": "the Beta-binomial update",
+   "md": "> **Formula: the Beta-binomial update**\n>\n> $$\\text{Beta}(a, b) \\xrightarrow{\\ k \\text{ of } n\\ } \\text{Beta}(a + k,\\ b + n - k), \\qquad E[\\theta \\mid D] = \\frac{a + k}{a + b + n}$$\n>\n> - $a, b$: the prior's pseudo-counts of successes and failures\n> - $k, n$: the successes and trials observed\n>\n> **When.** Learning a proportion (a pass rate, a click rate) from counts.",
+   "explore": "beta"
   }
  },
  "cards": [
@@ -1356,7 +2340,7 @@
    "kind": "term",
    "id": "sigma-notation",
    "front": "What is **Summation notation (Σ)**?",
-   "back": "> **Summation notation (Σ)** · a short way to write \"add up these terms\": $\\sum_{i=1}^{n} x_i$ means $x_1 + x_2 + \\dots + x_n$.\n>\n> **Background.** Σ is the Greek capital sigma, for \"sum\". The letter under it, $i$, is the **index**: it counts 1, 2, 3 up to the number on top, $n$. $x_i$ is \"the i-th value of x\".\n>\n> **Example.** For the class of eight, $\\sum_{i=1}^{8} x_i = 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 = 44$ hours.\n>\n> **Not to be confused with.** Π (capital pi), which *multiplies* the terms; you meet it in naive Bayes (chapter 6).\n>\n> **Used for.** Every formula in this book.",
+   "back": "> **Summation notation (Σ)** · a short way to write \"add up these terms\": $\\sum_{i=1}^{n} x_i$ means $x_1 + x_2 + \\dots + x_n$.\n>\n> **Background.** Σ is the Greek capital sigma, for \"sum\". The letter under it, $i$, is the **index**: it counts 1, 2, 3 up to the number on top, $n$. $x_i$ is \"the i-th value of x\".\n>\n> **Example.** For the class of eight, $\\sum_{i=1}^{8} x_i = 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 = 44$ hours.\n>\n> **Not to be confused with.** Π (capital pi), which *multiplies* the terms; you meet it in naive Bayes (§9.2).\n>\n> **Used for.** Every formula in this book.",
    "section": "1.1"
   },
   {
@@ -1370,21 +2354,21 @@
    "kind": "term",
    "id": "derivative",
    "front": "What is **Derivative**?",
-   "back": "> **Derivative** · the rate at which a function changes as its input changes: the slope of the curve at a point, written $\\frac{d}{dx} f(x)$ or $f'(x)$.\n>\n> **Background.** At the bottom (or top) of a smooth curve the slope is zero, so **setting the derivative to 0 finds the minimum**. When a function has several inputs, the slope along one input with the others held still is a **partial derivative**, $\\frac{\\partial f}{\\partial \\beta}$; the list of all of them is the **gradient**.\n>\n> **Example.** $f(c) = (c - 3)^2$ has $f'(c) = 2(c - 3)$, which is 0 at $c = 3$: the bottom of the parabola.\n>\n> **Not to be confused with.** The value of the function: at the minimum the *slope* is 0, not the function.\n>\n> **Used for.** Least squares (§1.2, chapter 4), logistic regression and gradient descent (chapter 6), backpropagation (chapter 7).",
+   "back": "> **Derivative** · the rate at which a function changes as its input changes: the slope of the curve at a point, written $\\frac{d}{dx} f(x)$ or $f'(x)$.\n>\n> **Background.** At the bottom (or top) of a smooth curve the slope is zero, so **setting the derivative to 0 finds the minimum**. When a function has several inputs, the slope along one input with the others held still is a **partial derivative**, $\\frac{\\partial f}{\\partial \\beta}$; the list of all of them is the **gradient**.\n>\n> **Example.** $f(c) = (c - 3)^2$ has $f'(c) = 2(c - 3)$, which is 0 at $c = 3$: the bottom of the parabola.\n>\n> **Not to be confused with.** The value of the function: at the minimum the *slope* is 0, not the function.\n>\n> **Used for.** Least squares (§1.2, chapter 4), logistic regression and gradient descent (§6.2), backpropagation (chapter 7).",
    "section": "1.2"
   },
   {
    "kind": "term",
    "id": "least-squares-idea",
    "front": "What is **Least squares**?",
-   "back": "> **Least squares** · choosing the unknown (a number, a line, the weights of a model) that makes the sum of squared errors as small as possible.\n>\n> **Background.** It was published by Legendre (1805) and Gauss. Squared errors are smooth, so calculus finds the minimum exactly; large errors are punished more than small ones.\n>\n> **Example.** The number closest to the eight hours in least squares is their mean, 5.5 (derived below).\n>\n> **Not to be confused with.** Least absolute deviations, $\\sum |x_i - c|$, whose minimiser is the median.\n>\n> **Used for.** Regression (chapter 4), Ridge and Lasso (chapter 5), k-means (chapter 8).",
+   "back": "> **Least squares** · choosing the unknown (a number, a line, the weights of a model) that makes the sum of squared errors as small as possible.\n>\n> **Background.** It was published by Legendre (1805) and Gauss. Squared errors are smooth, so calculus finds the minimum exactly; large errors are punished more than small ones.\n>\n> **Example.** The number closest to the eight hours in least squares is their mean, 5.5 (derived below).\n>\n> **Not to be confused with.** Least absolute deviations, $\\sum |x_i - c|$, whose minimiser is the median.\n>\n> **Used for.** Regression (chapter 4), Ridge and Lasso (chapter 5), k-means (§8.1).",
    "section": "1.2"
   },
   {
    "kind": "term",
    "id": "matrix",
    "front": "What is **Matrix**?",
-   "back": "> **Matrix** · a rectangular table of numbers with $n$ rows and $p$ columns; a **vector** is a matrix with one column.\n>\n> **Background.** The **transpose** $X^\\top$ swaps rows and columns. Two matrices multiply when the columns of the first equal the rows of the second: entry $(i, j)$ of $AB$ is row $i$ of $A$ dotted with column $j$ of $B$. The **inverse** $A^{-1}$ undoes $A$: $AA^{-1} = I$, the identity.\n>\n> **Example.** For the 2×2 matrix $A = \\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}$, $A^{-1} = \\frac{1}{ad - bc}\\begin{bmatrix} d & -b \\\\ -c & a \\end{bmatrix}$, and it exists only if the **determinant** $ad - bc \\ne 0$.\n>\n> **Not to be confused with.** Multiplying entry by entry; matrix multiplication is rows times columns.\n>\n> **Used for.** Multiple regression (chapter 4), PCA (chapter 8), neural networks (chapter 7).",
+   "back": "> **Matrix** · a rectangular table of numbers with $n$ rows and $p$ columns; a **vector** is a matrix with one column.\n>\n> **Background.** The **transpose** $X^\\top$ swaps rows and columns. Two matrices multiply when the columns of the first equal the rows of the second: entry $(i, j)$ of $AB$ is row $i$ of $A$ dotted with column $j$ of $B$. The **inverse** $A^{-1}$ undoes $A$: $AA^{-1} = I$, the identity.\n>\n> **Example.** For the 2×2 matrix $A = \\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}$, $A^{-1} = \\frac{1}{ad - bc}\\begin{bmatrix} d & -b \\\\ -c & a \\end{bmatrix}$, and it exists only if the **determinant** $ad - bc \\ne 0$.\n>\n> **Not to be confused with.** Multiplying entry by entry; matrix multiplication is rows times columns.\n>\n> **Used for.** Multiple regression (§4.2), PCA (chapter 8), neural networks (chapter 7).",
    "section": "1.3"
   },
   {
@@ -1398,7 +2382,7 @@
    "kind": "term",
    "id": "bayes-rule",
    "front": "What is **Bayes' rule**?",
-   "back": "> **Bayes' rule** · how to reverse a conditional probability: $P(A \\mid B) = \\frac{P(B \\mid A)\\,P(A)}{P(B)}$.\n>\n> **Background.** $P(A)$ is the **prior** (belief before the evidence), $P(B \\mid A)$ the **likelihood**, $P(A \\mid B)$ the **posterior** (belief after). The denominator comes from total probability.\n>\n> **Example.** A plagiarism checker flags 95% of copied reports and wrongly flags 5% of honest ones; 10% of reports are copied. Given a flag, the chance a report was copied is $\\frac{0.95 \\times 0.1}{0.95 \\times 0.1 + 0.05 \\times 0.9} = 0.679$: far from 95%.\n>\n> **Not to be confused with.** $P(B \\mid A)$: \"flagged given copied\" (0.95) is not \"copied given flagged\" (0.68).\n>\n> **Used for.** Naive Bayes (chapter 6), Bayesian inference (chapter 9).",
+   "back": "> **Bayes' rule** · how to reverse a conditional probability: $P(A \\mid B) = \\frac{P(B \\mid A)\\,P(A)}{P(B)}$.\n>\n> **Background.** $P(A)$ is the **prior** (belief before the evidence), $P(B \\mid A)$ the **likelihood**, $P(A \\mid B)$ the **posterior** (belief after). The denominator comes from total probability.\n>\n> **Example.** A plagiarism checker flags 95% of copied reports and wrongly flags 5% of honest ones; 10% of reports are copied. Given a flag, the chance a report was copied is $\\frac{0.95 \\times 0.1}{0.95 \\times 0.1 + 0.05 \\times 0.9} = 0.679$: far from 95%.\n>\n> **Not to be confused with.** $P(B \\mid A)$: \"flagged given copied\" (0.95) is not \"copied given flagged\" (0.68).\n>\n> **Used for.** Naive Bayes and Bayesian inference (§9.2).",
    "section": "1.3"
   },
   {
@@ -1412,7 +2396,7 @@
    "kind": "term",
    "id": "variance",
    "front": "What is **Variance and standard deviation**?",
-   "back": "> **Variance and standard deviation** · the variance is the average squared deviation from the mean; the standard deviation is its square root, back in the data's own units.\n>\n> **Background.** The **sample** variance divides by $n - 1$: $s^2 = \\sum (x_i - \\bar x)^2 / (n - 1)$. The **population** variance divides by $n$: $\\sigma^2 = \\sum (x_i - \\mu)^2 / N$. Dividing by $n - 1$ corrects for the fact that the sample mean sits closer to its own data than the true mean does (**Bessel's correction**), so $s^2$ is unbiased.\n>\n> **Example.** For hours 2 to 9, $\\sum (x_i - 5.5)^2 = 42$, so $s^2 = 42/7 = 6$ and $s = 2.449$ hours.\n>\n> **Not to be confused with.** The range (max − min), which uses only the two extremes.\n>\n> **Used for.** z-scores (§2.2), every test statistic (chapter 3), R² (chapter 4).",
+   "back": "> **Variance and standard deviation** · the variance is the average squared deviation from the mean; the standard deviation is its square root, back in the data's own units.\n>\n> **Background.** The **sample** variance divides by $n - 1$: $s^2 = \\sum (x_i - \\bar x)^2 / (n - 1)$. The **population** variance divides by $n$: $\\sigma^2 = \\sum (x_i - \\mu)^2 / N$. Dividing by $n - 1$ corrects for the fact that the sample mean sits closer to its own data than the true mean does (**Bessel's correction**), so $s^2$ is unbiased.\n>\n> **Example.** For hours 2 to 9, $\\sum (x_i - 5.5)^2 = 42$, so $s^2 = 42/7 = 6$ and $s = 2.449$ hours.\n>\n> **Not to be confused with.** The range (max − min), which uses only the two extremes.\n>\n> **Used for.** z-scores (§2.2), every test statistic (chapter 3), R² (§4.1).",
    "section": "2.1"
   },
   {
@@ -1524,7 +2508,7 @@
    "kind": "term",
    "id": "multiple-regression",
    "front": "What is **Multiple linear regression**?",
-   "back": "> **Multiple linear regression** · least squares with several inputs: $\\hat{\\boldsymbol\\beta} = (X^\\top X)^{-1} X^\\top \\mathbf y$, where the **design matrix** $X$ has a column of 1s (for the intercept) and one column per input.\n>\n> **Background.** $X^\\top X \\hat{\\boldsymbol\\beta} = X^\\top \\mathbf y$ are the **normal equations**, the matrix form of the two equations of §4.1. Each coefficient is the effect of its input *holding the others fixed*. If two inputs are nearly copies of each other (**multicollinearity**), $X^\\top X$ is nearly singular and the coefficients become unstable: the motivation for Ridge regression (chapter 5).\n>\n> **Example.** Marks on hours and attendance, for the class of eight, below.\n>\n> **Not to be confused with.** Running two simple regressions: the coefficients of a multiple regression change when inputs are correlated.\n>\n> **Used for.** Lab 4(A); every linear model in chapters 5 and 6.",
+   "back": "> **Multiple linear regression** · least squares with several inputs: $\\hat{\\boldsymbol\\beta} = (X^\\top X)^{-1} X^\\top \\mathbf y$, where the **design matrix** $X$ has a column of 1s (for the intercept) and one column per input.\n>\n> **Background.** $X^\\top X \\hat{\\boldsymbol\\beta} = X^\\top \\mathbf y$ are the **normal equations**, the matrix form of the two equations of §4.1. Each coefficient is the effect of its input *holding the others fixed*. If two inputs are nearly copies of each other (**multicollinearity**), $X^\\top X$ is nearly singular and the coefficients become unstable: the motivation for Ridge regression (§5.1).\n>\n> **Example.** Marks on hours and attendance, for the class of eight, below.\n>\n> **Not to be confused with.** Running two simple regressions: the coefficients of a multiple regression change when inputs are correlated.\n>\n> **Used for.** Lab 4(A); every linear model in chapters 5 and 6.",
    "section": "4.2"
   },
   {
@@ -1566,8 +2550,169 @@
    "kind": "term",
    "id": "knn",
    "front": "What is **k-nearest neighbours (kNN)**?",
-   "back": "> **k-nearest neighbours (kNN)** · predicts a new point from the $k$ training points closest to it: the majority class (classification) or the mean value (regression).\n>\n> **Background.** Distance is usually **Euclidean**, $d = \\sqrt{\\sum_j (q_j - x_j)^2}$, so inputs must be on comparable scales. Small $k$ follows the training data closely (low bias, high variance); large $k$ smooths (high bias, low variance). Odd $k$ avoids ties in two-class votes. Nothing is learned in advance: kNN is a **lazy learner**, and all the work happens at prediction.\n>\n> **Example.** Below.\n>\n> **Not to be confused with.** k-means (chapter 8), which groups unlabelled points; kNN predicts labels from labelled ones.\n>\n> **Used for.** Lab 5; the kNN numericals.",
+   "back": "> **k-nearest neighbours (kNN)** · predicts a new point from the $k$ training points closest to it: the majority class (classification) or the mean value (regression).\n>\n> **Background.** Distance is usually **Euclidean**, $d = \\sqrt{\\sum_j (q_j - x_j)^2}$, so inputs must be on comparable scales. Small $k$ follows the training data closely (low bias, high variance); large $k$ smooths (high bias, low variance). Odd $k$ avoids ties in two-class votes. Nothing is learned in advance: kNN is a **lazy learner**, and all the work happens at prediction.\n>\n> **Example.** Below.\n>\n> **Not to be confused with.** k-means (§8.1), which groups unlabelled points; kNN predicts labels from labelled ones.\n>\n> **Used for.** Lab 5; the kNN numericals.",
    "section": "5.2"
+  },
+  {
+   "kind": "term",
+   "id": "bias-variance",
+   "front": "What is **Bias-variance trade-off**?",
+   "back": "> **Bias-variance trade-off** · the expected prediction error on new data splits into **bias²** (error from a model too simple to capture the pattern), **variance** (error from a model so flexible it changes with every training sample) and **irreducible noise** σ²; making a model more flexible lowers bias and raises variance.\n>\n> **Background.** For squared error, $E[(y - \\hat f(x))^2] = \\text{Bias}[\\hat f(x)]^2 + \\text{Var}[\\hat f(x)] + \\sigma^2$. A model with high bias **underfits** (high training and test error); one with high variance **overfits** (low training error, high test error). The best flexibility minimises the sum, not either part.\n>\n> **Example.** A straight line through curved data has high bias; a degree-7 polynomial through eight points has high variance; kNN with k = 1 is very flexible, with k = n it predicts the mean everywhere.\n>\n> **Not to be confused with.** Variance of the data (§2.1): here *variance* is how much the fitted model would change if trained on another sample.\n>\n> **Used for.** Choosing k, λ, tree depth or network size; the Module 5 question \"explain the bias-variance trade-off\".",
+   "section": "6.1"
+  },
+  {
+   "kind": "term",
+   "id": "cross-validation",
+   "front": "What is **Cross-validation**?",
+   "back": "> **Cross-validation** · estimating a model's error on new data by fitting it on part of the data and testing it on the rest, repeated so every point is tested once.\n>\n> **Background.** **Holdout**: one train/test split (simple, but the estimate depends on the split). **k-fold**: split into k folds; train on k − 1, test on the remaining one, k times; average the k errors. **Leave-one-out (LOOCV)**: k = n. k = 5 or 10 is the usual compromise. Choose λ, k or depth by the cross-validated error, then report the error on a separate **test set** never used for choosing.\n>\n> **Example.** 5-fold errors 4.1, 3.8, 4.5, 3.9, 4.2 give a CV estimate of 4.1.\n>\n> **Not to be confused with.** The test set: cross-validation chooses the model; the test set grades the final choice once.\n>\n> **Used for.** Lab 6; choosing every tuning parameter in this book.",
+   "section": "6.1"
+  },
+  {
+   "kind": "term",
+   "id": "logistic-regression",
+   "front": "What is **Logistic regression**?",
+   "back": "> **Logistic regression** · a model of a yes/no outcome: $P(y = 1 \\mid x) = \\sigma(\\beta_0 + \\beta_1 x)$, where $\\sigma(z) = \\frac{1}{1 + e^{-z}}$.\n>\n> **Background.** Equivalently the **log-odds** are linear: $\\ln\\frac{p}{1 - p} = \\beta_0 + \\beta_1 x$, so $e^{\\beta_1}$ is the **odds ratio** for one unit more of $x$. The coefficients maximise the likelihood, which is the same as minimising the **log-loss** $J = -\\frac1n\\sum [y\\ln p + (1 - y)\\ln(1 - p)]$. There is no closed form: **gradient descent** repeats $\\beta \\leftarrow \\beta - \\eta\\,\\nabla J$, with $\\frac{\\partial J}{\\partial \\beta_j} = \\frac1n\\sum (p_i - y_i)x_{ij}$. Predict \"yes\" when $p \\ge 0.5$ (or another threshold).\n>\n> **Example.** With $\\beta_0 = -4$, $\\beta_1 = 1$, a student studying 5 hours has $p = \\sigma(1) = 0.731$.\n>\n> **Not to be confused with.** Linear regression on 0/1 labels, which predicts values outside [0, 1].\n>\n> **Used for.** Lab 6; every binary classifier question.",
+   "section": "6.2"
+  },
+  {
+   "kind": "term",
+   "id": "confusion-matrix",
+   "front": "What is **Confusion matrix**?",
+   "back": "> **Confusion matrix** · the 2×2 table of true positives (TP), false positives (FP), false negatives (FN) and true negatives (TN), from which every classification metric is computed.\n>\n> **Background.** Accuracy = (TP + TN)/N; **precision** = TP/(TP + FP), how many predicted positives are right; **recall** (sensitivity) = TP/(TP + FN), how many real positives are found; specificity = TN/(TN + FP); **F1** = 2PR/(P + R). Moving the threshold trades precision for recall; the **ROC curve** plots recall against 1 − specificity for every threshold, and the area under it (**AUC**) summarises it.\n>\n> **Example.** Below.\n>\n> **Not to be confused with.** Accuracy alone, which misleads on imbalanced data: predicting \"no fraud\" for every transaction is 99% accurate when 1% are fraud.\n>\n> **Used for.** Every classifier's evaluation in lab 6.",
+   "section": "6.2"
+  },
+  {
+   "kind": "term",
+   "id": "lda",
+   "front": "What is **Linear discriminant analysis (LDA)**?",
+   "back": "> **Linear discriminant analysis (LDA)** · a classifier that models each class as a normal distribution with its own mean and a **shared** variance, then assigns a point to the class with the highest posterior probability by Bayes' rule (§1.3).\n>\n> **Background.** With one input, two classes with means $\\mu_0, \\mu_1$, common variance $\\sigma^2$ and priors $\\pi_0, \\pi_1$, the boundary is the point $x^* = \\frac{\\mu_0 + \\mu_1}{2} + \\frac{\\sigma^2}{\\mu_1 - \\mu_0}\\ln\\frac{\\pi_0}{\\pi_1}$: with equal priors, the midpoint of the means. Shared variances make the boundary linear. **QDA** lets each class keep its own variance, which bends the boundary into a quadratic: more flexible, more variance (§6.1).\n>\n> **Example.** Fail marks ~ N(40, 10²), pass ~ N(65, 10²), equal priors: boundary 52.5.\n>\n> **Not to be confused with.** Logistic regression, which models P(y | x) directly; LDA models P(x | y) and uses Bayes.\n>\n> **Used for.** Module 5; small data with roughly normal classes.",
+   "section": "6.2"
+  },
+  {
+   "kind": "term",
+   "id": "decision-tree",
+   "front": "What is **Decision tree**?",
+   "back": "> **Decision tree** · a classifier (or regressor) that splits the data by one attribute at a time, choosing at each node the split with the largest **information gain**, the drop in **impurity** from parent to children.\n>\n> **Background.** **Entropy** $H(S) = -\\sum p_c \\log_2 p_c$ (0 for a pure node, 1 for a 50:50 two-class node); **Gini** $= 1 - \\sum p_c^2$. Gain $= H(S) - \\sum_v \\frac{|S_v|}{|S|} H(S_v)$. ID3 uses entropy, CART uses Gini. A tree grown until every leaf is pure overfits; **pruning** cuts back branches that do not improve validation error.\n>\n> **Example.** Below: outlook gives the largest gain at the root.\n>\n> **Not to be confused with.** A random forest (chapter 7), which averages many trees.\n>\n> **Used for.** The tree-splitting numericals; lab 6.",
+   "section": "6.3"
+  },
+  {
+   "kind": "term",
+   "id": "svm",
+   "front": "What is **Support vector machine (SVM)**?",
+   "back": "> **Support vector machine (SVM)** · a classifier that separates two classes with the hyperplane $w \\cdot x + b = 0$ that leaves the widest **margin**, $\\frac{2}{\\lVert w \\rVert}$, between them.\n>\n> **Background.** The points on the margin are the **support vectors**; only they decide the boundary. Maximising the margin is minimising $\\frac12\\lVert w\\rVert^2$ subject to $y_i(w \\cdot x_i + b) \\ge 1$. A **soft margin** allows violations at a cost $C$ (large C: few violations, narrow margin; small C: wide margin, more errors), which is minimising the **hinge loss** $\\max(0, 1 - y_i(w\\cdot x_i + b))$ plus $\\frac{1}{2}\\lVert w\\rVert^2$. The **kernel trick** replaces dot products by a kernel $K(x, x')$, such as polynomial $(x\\cdot x' + 1)^d$ or **RBF** $e^{-\\gamma\\lVert x - x'\\rVert^2}$, to draw curved boundaries without computing the high-dimensional features.\n>\n> **Example.** With $w = (1, 1)$, $b = -6$: the boundary is $x_1 + x_2 = 6$ and the margin is $2/\\sqrt 2 = 1.414$.\n>\n> **Not to be confused with.** Logistic regression: both draw a linear boundary, but the SVM depends only on the support vectors and gives no probability.\n>\n> **Used for.** Module 5 theory; high-dimensional data such as text.",
+   "section": "6.3"
+  },
+  {
+   "kind": "term",
+   "id": "bagging",
+   "front": "What is **Bagging**?",
+   "back": "> **Bagging** · **b**ootstrap **agg**regat**ing**: train each model on a **bootstrap sample** (n points drawn *with replacement* from the n training points) and combine them by voting (classification) or averaging (regression).\n>\n> **Background.** A bootstrap sample leaves out each point with probability $(1 - 1/n)^n \\to e^{-1} \\approx 0.368$, so about a third of the data is **out-of-bag** for each model and can test it, a free validation set. Averaging $B$ models with variance $\\sigma^2$ and correlation $\\rho$ gives variance $\\rho\\sigma^2 + \\frac{1 - \\rho}{B}\\sigma^2$: bagging cuts variance, most when the models disagree (small ρ).\n>\n> **Example.** 100 bagged trees vote 63 \"pass\" to 37 \"fail\": predict pass.\n>\n> **Not to be confused with.** Boosting, which trains models in sequence on reweighted data (§7.1).\n>\n> **Used for.** High-variance learners (deep trees); Module 6 and lab 7.",
+   "section": "7.1"
+  },
+  {
+   "kind": "term",
+   "id": "random-forest",
+   "front": "What is **Random forest**?",
+   "back": "> **Random forest** · bagging of decision trees with one more source of randomness: at each split a tree may consider only a random subset of the inputs, usually $\\sqrt p$ of the $p$ inputs for classification.\n>\n> **Background.** If one input is very strong, every bagged tree splits on it first and the trees are alike (high ρ); hiding it from some splits forces different trees, lowering ρ and so the variance of the average. Forests also rank **feature importance** by how much each input reduces impurity across all trees.\n>\n> **Example.** With 16 inputs, each split looks at 4 of them, chosen afresh at every split.\n>\n> **Not to be confused with.** A single deep tree, which is one high-variance opinion.\n>\n> **Used for.** Strong default classifiers on tabular data; lab 7.",
+   "section": "7.1"
+  },
+  {
+   "kind": "term",
+   "id": "boosting",
+   "front": "What is **Boosting**?",
+   "back": "> **Boosting** · training **weak learners** (barely better than guessing, such as one-split trees) in sequence, each focusing on the points the previous ones got wrong, and combining them in a weighted vote.\n>\n> **Background.** **AdaBoost**: give all points weight $1/n$; train a weak learner; compute its weighted error $\\varepsilon$ and its **say** $\\alpha = \\frac12\\ln\\frac{1 - \\varepsilon}{\\varepsilon}$; multiply the weights of wrong points by $e^{\\alpha}$ and right ones by $e^{-\\alpha}$, then normalise; repeat. The final classifier is $\\text{sign}\\left(\\sum_t \\alpha_t h_t(x)\\right)$. **Gradient boosting** generalises it: each new tree fits the residual errors of the ensemble so far. Boosting cuts *bias*; too many rounds can overfit.\n>\n> **Example.** A learner with ε = 0.2 gets α = ½ ln 4 = 0.693.\n>\n> **Not to be confused with.** Bagging, whose members are independent and equally weighted.\n>\n> **Used for.** The AdaBoost numerical; XGBoost and LightGBM in practice.",
+   "section": "7.1"
+  },
+  {
+   "kind": "term",
+   "id": "neural-network",
+   "front": "What is **Neural network**?",
+   "back": "> **Neural network** · a model made of layers of **neurons**; each neuron computes $a = g(w \\cdot x + b)$, a weighted sum of its inputs passed through a non-linear **activation** $g$.\n>\n> **Background.** Activations: sigmoid $\\frac{1}{1 + e^{-z}}$, tanh, and **ReLU** $\\max(0, z)$, the default in deep networks. Without a non-linear $g$, any number of layers collapses into one linear model. A network with at least one **hidden layer** can approximate any continuous function (the universal approximation theorem). **Deep learning** uses many layers: **CNNs** share weights across an image to detect local patterns; **RNNs** and **transformers** handle sequences. The **perceptron** (Rosenblatt, 1958) is a single neuron with a step activation.\n>\n> **Example.** Inputs (hours 0.5, attendance 0.8), weights (2, 1), bias −1: z = 1 + 0.8 − 1 = 0.8; with a sigmoid, a = 0.69.\n>\n> **Not to be confused with.** The brain: the name is a loose analogy; the maths is chained logistic regressions.\n>\n> **Used for.** Module 6; images, speech, text.",
+   "section": "7.2"
+  },
+  {
+   "kind": "term",
+   "id": "backpropagation",
+   "front": "What is **Backpropagation**?",
+   "back": "> **Backpropagation** · computing the gradient of the loss with respect to every weight in a network by the chain rule (§1.2), working backwards from the output; gradient descent then updates each weight by $w \\leftarrow w - \\eta \\frac{\\partial L}{\\partial w}$.\n>\n> **Background.** For one sigmoid neuron with squared loss $L = \\frac12(a - y)^2$: $\\frac{\\partial L}{\\partial w_j} = (a - y)\\,a(1 - a)\\,x_j$, the product of three local derivatives (loss to output, output to sum, sum to weight). In a deep net the same products chain through every layer; when many factors are small (sigmoid slopes are at most 0.25), the gradient **vanishes** in early layers, which is one reason ReLU replaced the sigmoid.\n>\n> **Example.** Below: one step for one neuron.\n>\n> **Not to be confused with.** Gradient descent itself: backpropagation *computes* the gradient; gradient descent *uses* it.\n>\n> **Used for.** Training every network; the backpropagation numerical.",
+   "section": "7.2"
+  },
+  {
+   "kind": "term",
+   "id": "kmeans",
+   "front": "What is **k-means clustering**?",
+   "back": "> **k-means clustering** · a method that splits n points into k groups by repeating two steps until nothing changes: **assign** each point to the nearest **centroid**, then **update** each centroid to the mean of its points.\n>\n> **Background.** It minimises the **within-cluster sum of squares** $\\text{WCSS} = \\sum_{j=1}^{k}\\sum_{x \\in C_j}\\lVert x - \\mu_j\\rVert^2$. Each step can only lower WCSS, so it always converges, but to a *local* minimum that depends on the starting centroids: run it several times (or use k-means++ starting points) and keep the best. Choose k by the **elbow method**: plot WCSS against k and pick the bend where adding a cluster stops helping much. Scale the inputs first: it uses distances.\n>\n> **Example.** Below: the class of eight ([[ex:class8]]) by hours and marks, k = 2.\n>\n> **Not to be confused with.** kNN (§5.2): kNN is supervised classification by neighbours; k-means finds groups with no labels.\n>\n> **Used for.** Lab 8; the k-means numerical.",
+   "section": "8.1"
+  },
+  {
+   "kind": "term",
+   "id": "hierarchical-clustering",
+   "front": "What is **Hierarchical clustering**?",
+   "back": "> **Hierarchical clustering** · clustering that builds a tree of merges (**agglomerative**: start with every point alone, repeatedly merge the two closest clusters) and draws it as a **dendrogram**; cutting the tree at a height gives the clusters.\n>\n> **Background.** The distance between clusters is the **linkage**: **single** (closest pair of points; makes long chains), **complete** (farthest pair; compact clusters), **average** (mean of all pairs), Ward (smallest rise in WCSS). No k is needed in advance: choose it by where you cut. Cost grows as $n^2$ in memory, so it suits small data.\n>\n> **Example.** Below: five points, single linkage.\n>\n> **Not to be confused with.** k-means, which needs k first and gives one flat partition.\n>\n> **Used for.** The dendrogram numerical; lab 8.",
+   "section": "8.1"
+  },
+  {
+   "kind": "term",
+   "id": "apriori",
+   "front": "What is **Apriori algorithm**?",
+   "back": "> **Apriori algorithm** · an algorithm that finds all **frequent itemsets** (support at least minsup) level by level, using the **Apriori property**: every subset of a frequent itemset is frequent, so a candidate with an infrequent subset is pruned without counting.\n>\n> **Background.** For a rule $A \\Rightarrow B$: **support** $= P(A \\cup B)$, the fraction of transactions with both; **confidence** $= \\frac{\\text{support}(A \\cup B)}{\\text{support}(A)} = P(B \\mid A)$; **lift** $= \\frac{\\text{confidence}}{\\text{support}(B)}$: above 1, buying A makes B more likely. Steps: count 1-itemsets, keep the frequent ($L_1$); join $L_{k}$ with itself to make candidates $C_{k+1}$, prune any with an infrequent subset, count, keep $L_{k+1}$; stop when nothing is left; then form rules with confidence at least minconf.\n>\n> **Example.** Below.\n>\n> **Not to be confused with.** Causation: a high-lift rule says the items go together, not that one causes the other.\n>\n> **Used for.** The Apriori numericals; recommendations and shelf layout.",
+   "section": "8.2"
+  },
+  {
+   "kind": "term",
+   "id": "big-data",
+   "front": "What is **Big data**?",
+   "back": "> **Big data** · data whose **volume**, **velocity** or **variety** is too great for a single machine and conventional tools, handled by spreading storage and computation across a cluster.\n>\n> **Background.** The five Vs add **veracity** (how trustworthy) and **value** (what it is worth). **HDFS** splits files into blocks (128 MB by default) stored on many machines, each block **replicated** (3 copies by default) so a failed disk loses nothing. **MapReduce** processes it in three phases: **map** (each machine turns its records into key-value pairs), **shuffle** (pairs with the same key go to the same machine), **reduce** (combine each key's values). **Spark** keeps intermediate data in memory and is much faster for iterative ML.\n>\n> **Example.** Word count: map emits (word, 1) for each word; shuffle groups by word; reduce sums.\n>\n> **Not to be confused with.** A large spreadsheet: a million rows fits in memory; big data means the computation itself must be distributed.\n>\n> **Used for.** The big data theory questions in Module 7.",
+   "section": "8.3"
+  },
+  {
+   "kind": "term",
+   "id": "online-learning",
+   "front": "What is **Online learning**?",
+   "back": "> **Online learning** · updating a model one example (or one small **mini-batch**) at a time as data arrive, instead of fitting on the whole data set at once.\n>\n> **Background.** **Stochastic gradient descent (SGD)** uses the gradient of one example: $w \\leftarrow w - \\eta\\,\\nabla L(w; x_i, y_i)$. Each step is cheap and noisy, so it suits data too large to hold and streams that never end; a learning rate that shrinks over time ($\\eta_t = \\eta_0/t$, say) settles it. The running mean is the simplest online algorithm: $\\bar x_n = \\bar x_{n-1} + \\frac{x_n - \\bar x_{n-1}}{n}$.\n>\n> **Example.** A spam filter that updates its weights after every email a user marks.\n>\n> **Not to be confused with.** Batch gradient descent (§6.2), which averages the gradient over all the data before each step.\n>\n> **Used for.** Streaming data; training on data too large for memory.",
+   "section": "8.3"
+  },
+  {
+   "kind": "term",
+   "id": "experiment-design",
+   "front": "What is **Design of experiments**?",
+   "back": "> **Design of experiments** · planning how to assign treatments to units so that the effect of the treatment can be measured without bias and with enough precision.\n>\n> **Background.** Four principles: **control** (compare with a group that gets no treatment or the old one), **randomisation** (assign by chance, so the groups differ only by the treatment and luck), **replication** (enough units to see the effect through the noise), **blocking** (group similar units, such as the same section, and randomise within each block). An **A/B test** is the two-group case, analysed with a two-sample test (§3.2). A **2^k factorial design** tests k factors at two levels each in all combinations, and also measures their **interactions**. The sample size for each group to detect a difference δ with power 1 − β at level α is $n = \\frac{2(z_{1-\\alpha/2} + z_{1-\\beta})^2\\sigma^2}{\\delta^2}$.\n>\n> **Example.** Below: how many students per group to detect a 5-mark gain from a new revision method.\n>\n> **Not to be confused with.** An observational study: comparing students who *chose* the new method with those who did not mixes the method's effect with whatever made them choose it.\n>\n> **Used for.** Module 8; lab 9; every causal claim.",
+   "section": "9.1"
+  },
+  {
+   "kind": "term",
+   "id": "active-learning",
+   "front": "What is **Active learning**?",
+   "back": "> **Active learning** · a learner that chooses which unlabelled examples to ask a human (the **oracle**) to label, picking the ones it expects to learn most from, so that fewer labels reach the same accuracy.\n>\n> **Background.** **Uncertainty sampling** asks about the point the model is least sure of: for a probabilistic classifier, the one with $p$ nearest 0.5, or with the highest entropy $-\\sum p_c\\log_2 p_c$. **Query by committee** trains several models and asks about the point they disagree on most. The loop: train on the few labels, score the pool, query the best point, add its label, repeat.\n>\n> **Example.** A model gives three unlabelled emails spam probabilities 0.95, 0.52 and 0.10: ask about the second.\n>\n> **Not to be confused with.** Online learning (§8.3), where the data arrive and the learner takes them as they come; here the learner chooses.\n>\n> **Used for.** Data where labels are expensive: medical images, legal documents.",
+   "section": "9.1"
+  },
+  {
+   "kind": "term",
+   "id": "reinforcement-learning",
+   "front": "What is **Reinforcement learning**?",
+   "back": "> **Reinforcement learning** · learning a **policy** (which action to take in each state) from **rewards**, by an **agent** that acts in an **environment** and observes what follows.\n>\n> **Background.** The setting is a **Markov decision process**: states $s$, actions $a$, rewards $r$, and a **discount factor** $\\gamma \\in [0, 1)$ that makes future rewards count less; the agent maximises the **return** $G = r_1 + \\gamma r_2 + \\gamma^2 r_3 + \\dots$. **Q-learning** learns the value of each state-action pair: $Q(s, a) \\leftarrow Q(s, a) + \\alpha\\,[r + \\gamma \\max_{a'} Q(s', a') - Q(s, a)]$, the bracket being the **temporal-difference error**. The agent must balance **exploration** (trying actions to learn) against **exploitation** (taking the best known action); **ε-greedy** explores with probability ε.\n>\n> **Example.** Below: one Q-learning update.\n>\n> **Not to be confused with.** Supervised learning: no one gives the right action, only a reward, often long after the action.\n>\n> **Used for.** Module 8; games, robotics, recommendation, ad bidding.",
+   "section": "9.1"
+  },
+  {
+   "kind": "term",
+   "id": "bayesian-inference",
+   "front": "What is **Bayesian inference**?",
+   "back": "> **Bayesian inference** · updating a **prior** distribution $P(\\theta)$ for an unknown $\\theta$ with the **likelihood** $P(D \\mid \\theta)$ of the data to get the **posterior** $P(\\theta \\mid D) = \\frac{P(D \\mid \\theta)P(\\theta)}{P(D)} \\propto$ likelihood × prior.\n>\n> **Background.** With a **conjugate prior** the posterior has the same form as the prior. For a success rate $\\theta$ with a $\\text{Beta}(a, b)$ prior and $k$ successes in $n$ trials, the posterior is $\\text{Beta}(a + k,\\ b + n - k)$, with mean $\\frac{a + k}{a + b + n}$: the prior acts like $a$ earlier successes and $b$ earlier failures. The **MAP** estimate is the posterior's peak, $\\frac{a + k - 1}{a + b + n - 2}$; with a flat prior $\\text{Beta}(1, 1)$ it equals the sample proportion. A 95% **credible interval** holds θ with probability 0.95, given the data.\n>\n> **Example.** Prior Beta(2, 2), 7 passes out of 10: posterior Beta(9, 5), mean 9/14 = 0.643.\n>\n> **Not to be confused with.** A confidence interval (§3.1), whose 95% is about the method across repeated samples, not about θ.\n>\n> **Used for.** The Bayesian questions (CO4); spam filters, A/B tests with small samples.",
+   "section": "9.2"
+  },
+  {
+   "kind": "term",
+   "id": "naive-bayes",
+   "front": "What is **Naive Bayes classifier**?",
+   "back": "> **Naive Bayes classifier** · a classifier that picks the class $c$ with the largest $P(c)\\prod_j P(x_j \\mid c)$, assuming the inputs are **independent given the class**.\n>\n> **Background.** The assumption is \"naive\" because it is rarely true, but the classifier often ranks classes correctly anyway, needs only counts, and trains in one pass. A count of zero makes the whole product zero; **Laplace smoothing** adds 1 to every count: $P(x_j = v \\mid c) = \\frac{\\text{count} + 1}{n_c + k}$, with $k$ the number of values of $x_j$.\n>\n> **Example.** Below.\n>\n> **Not to be confused with.** A Bayesian network (§9.2, below), which allows dependencies between inputs.\n>\n> **Used for.** The naive Bayes numerical; spam filtering and text classification.",
+   "section": "9.2"
+  },
+  {
+   "kind": "term",
+   "id": "graphical-model",
+   "front": "What is **Probabilistic graphical model**?",
+   "back": "> **Probabilistic graphical model** · a graph whose nodes are random variables and whose edges show direct dependence; a **Bayesian network** is a directed acyclic graph (DAG) in which each node has a table $P(X \\mid \\text{parents}(X))$.\n>\n> **Background.** The joint distribution factorises: $P(x_1, \\dots, x_n) = \\prod_i P(x_i \\mid \\text{parents}(x_i))$. This saves parameters: 5 binary variables need $2^5 - 1 = 31$ numbers in a full joint table, but far fewer if each has at most two parents. A node is conditionally independent of its non-descendants given its parents. **Markov random fields** use undirected edges; a **hidden Markov model** is a chain of hidden states each emitting an observation. Naive Bayes is the simplest Bayesian network: the class points to every input.\n>\n> **Example.** Rain → WetGrass ← Sprinkler, below.\n>\n> **Not to be confused with.** A causal diagram: the arrows of a Bayesian network encode dependence; reading them as causes needs extra assumptions.\n>\n> **Used for.** The Bayesian network questions; medical diagnosis, speech recognition.",
+   "section": "9.2"
   },
   {
    "kind": "trap",
@@ -1652,6 +2797,83 @@
    "front": "True or false: kNN does not need scaled inputs.",
    "back": "False: it is the usual wrong belief here. The truth is taught in §5.2.",
    "section": "5.2"
+  },
+  {
+   "kind": "trap",
+   "id": "trap-13",
+   "front": "True or false: low training error means a good model.",
+   "back": "False: it is the usual wrong belief here. The truth is taught in §6.1.",
+   "section": "6.1"
+  },
+  {
+   "kind": "trap",
+   "id": "trap-14",
+   "front": "True or false: LDA and QDA give the same boundary.",
+   "back": "False: it is the usual wrong belief here. The truth is taught in §6.2.",
+   "section": "6.2"
+  },
+  {
+   "kind": "trap",
+   "id": "trap-15",
+   "front": "True or false: the kernel trick computes the high-dimensional features.",
+   "back": "False: it is the usual wrong belief here. The truth is taught in §6.3.",
+   "section": "6.3"
+  },
+  {
+   "kind": "trap",
+   "id": "trap-16",
+   "front": "True or false: a random forest is bagging with nothing added.",
+   "back": "False: it is the usual wrong belief here. The truth is taught in §7.1.",
+   "section": "7.1"
+  },
+  {
+   "kind": "trap",
+   "id": "trap-17",
+   "front": "True or false: backpropagation updates the weights.",
+   "back": "False: it is the usual wrong belief here. The truth is taught in §7.2.",
+   "section": "7.2"
+  },
+  {
+   "kind": "trap",
+   "id": "trap-18",
+   "front": "True or false: more layers without activations make a model more powerful.",
+   "back": "False: it is the usual wrong belief here. The truth is taught in §7.2.",
+   "section": "7.2"
+  },
+  {
+   "kind": "trap",
+   "id": "trap-19",
+   "front": "True or false: single and complete linkage always agree.",
+   "back": "False: it is the usual wrong belief here. The truth is taught in §8.1.",
+   "section": "8.1"
+  },
+  {
+   "kind": "trap",
+   "id": "trap-20",
+   "front": "True or false: Apriori counts every possible itemset.",
+   "back": "False: it is the usual wrong belief here. The truth is taught in §8.2.",
+   "section": "8.2"
+  },
+  {
+   "kind": "trap",
+   "id": "trap-21",
+   "front": "True or false: online learning must store all past data.",
+   "back": "False: it is the usual wrong belief here. The truth is taught in §8.3.",
+   "section": "8.3"
+  },
+  {
+   "kind": "trap",
+   "id": "trap-22",
+   "front": "True or false: ask about the point the model is most confident on.",
+   "back": "False: it is the usual wrong belief here. The truth is taught in §9.1.",
+   "section": "9.1"
+  },
+  {
+   "kind": "trap",
+   "id": "trap-23",
+   "front": "True or false: naive Bayes assumes the inputs are independent of the class.",
+   "back": "False: it is the usual wrong belief here. The truth is taught in §9.2.",
+   "section": "9.2"
   },
   {
    "kind": "recall",
@@ -1767,6 +2989,111 @@
   },
   {
    "kind": "recall",
+   "id": "bv-signs-Underfitting (high bias)",
+   "front": "how to tell which problem you have: **Underfitting (high bias)**?",
+   "back": "training and test error both high: make the model more flexible",
+   "section": "6.1"
+  },
+  {
+   "kind": "recall",
+   "id": "bv-signs-Overfitting (high variance)",
+   "front": "how to tell which problem you have: **Overfitting (high variance)**?",
+   "back": "training error low, test error high: simplify, regularise or get more data",
+   "section": "6.1"
+  },
+  {
+   "kind": "recall",
+   "id": "classifiers-Logistic regression",
+   "front": "three probabilistic classifiers: **Logistic regression**?",
+   "back": "models P(y | x) directly with a sigmoid of a line",
+   "section": "6.2"
+  },
+  {
+   "kind": "recall",
+   "id": "classifiers-LDA",
+   "front": "three probabilistic classifiers: **LDA**?",
+   "back": "models each class's distribution, shared variance: a straight boundary",
+   "section": "6.2"
+  },
+  {
+   "kind": "recall",
+   "id": "classifiers-QDA",
+   "front": "three probabilistic classifiers: **QDA**?",
+   "back": "each class its own variance: the boundary bends into a curve",
+   "section": "6.2"
+  },
+  {
+   "kind": "recall",
+   "id": "svm-parts",
+   "front": "Recite: **the five ideas of an SVM** (5)\n\nHook: *Wide Streets Have Kind Corners*",
+   "back": "1. Widest margin 2/‖w‖ between the classes\n2. Support vectors: the only points that fix the boundary\n3. Hinge loss with a soft margin when classes overlap\n4. Kernel trick for curved boundaries (polynomial, RBF)\n5. C: the cost of a violation, trading margin width for errors",
+   "section": "6.3"
+  },
+  {
+   "kind": "recall",
+   "id": "ens-Bagging and forests",
+   "front": "bagging against boosting: **Bagging and forests**?",
+   "back": "models trained in parallel on bootstrap samples, averaged; cut variance",
+   "section": "7.1"
+  },
+  {
+   "kind": "recall",
+   "id": "ens-Boosting",
+   "front": "bagging against boosting: **Boosting**?",
+   "back": "models trained in series on reweighted data, weighted vote; cut bias",
+   "section": "7.1"
+  },
+  {
+   "kind": "recall",
+   "id": "nn-train",
+   "front": "Recite: **one training step of a network** (4)\n\nHook: *Feed, Lose, Backtrack, Update*",
+   "back": "1. Feed forward: compute every layer's output\n2. Loss: compare the output with the target\n3. Backpropagate: chain rule from the loss to every weight\n4. Update: w ← w − η·∂L/∂w, then repeat on the next batch",
+   "section": "7.2"
+  },
+  {
+   "kind": "recall",
+   "id": "link-Single linkage",
+   "front": "single against complete linkage: **Single linkage**?",
+   "back": "distance of the closest pair; tends to form long chains",
+   "section": "8.1"
+  },
+  {
+   "kind": "recall",
+   "id": "link-Complete linkage",
+   "front": "single against complete linkage: **Complete linkage**?",
+   "back": "distance of the farthest pair; gives compact, round clusters",
+   "section": "8.1"
+  },
+  {
+   "kind": "recall",
+   "id": "apr",
+   "front": "Recite: **one level of Apriori** (4)\n\nHook: *Count, Keep, Join, Prune*",
+   "back": "1. Count the support of each candidate\n2. Keep those at or above minsup: the frequent set Lₖ\n3. Join Lₖ with itself to make candidates of size k + 1\n4. Prune any candidate that has an infrequent subset, then count again",
+   "section": "8.2"
+  },
+  {
+   "kind": "recall",
+   "id": "fivev",
+   "front": "Recite: **the five Vs** (5)\n\nHook: *Vast Velocity Varies Very Valuably*",
+   "back": "1. Volume: too large to store on one machine\n2. Velocity: arrives too fast to process later\n3. Variety: tables, text, images, logs together\n4. Veracity: of uncertain quality\n5. Value: worth something only if analysed",
+   "section": "8.3"
+  },
+  {
+   "kind": "recall",
+   "id": "doe",
+   "front": "Recite: **the four principles of a designed experiment** (4)\n\nHook: *Careful Researchers Repeat Blocks*",
+   "back": "1. Control: a comparison group\n2. Randomise: assign treatments by chance\n3. Replicate: enough units to see the effect\n4. Block: randomise within groups of similar units",
+   "section": "9.1"
+  },
+  {
+   "kind": "recall",
+   "id": "bayes-parts",
+   "front": "Recite: **the Bayesian update** (3)\n\nHook: *Prior, Likelihood, Posterior*",
+   "back": "1. Prior: what you believe before the data\n2. Likelihood: how probable the data are under each value\n3. Posterior: prior × likelihood, normalised; tomorrow's prior",
+   "section": "9.2"
+  },
+  {
+   "kind": "recall",
    "id": "weights-Module 3, regression and ANOVA",
    "front": "where the hours (and the marks) are: **Module 3, regression and ANOVA**?",
    "back": "8 of 40 hours, the largest single share",
@@ -1825,7 +3152,7 @@
    "kind": "formula",
    "id": "svar",
    "front": "Write the formula: **sample variance**, and say what each symbol means.",
-   "back": "**Formula: sample variance**\n$$s^2 = \\frac{1}{n-1}\\sum_{i=1}^{n}(x_i - \\bar x)^2$$\n- $s^2$: the sample variance; $s = \\sqrt{s^2}$ the standard deviation\n- $n - 1$: the degrees of freedom left after estimating $\\bar x$\n**When.** Spread of a sample; divide by $n$ instead for a whole population.",
+   "back": "**Formula: sample variance**\n$$s^2 = \\frac{1}{n-1}\\sum_{i=1}^{n}(x_i - \\bar x)^2$$\n- $s^2$: the sample variance; $s = \\sqrt{s^2}$ the standard deviation\n- $n - 1$: the degrees of freedom left after estimating $\\bar x$ (§3.2)\n**When.** Spread of a sample; divide by $n$ instead for a whole population.",
    "section": "2.1"
   },
   {
@@ -1869,6 +3196,62 @@
    "front": "Write the formula: **Ridge and Lasso objectives**, and say what each symbol means.",
    "back": "**Formula: Ridge and Lasso objectives**\n$$\\text{Ridge: } \\min_\\beta \\sum_i (y_i - x_i^\\top\\beta)^2 + \\lambda\\sum_j \\beta_j^2 \\qquad \\text{Lasso: } \\min_\\beta \\sum_i (y_i - x_i^\\top\\beta)^2 + \\lambda\\sum_j |\\beta_j|$$\n- $\\lambda$: the penalty strength, chosen by cross-validation\n- $\\beta_j$: the coefficients (the intercept is not penalised)\n**When.** Many inputs, correlated inputs, or a need to select features.",
    "section": "5.1"
+  },
+  {
+   "kind": "formula",
+   "id": "cv-f",
+   "front": "Write the formula: **k-fold cross-validation error**, and say what each symbol means.",
+   "back": "**Formula: k-fold cross-validation error**\n$$\\text{CV}_{(k)} = \\frac{1}{k}\\sum_{j=1}^{k} \\text{Err}_j$$\n- $k$: the number of folds; $\\text{Err}_j$: the error on fold $j$ when the model is trained on the others\n**When.** Estimating the error on new data and choosing tuning parameters.",
+   "section": "6.1"
+  },
+  {
+   "kind": "formula",
+   "id": "entropy-f",
+   "front": "Write the formula: **entropy and information gain**, and say what each symbol means.",
+   "back": "**Formula: entropy and information gain**\n$$H(S) = -\\sum_c p_c \\log_2 p_c, \\qquad \\text{Gain}(S, A) = H(S) - \\sum_{v} \\frac{|S_v|}{|S|} H(S_v)$$\n- $p_c$: the fraction of class $c$ in node $S$\n- $S_v$: the subset with value $v$ of attribute $A$\n**When.** Choosing the split at a node of a decision tree.",
+   "section": "6.3"
+  },
+  {
+   "kind": "formula",
+   "id": "ada-f",
+   "front": "Write the formula: **AdaBoost's say and weight update**, and say what each symbol means.",
+   "back": "**Formula: AdaBoost's say and weight update**\n$$\\alpha_t = \\frac{1}{2}\\ln\\frac{1 - \\varepsilon_t}{\\varepsilon_t}, \\qquad w_i \\leftarrow \\frac{w_i\\, e^{-\\alpha_t y_i h_t(x_i)}}{Z_t}$$\n- $\\varepsilon_t$: the weighted error of learner $t$; $\\alpha_t$: its say in the final vote\n- $y_i, h_t(x_i) \\in \\{-1, +1\\}$: the true and predicted labels; $Z_t$: the sum that makes the weights add to 1\n**When.** Each round of AdaBoost.",
+   "section": "7.1"
+  },
+  {
+   "kind": "formula",
+   "id": "bp-f",
+   "front": "Write the formula: **the gradient of one sigmoid neuron (squared loss)**, and say what each symbol means.",
+   "back": "**Formula: the gradient of one sigmoid neuron (squared loss)**\n$$\\frac{\\partial L}{\\partial w_j} = (a - y)\\, a(1 - a)\\, x_j$$\n- $a$: the neuron's output; $y$: the target\n- $a(1 - a)$: the sigmoid's slope; $x_j$: the input on that weight\n**When.** One step of backpropagation by hand.",
+   "section": "7.2"
+  },
+  {
+   "kind": "formula",
+   "id": "wcss-f",
+   "front": "Write the formula: **within-cluster sum of squares**, and say what each symbol means.",
+   "back": "**Formula: within-cluster sum of squares**\n$$\\text{WCSS} = \\sum_{j=1}^{k}\\sum_{x \\in C_j}\\lVert x - \\mu_j\\rVert^2$$\n- $C_j$: the points in cluster $j$; $\\mu_j$: its centroid (mean)\n**When.** Judging a clustering, and choosing k by the elbow.",
+   "section": "8.1"
+  },
+  {
+   "kind": "formula",
+   "id": "assoc-f",
+   "front": "Write the formula: **support, confidence and lift**, and say what each symbol means.",
+   "back": "**Formula: support, confidence and lift**\n$$\\text{conf}(A \\Rightarrow B) = \\frac{\\text{supp}(A \\cup B)}{\\text{supp}(A)}, \\qquad \\text{lift}(A \\Rightarrow B) = \\frac{\\text{conf}(A \\Rightarrow B)}{\\text{supp}(B)}$$\n- $\\text{supp}(X)$: the fraction of transactions that contain every item of $X$\n**When.** Scoring a rule after the frequent itemsets are found.",
+   "section": "8.2"
+  },
+  {
+   "kind": "formula",
+   "id": "ss-f",
+   "front": "Write the formula: **sample size per group for an A/B test**, and say what each symbol means.",
+   "back": "**Formula: sample size per group for an A/B test**\n$$n = \\frac{2\\,(z_{1-\\alpha/2} + z_{1-\\beta})^2\\,\\sigma^2}{\\delta^2}$$\n- $\\delta$: the smallest difference worth detecting; $\\sigma$: the outcome's standard deviation\n- $\\alpha$: the significance level; $1 - \\beta$: the power, the chance of detecting a real δ\n**When.** Planning an experiment before collecting any data.",
+   "section": "9.1"
+  },
+  {
+   "kind": "formula",
+   "id": "beta-f",
+   "front": "Write the formula: **the Beta-binomial update**, and say what each symbol means.",
+   "back": "**Formula: the Beta-binomial update**\n$$\\text{Beta}(a, b) \\xrightarrow{\\ k \\text{ of } n\\ } \\text{Beta}(a + k,\\ b + n - k), \\qquad E[\\theta \\mid D] = \\frac{a + k}{a + b + n}$$\n- $a, b$: the prior's pseudo-counts of successes and failures\n- $k, n$: the successes and trials observed\n**When.** Learning a proportion (a pass rate, a click rate) from counts.",
+   "section": "9.2"
   }
  ]
 }

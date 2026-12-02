@@ -52,7 +52,7 @@ can: explain the bias-variance trade-off and choose a validation scheme
 can: compute logistic regression predictions, a confusion matrix and its metrics
 can: split a decision tree by information gain, and explain LDA, QDA and SVM
 6.1 Bias, variance and validation | teaches: bias-variance, cross-validation | for: choosing and validating a model (Module 5, lab 6)
-6.2 Logistic regression, LDA and QDA | teaches: logistic-regression, lda | for: the classification numericals and the logistic derivation
+6.2 Logistic regression, LDA and QDA | teaches: logistic-regression, confusion-matrix, lda | for: the classification numericals and the logistic derivation
 6.3 Trees and support vector machines | teaches: decision-tree, svm | for: tree-splitting numericals and SVM theory
 6.4 Practice | practice
 
@@ -76,10 +76,11 @@ can: name the challenges of big data and how Spark MLlib and online learning mee
 can: design an experiment, and explain active and reinforcement learning
 can: update a belief with Bayes' rule and read a graphical model
 9.1 Designed experiments, active and reinforcement learning | teaches: experiment-design, active-learning, reinforcement-learning | for: Module 8 theory and lab 9
-9.2 Bayesian learning and graphical models | teaches: bayesian-inference, graphical-model | for: the Bayesian questions (CO4)
+9.2 Bayesian learning and graphical models | teaches: bayesian-inference, naive-bayes, graphical-model | for: the Bayesian questions (CO4)
 9.3 Practice | practice
 
 ### 10 The exam
 can: write any 1-, 5- or 15-mark answer of this course in the examiner's layout
 10.1 The paper and its frames | teaches: exam-blueprint | for: planning the paper and writing each kind of answer
 10.2 Mock paper A | practice
+10.3 Mock paper B | practice

@@ -1,0 +1,1 @@
+{"id": "cv", "title": "Cross-validation: average the fold errors", "text": "id=cv title=\"Cross-validation: average the fold errors\"\nin: e = [4.1, 3.8, 4.5, 3.9, 4.2] \"error on each fold\"\nout: cv = mean(e) \"CV estimate\" fmt=.3f; spread = sd(e) \"sd across folds\" fmt=.3f\nplot: bar e\naxis: xlabel=\"fold\" ylabel=\"error\"\ncheck: cv tol=0.005"}

@@ -364,7 +364,7 @@ for (const v of yt) g += `<path class="gr" d="M${L + 4} ${r2(sy(v))}H${L + 4 + p
 let body = '', legend = [];
 for (const l of model.layers) {
 const cls = l.cls || 'blue';
-if (l.type === 'region') for (const [a, b, c, d, k] of l.cells) body += `<rect class="${k}" x="${r2(sx(a))}" y="${r2(sy(d))}" width="${r2(sx(b) - sx(a) + 0.6)}" height="${r2(sy(c) - sy(d) + 0.6)}"/>`;
+if (l.type === 'region') for (const [a, b, c, d, k] of l.cells) body += `<rect class="${k}" shape-rendering="crispEdges" x="${r2(sx(a))}" y="${r2(sy(d))}" width="${r2(sx(b) - sx(a) + 1.5)}" height="${r2(sy(c) - sy(d) + 1.5)}"/>`;
 if (l.type === 'area' && l.pts.length) { const base = l.base || 0; body += `<path class="area" d="${path(l.pts)}L${r2(sx(l.pts[l.pts.length - 1][0]))} ${r2(sy(base))}L${r2(sx(l.pts[0][0]))} ${r2(sy(base))}Z"/>`; }
 if (l.type === 'bars') l.bins.forEach(([a, b, h], i) => {
 body += `<rect class="${l.hot && l.hot.includes(i) ? 'hotf' : 'barf'}" x="${r2(sx(a) + 1)}" y="${r2(sy(h))}" width="${r2(Math.max(1, sx(b) - sx(a) - 2))}" height="${r2(sy(0) - sy(h))}"/>`;

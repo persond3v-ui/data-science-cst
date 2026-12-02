@@ -14,7 +14,7 @@
        "title": "The maths you need",
        "file": "ds/chapters/01-maths.md",
        "state": "written",
-       "words": 3103,
+       "words": 3094,
        "sections": [
         {
          "id": "1.1",
@@ -22,7 +22,7 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 943,
+         "words": 941,
          "teaches": [
           "sigma-notation",
           "weighted-mean"
@@ -35,7 +35,7 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 929,
+         "words": 926,
          "teaches": [
           "derivative",
           "least-squares-idea"
@@ -48,7 +48,7 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 920,
+         "words": 916,
          "teaches": [
           "matrix",
           "probability-rules",
@@ -73,7 +73,7 @@
        "title": "Describing data and distributions",
        "file": "ds/chapters/02-describe.md",
        "state": "written",
-       "words": 2460,
+       "words": 2461,
        "sections": [
         {
          "id": "2.1",
@@ -81,7 +81,7 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 1251,
+         "words": 1252,
          "teaches": [
           "mean-median-mode",
           "variance",
@@ -169,7 +169,7 @@
        "title": "Regression and ANOVA",
        "file": "ds/chapters/04-regression.md",
        "state": "written",
-       "words": 2511,
+       "words": 2524,
        "sections": [
         {
          "id": "4.1",
@@ -177,7 +177,7 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 1261,
+         "words": 1275,
          "teaches": [
           "simple-regression",
           "r-squared",
@@ -191,7 +191,7 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 961,
+         "words": 960,
          "teaches": [
           "multiple-regression",
           "anova"
@@ -238,7 +238,7 @@
          "kind": "short",
          "level": 1,
          "state": "written",
-         "words": 337,
+         "words": 336,
          "teaches": [
           "knn"
          ],
@@ -250,7 +250,7 @@
          "kind": "practice",
          "level": 1,
          "state": "written",
-         "words": 341,
+         "words": 342,
          "teaches": [],
          "anchor": "53-practice"
         }
@@ -259,17 +259,17 @@
       {
        "n": 6,
        "title": "Classification and model validation",
-       "file": null,
-       "state": "planned",
-       "words": 0,
+       "file": "ds/chapters/06-classification.md",
+       "state": "written",
+       "words": 3207,
        "sections": [
         {
          "id": "6.1",
          "title": "Bias, variance and validation",
          "kind": "lesson",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 928,
          "teaches": [
           "bias-variance",
           "cross-validation"
@@ -281,10 +281,11 @@
          "title": "Logistic regression, LDA and QDA",
          "kind": "lesson",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 954,
          "teaches": [
           "logistic-regression",
+          "confusion-matrix",
           "lda"
          ],
          "anchor": "62-logistic-regression-lda-and-qda"
@@ -294,8 +295,8 @@
          "title": "Trees and support vector machines",
          "kind": "lesson",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 917,
          "teaches": [
           "decision-tree",
           "svm"
@@ -307,8 +308,8 @@
          "title": "Practice",
          "kind": "practice",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 408,
          "teaches": [],
          "anchor": "64-practice"
         }
@@ -317,21 +318,21 @@
       {
        "n": 7,
        "title": "Ensembles and neural networks",
-       "file": null,
-       "state": "planned",
-       "words": 0,
+       "file": "ds/chapters/07-ensembles-nn.md",
+       "state": "written",
+       "words": 2306,
        "sections": [
         {
          "id": "7.1",
          "title": "Bagging, boosting and random forests",
          "kind": "lesson",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 1007,
          "teaches": [
           "bagging",
-          "boosting",
-          "random-forest"
+          "random-forest",
+          "boosting"
          ],
          "anchor": "71-bagging-boosting-and-random-forests"
         },
@@ -340,8 +341,8 @@
          "title": "Neural networks and deep learning",
          "kind": "lesson",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 969,
          "teaches": [
           "neural-network",
           "backpropagation"
@@ -353,8 +354,8 @@
          "title": "Practice",
          "kind": "practice",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 330,
          "teaches": [],
          "anchor": "73-practice"
         }
@@ -363,17 +364,17 @@
       {
        "n": 8,
        "title": "Unsupervised learning and big data",
-       "file": null,
-       "state": "planned",
-       "words": 0,
+       "file": "ds/chapters/08-unsupervised.md",
+       "state": "written",
+       "words": 3580,
        "sections": [
         {
          "id": "8.1",
          "title": "Clustering",
          "kind": "lesson",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 1213,
          "teaches": [
           "kmeans",
           "hierarchical-clustering"
@@ -385,8 +386,8 @@
          "title": "Association rules",
          "kind": "lesson",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 971,
          "teaches": [
           "apriori"
          ],
@@ -397,8 +398,8 @@
          "title": "Big data analytics",
          "kind": "lesson",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 957,
          "teaches": [
           "big-data",
           "online-learning"
@@ -410,8 +411,8 @@
          "title": "Practice",
          "kind": "practice",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 439,
          "teaches": [],
          "anchor": "84-practice"
         }
@@ -420,17 +421,17 @@
       {
        "n": 9,
        "title": "Prescriptive analytics and Bayesian learning",
-       "file": null,
-       "state": "planned",
-       "words": 0,
+       "file": "ds/chapters/09-prescriptive.md",
+       "state": "written",
+       "words": 2542,
        "sections": [
         {
          "id": "9.1",
          "title": "Designed experiments, active and reinforcement learning",
          "kind": "lesson",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 1097,
          "teaches": [
           "experiment-design",
           "active-learning",
@@ -443,10 +444,11 @@
          "title": "Bayesian learning and graphical models",
          "kind": "lesson",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 1044,
          "teaches": [
           "bayesian-inference",
+          "naive-bayes",
           "graphical-model"
          ],
          "anchor": "92-bayesian-learning-and-graphical-models"
@@ -456,8 +458,8 @@
          "title": "Practice",
          "kind": "practice",
          "level": 1,
-         "state": "planned",
-         "words": 0,
+         "state": "written",
+         "words": 401,
          "teaches": [],
          "anchor": "93-practice"
         }
@@ -468,7 +470,7 @@
        "title": "The exam",
        "file": "ds/chapters/10-exam.md",
        "state": "written",
-       "words": 1777,
+       "words": 2773,
        "sections": [
         {
          "id": "10.1",
@@ -476,7 +478,7 @@
          "kind": "lesson",
          "level": 1,
          "state": "written",
-         "words": 953,
+         "words": 1066,
          "teaches": [
           "exam-blueprint"
          ],
@@ -491,6 +493,16 @@
          "words": 824,
          "teaches": [],
          "anchor": "102-mock-paper-a"
+        },
+        {
+         "id": "10.3",
+         "title": "Mock paper B",
+         "kind": "practice",
+         "level": 1,
+         "state": "written",
+         "words": 883,
+         "teaches": [],
+         "anchor": "103-mock-paper-b"
         }
        ]
       }

@@ -8,10 +8,10 @@ For a B.Tech CST student taking OECCS701G who knows school maths and a little Py
 - [3 Inference: hypothesis tests](chapters/03-inference.md) · written · 3 of 3 sections
 - [4 Regression and ANOVA](chapters/04-regression.md) · written · 3 of 3 sections
 - [5 Machine learning: regression and nearest neighbours](chapters/05-ml-regression.md) · written · 3 of 3 sections
-- 6 Classification and model validation · planned · 0 of 4 sections
-- 7 Ensembles and neural networks · planned · 0 of 3 sections
-- 8 Unsupervised learning and big data · planned · 0 of 4 sections
-- 9 Prescriptive analytics and Bayesian learning · planned · 0 of 3 sections
-- [10 The exam](chapters/10-exam.md) · written · 2 of 2 sections
+- [6 Classification and model validation](chapters/06-classification.md) · written · 4 of 4 sections
+- [7 Ensembles and neural networks](chapters/07-ensembles-nn.md) · written · 3 of 3 sections
+- [8 Unsupervised learning and big data](chapters/08-unsupervised.md) · written · 4 of 4 sections
+- [9 Prescriptive analytics and Bayesian learning](chapters/09-prescriptive.md) · written · 3 of 3 sections
+- [10 The exam](chapters/10-exam.md) · written · 3 of 3 sections
 
 [Key terms](KEYTERMS.md) · [Index](INDEX.md)

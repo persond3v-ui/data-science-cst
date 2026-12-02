@@ -3,6 +3,7 @@
 <!-- contents -->
 - [10.1 The paper and its frames](#101-the-paper-and-its-frames)
 - [10.2 Mock paper A](#102-mock-paper-a)
+- [10.3 Mock paper B](#103-mock-paper-b)
 <!-- /contents -->
 
 ## 10.1 The paper and its frames
@@ -76,6 +77,16 @@ Part (a) is the derivation stepper of §4.1. The working for (b) and (c) is the 
 | Is kNN model-based? | no: algorithmic (non-parametric), a lazy learner |
 | P(type I error) | α |
 | The least-squares line passes through | the point of means (x̄, ȳ) |
+| Why is a 100% training accuracy suspicious? | it usually means overfitting: high variance, poor on new data |
+| Odds ratio from a logistic coefficient β₁ | e^β₁ per unit of x |
+| Entropy of a 50:50 two-class node | 1 bit |
+| What are support vectors? | the training points on the margin; they alone fix the SVM boundary |
+| Bagging cuts ___; boosting cuts ___ | variance; bias |
+| Why do networks need non-linear activations? | without them all layers collapse into one linear map |
+| Lift of A ⇒ B | confidence(A ⇒ B) / support(B); above 1 means positive association |
+| The three phases of MapReduce | map, shuffle, reduce |
+| The Q-learning target | r + γ·max Q(s′, a′) |
+| Beta(a, b) prior, k successes in n | posterior Beta(a + k, b + n − k) |
 
 **Check yourself**
 
@@ -239,3 +250,151 @@ F 8.0
 
 </details>
 
+## 10.3 Mock paper B
+
+*Modules 5 to 8. Time: 3 hours. Full marks: 70. Attempt Group A, any three from Group B and any three from Group C. Write the answer before opening it.*
+
+**Group A** (10 × 1 = 10)
+
+<!-- q: idea=exam-blueprint type=recall -->
+1. (a) σ(0) = ? (b) Write the formula for precision. (c) The Gini index of a node with 3 of one class and 1 of another. (d) The margin of an SVM with w = (6, 8). (e) About what fraction of points is out-of-bag for one bootstrap sample? (f) ReLU(−2) = ? (g) Define the support of a rule A ⇒ B. (h) Which linkage tends to form chains? (i) Beta(1, 1) prior and 4 successes in 4 trials: the posterior? (j) The return of rewards 2, 2 with γ = 0.5.
+
+<details>
+<summary>Answer</summary>
+
+(a) 0.5. (b) TP/(TP + FP). (c) 1 − 0.5625 − 0.0625 = 0.375. (d) 2/10 = 0.2. (e) e⁻¹ ≈ 0.368. (f) 0. (g) The fraction of transactions containing both A and B. (h) Single. (i) Beta(5, 1). (j) 2 + 0.5 × 2 = 3.
+
+</details>
+
+**Group B** (3 × 5 = 15)
+
+<!-- q: idea=exam-blueprint type=apply mirrors=w-frame15 -->
+2. Explain the bias-variance trade-off with a sketch, and say how to tell underfitting from overfitting.
+
+<details>
+<summary>Answer</summary>
+
+§6.1: error = bias² + variance + noise; the sketch of bias² falling, variance rising, test error a U. Underfitting: training and test error both high; overfitting: training error low, test error high.
+
+</details>
+
+<!-- q: idea=exam-blueprint type=apply mirrors=w-frame15 -->
+3. TP = 30, FP = 20, FN = 10, TN = 40. Find accuracy, precision, recall and F1.
+
+<details>
+<summary>Answer</summary>
+
+Accuracy 70/100 = 0.7; precision 30/50 = 0.6; recall 30/40 = 0.75; F1 = 2(0.6)(0.75)/1.35 = 0.667.
+
+</details>
+
+<!-- q: idea=exam-blueprint type=apply mirrors=w-frame15 -->
+4. Differentiate between bagging and boosting.
+
+<details>
+<summary>Answer</summary>
+
+Bagging: models trained independently (in parallel) on bootstrap samples, equal votes, cuts variance, suits deep trees (random forests). Boosting: models trained in sequence on reweighted data, weighted votes (α), cuts bias, suits weak learners, sensitive to noisy labels (§7.1).
+
+</details>
+
+<!-- q: idea=exam-blueprint type=apply mirrors=w-frame15 -->
+5. Describe MapReduce for counting words, and say why Spark is faster for iterative learning.
+
+<details>
+<summary>Answer</summary>
+
+Map emits (word, 1); shuffle groups pairs by word; reduce sums them (§8.3). Spark keeps intermediate data in memory instead of writing it to disk after each step, so algorithms that repeat a pass (gradient descent, k-means) avoid a disk round-trip every iteration.
+
+</details>
+
+<!-- q: idea=exam-blueprint type=apply mirrors=w-frame15 -->
+6. Q(s, a) = 1, reward 2, best next Q = 4, γ = 0.5, α = 0.5. Do one Q-learning update, and explain exploration against exploitation.
+
+<details>
+<summary>Answer</summary>
+
+Target = 2 + 0.5 × 4 = 4; TD error = 3; new Q = 1 + 1.5 = 2.5. Exploitation takes the best known action; exploration tries others to learn their value; ε-greedy explores with probability ε (§9.1).
+
+</details>
+
+**Group C** (3 × 15 = 45)
+
+<!-- q: idea=exam-blueprint type=build mirrors=w-frame15 -->
+7. (a) Derive the gradient of the log-loss of logistic regression. (7) (b) Data (x, y): (0, 0), (1, 0), (2, 1), (3, 1). From β = (0, 0) with η = 1, find the log-loss and do one gradient step. (8)
+
+<!-- checklist: id=mockb7 -->
+- [ ] σ′ = σ(1 − σ) and the chain rule give ∂J/∂βⱼ = (1/n)Σ(p − y)xⱼ.
+- [ ] Every p = 0.5 at β = 0; the errors p − y are 0.5, 0.5, −0.5, −0.5.
+- [ ] The log-loss is ln 2 = 0.6931.
+- [ ] ∂J/∂β₀ = 0 and ∂J/∂β₁ = (0 + 0.5 − 1 − 1.5)/4 = −0.5.
+- [ ] The new weights are β₀ = 0, β₁ = 0.5.
+
+<details>
+<summary>Answer</summary>
+
+(a) The §6.2 stepper. (b) As in the checklist: β = (0, 0.5).
+
+</details>
+
+<!-- q: idea=exam-blueprint type=apply mirrors=w-frame15 -->
+8. A node holds 4 yes and 4 no. Attribute A splits it into (3 yes, 1 no) and (1 yes, 3 no); attribute B into (2 yes, 2 no) and (2 yes, 2 no). (a) Compute the information gain of each and choose the split. (10) (b) Repeat with the Gini index. (5)
+
+<details>
+<summary>Answer</summary>
+
+(a) Root H = 1. A: each child H(0.75, 0.25) = 0.8113, gain **0.1887**; B: each child H = 1, gain 0. Split on A. (b) Root Gini 0.5; A's children 0.375 each, gain **0.125**; B's 0.5, gain 0. Same choice.
+
+</details>
+
+<!-- q: idea=exam-blueprint type=apply unseen="mockb-kmeans" mirrors=w-frame15 -->
+9. (a) Run k-means with k = 2 on (1, 1), (2, 1), (1, 2), (8, 8), (9, 8), (8, 9), starting from centroids (1, 1) and (2, 1). Show every iteration and give the final WCSS. (10) (b) The starting centroids were badly chosen. What did that cost, and how is it avoided in practice? (5)
+
+<details>
+<summary>Answer</summary>
+
+(a) Iteration 1: (1, 1) and (1, 2) join C1; (2, 1), (8, 8), (9, 8), (8, 9) join C2. Centroids (1, 1.5) and (6.75, 6.5). Iteration 2: (2, 1) moves to C1 (distance 1.12 against 7.27). Centroids (1.333, 1.333) and (8.333, 8.333). Iteration 3: nothing moves. WCSS = 1.333 + 1.333 = **2.667**. (b) An extra iteration here; in general a worse local minimum. Use several random starts and keep the lowest WCSS, or k-means++ (§8.1).
+
+</details>
+
+<!-- q: idea=exam-blueprint type=apply mirrors=w-frame15 -->
+10. (a) A Beta(2, 2) prior on a pass rate; 8 of 10 pass. Give the posterior, its mean and its MAP. (7) (b) P(Rain) = 0.3, P(Sprinkler) = 0.5, independent; P(Wet | R, S) = 1, P(Wet | R, ¬S) = 0.8, P(Wet | ¬R, S) = 0.6, P(Wet | ¬R, ¬S) = 0. Find P(Wet) and P(Rain | Wet). (8)
+
+<details>
+<summary>Answer</summary>
+
+(a) Beta(10, 4); mean 10/14 = **0.714**; MAP 9/12 = **0.75**. (b) Joint terms 0.15, 0.12, 0.21, 0: P(Wet) = **0.48**; P(Rain | Wet) = 0.27/0.48 = **0.5625**.
+
+</details>
+
+<!-- q: idea=exam-blueprint type=apply mirrors=w-frame15 -->
+**Task (code).** Write a Python program that checks question 8: it prints the information gain and the Gini gain of attributes A and B.
+
+<details>
+<summary>Answer</summary>
+
+<!-- code: id=ch10-gain check="python3 ch10-gain.py" -->
+```python
+import math
+def H(c):
+    n = sum(c)
+    return -sum(k / n * math.log2(k / n) for k in c if k)
+def G(c):
+    n = sum(c)
+    return 1 - sum((k / n) ** 2 for k in c)
+root = [4, 4]
+splits = {"A": [[3, 1], [1, 3]], "B": [[2, 2], [2, 2]]}
+for name, kids in splits.items():
+    n = sum(map(sum, kids))
+    for f, label in ((H, "info gain"), (G, "Gini gain")):
+        gain = f(root) - sum(sum(k) / n * f(k) for k in kids)
+        print(name, label, round(gain, 4))
+```
+```text
+A info gain 0.1887
+A Gini gain 0.125
+B info gain 0.0
+B Gini gain 0.0
+```
+
+</details>

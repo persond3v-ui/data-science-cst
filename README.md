@@ -23,10 +23,10 @@ What is in it:
 | 3 Inference: hypothesis tests | written |
 | 4 Regression and ANOVA | written |
 | 5 Machine learning: regression and nearest neighbours | written |
-| 6 Classification and model validation | planned |
-| 7 Ensembles and neural networks | planned |
-| 8 Unsupervised learning and big data | planned |
-| 9 Prescriptive analytics and Bayesian learning | planned |
-| 10 The exam | written (mock paper A covers modules 1 to 5) |
+| 6 Classification and model validation | written |
+| 7 Ensembles and neural networks | written |
+| 8 Unsupervised learning and big data | written |
+| 9 Prescriptive analytics and Bayesian learning | written |
+| 10 The exam | written (mock paper A covers modules 1 to 5, mock paper B modules 5 to 8) |
 
 The data of the running example (the class of eight) are synthetic, made for teaching.
